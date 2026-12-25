@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-12-25T09:32:28Z",
+  "site_launch_date": "2026-12-25T09:20:00Z",
+  "public_repo": "YuzuSa1t/VulnSignal",
+  "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
+  "kpi": {
+    "total_active_30d": 129,
+    "hot_signals_24h": 62,
+    "must_read_count": 11,
+    "active_kev_count": 75,
+    "verified_poc_cves": 69,
+    "suspicious_pocs_filtered": 11,
+    "nuclei_ready_count": 34
+  },
+  "sources_health": {
+    "cisa_kev": {
+      "status": "ok",
+      "items": 1867,
+      "recent_30d": 62,
+      "updated_at": "2026-12-25T09:30:42Z"
+    },
+    "bluesky": {
+      "status": "error",
+      "posts": 0,
+      "cves": 0,
+      "updated_at": "2026-12-25T09:30:42Z"
+    },
+    "mastodon": {
+      "status": "skipped",
+      "reason": "optional token not configured"
+    },
+    "github_poc": {
+      "status": "ok",
+      "repos": 111,
+      "cves": 73,
+      "updated_at": "2026-12-25T09:30:50Z"
+    },
+    "nuclei_templates": {
+      "status": "ok",
+      "items": 5058,
+      "mode": "cves.json",
+      "updated_at": "2026-12-25T09:31:26Z"
+    },
+    "exploitdb": {
+      "status": "ok",
+      "cves": 27743,
+      "updated_at": "2026-12-25T09:31:26Z"
+    },
+    "metasploit": {
+      "status": "ok",
+      "cves": 3247,
+      "updated_at": "2026-12-25T09:31:26Z"
+    },
+    "advisories": {
+      "status": "ok",
+      "fetched": 60,
+      "cached": 0,
+      "nvd_fallbacks": 0,
+      "updated_at": "2026-12-25T09:31:50Z"
+    },
+    "first_epss": {
+      "status": "ok",
+      "items": 120,
+      "errors": 0,
+      "updated_at": "2026-12-25T09:31:50Z"
+    },
+    "llm_enricher": {
+      "status": "skipped",
+      "reason": "optional LLM_API_KEY not configured",
+      "daily_used": 0,
+      "daily_limit": 25
+    }
+  }
+}
