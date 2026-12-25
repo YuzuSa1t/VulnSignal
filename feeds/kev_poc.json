@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T10:10:59Z",
+  "generated_at": "2026-12-25T10:20:01Z",
   "total": 122,
   "items": [
     {
@@ -111,8 +111,8 @@
         {
           "repo": "cicinauramaya/NemesIIS-Mitigation",
           "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-          "stars": 591,
-          "forks": 33,
+          "stars": 592,
+          "forks": 36,
           "language": "None",
           "updated_at": "2026-12-24T19:04:46Z",
           "trust_level": "suspicious",
@@ -134,7 +134,7 @@
           "repo": "owencherry/ASPNET-CVE-2026-142748-Hardening",
           "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
           "stars": 466,
-          "forks": 17,
+          "forks": 18,
           "language": "None",
           "updated_at": "2026-12-24T19:26:27Z",
           "trust_level": "suspicious",
@@ -154,7 +154,7 @@
           "repo": "owencherry/CVE-2026-142748-Defender",
           "url": "https://github.com/owencherry/CVE-2026-142748-Defender",
           "stars": 463,
-          "forks": 32,
+          "forks": 33,
           "language": "None",
           "updated_at": "2026-12-24T19:29:43Z",
           "trust_level": "suspicious",
@@ -173,7 +173,7 @@
         {
           "repo": "owencherry/NemesIIS-Shield",
           "url": "https://github.com/owencherry/NemesIIS-Shield",
-          "stars": 386,
+          "stars": 387,
           "forks": 0,
           "language": "None",
           "updated_at": "2026-12-24T19:34:25Z",
@@ -417,144 +417,6 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 1
-      }
-    },
-    {
-      "cve_id": "CVE-2026-136716",
-      "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
-      "description": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.",
-      "published_at": "2026-11-26T00:44:43.920Z",
-      "last_activity_at": "2026-12-23T02:34:14Z",
-      "cvss": {
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
-      },
-      "epss": {
-        "score": 0.55343,
-        "percentile": 0.9908
-      },
-      "is_kev": true,
-      "kev_due_date": "2026-11-30",
-      "cwes": [
-        "CWE-754 Improper Check for Unusual or Exceptional Conditions"
-      ],
-      "affected_summary": "Drupal Drupal core (0.0.0 < 10.6.23, 11.0.0 < 11.3.23, 11.4.0 < 11.4.14)",
-      "patched_summary": "drupal/core >= 10.6.23; drupal/core >= 11.3.23; drupal/core >= 11.4.14; drupal/core >= 11.5.0-rc1",
-      "tags": [
-        "composer",
-        "core",
-        "drupal",
-        "drupal-core"
-      ],
-      "references": [
-        {
-          "label": "https://www.drupal.org/sa-core-2026-019",
-          "url": "https://www.drupal.org/sa-core-2026-019"
-        },
-        {
-          "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-qqvx-wc6h-6prm"
-        },
-        {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
-        },
-        {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716"
-        },
-        {
-          "label": "https://github.com/drupal/drupal/commit/073d93313497f890d01a23afe21c42699ee047d6",
-          "url": "https://github.com/drupal/drupal/commit/073d93313497f890d01a23afe21c42699ee047d6"
-        }
-      ],
-      "nuclei": {
-        "has_template": true,
-        "template_path": "http/cves/2026/CVE-2026-136716.yaml",
-        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-136716.yaml"
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "al4n4n/achilles-heel",
-          "url": "https://github.com/al4n4n/achilles-heel",
-          "stars": 18,
-          "forks": 2,
-          "language": "Python",
-          "updated_at": "2026-12-23T02:34:14Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "googlesky/CVE-2026-136716",
-          "url": "https://github.com/googlesky/CVE-2026-136716",
-          "stars": 1,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-11-26T08:18:38Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "foxcornlab/drupal-installer-scanner",
-          "url": "https://github.com/foxcornlab/drupal-installer-scanner",
-          "stars": 0,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-11-27T04:27:00Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 80,
-      "priority_tier": "CRITICAL",
-      "score_breakdown": {
-        "cvss": 24.5,
-        "exploitation": 30.0,
-        "weaponization": 25.0,
-        "social": 0.0,
-        "decay_factor": 1.0
-      },
-      "badges": [
-        "KEV",
-        "NUCLEI",
-        "VERIFIED_POC"
-      ],
-      "poc_summary": {
-        "total": 3,
-        "verified": 3,
-        "unverified": 0,
-        "suspicious": 0
       }
     },
     {
@@ -2724,8 +2586,8 @@
         {
           "repo": "cicinauramaya/NemesIIS-Mitigation",
           "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-          "stars": 591,
-          "forks": 33,
+          "stars": 592,
+          "forks": 36,
           "language": "None",
           "updated_at": "2026-12-24T19:04:46Z",
           "trust_level": "suspicious",
@@ -2747,7 +2609,7 @@
           "repo": "owencherry/ASPNET-CVE-2026-142748-Hardening",
           "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
           "stars": 466,
-          "forks": 17,
+          "forks": 18,
           "language": "None",
           "updated_at": "2026-12-24T19:26:27Z",
           "trust_level": "suspicious",
@@ -2767,7 +2629,7 @@
           "repo": "owencherry/CVE-2026-142748-Defender",
           "url": "https://github.com/owencherry/CVE-2026-142748-Defender",
           "stars": 463,
-          "forks": 32,
+          "forks": 33,
           "language": "None",
           "updated_at": "2026-12-24T19:29:43Z",
           "trust_level": "suspicious",
@@ -2786,7 +2648,7 @@
         {
           "repo": "owencherry/NemesIIS-Shield",
           "url": "https://github.com/owencherry/NemesIIS-Shield",
-          "stars": 386,
+          "stars": 387,
           "forks": 0,
           "language": "None",
           "updated_at": "2026-12-24T19:34:25Z",
@@ -3077,11 +2939,13 @@
           "language": "HTML",
           "updated_at": "2026-12-25T06:25:25Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable HTML PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 HTML 验证/利用源码"
           ]
         }
@@ -4304,11 +4168,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T04:54:45Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -4624,11 +4490,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T05:08:49Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -6132,46 +6000,7 @@
           "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploit/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
         }
       ],
-      "pocs": [
-        {
-          "repo": "Crypto-Cat/geoserver-unauth-rce-poc",
-          "url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
-          "stars": 43,
-          "forks": 13,
-          "language": "Python",
-          "updated_at": "2026-11-23T23:14:35Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "foxcornlab/geoserver-scanner",
-          "url": "https://github.com/foxcornlab/geoserver-scanner",
-          "stars": 0,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-11-28T04:26:26Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        }
-      ],
+      "pocs": [],
       "social_posts": [],
       "ai_brief": null,
       "actionable_score": 46,
@@ -6186,12 +6015,11 @@
       "badges": [
         "KEV",
         "NUCLEI",
-        "VERIFIED_POC",
         "METASPLOIT"
       ],
       "poc_summary": {
-        "total": 2,
-        "verified": 2,
+        "total": 0,
+        "verified": 0,
         "unverified": 0,
         "suspicious": 0
       }
@@ -6503,11 +6331,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T06:09:35Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -6917,11 +6747,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T09:27:55Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -7159,11 +6991,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T08:13:41Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -7253,11 +7087,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T06:29:38Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -7345,11 +7181,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T04:51:10Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -7445,11 +7283,13 @@
           "language": "Swift",
           "updated_at": "2026-12-24T01:03:13Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Swift PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Swift 验证/利用源码"
           ]
         }
@@ -7550,6 +7390,182 @@
       "poc_summary": {
         "total": 0,
         "verified": 0,
+        "unverified": 0,
+        "suspicious": 0
+      }
+    },
+    {
+      "cve_id": "CVE-2026-136716",
+      "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
+      "description": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.",
+      "published_at": "2026-11-26T00:44:43.920Z",
+      "last_activity_at": "2026-12-01T19:37:29Z",
+      "cvss": {
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "epss": {
+        "score": 0.55343,
+        "percentile": 0.9908
+      },
+      "is_kev": true,
+      "kev_due_date": "2026-11-30",
+      "cwes": [
+        "CWE-754 Improper Check for Unusual or Exceptional Conditions"
+      ],
+      "affected_summary": "Drupal Drupal core (0.0.0 < 10.6.23, 11.0.0 < 11.3.23, 11.4.0 < 11.4.14)",
+      "patched_summary": "drupal/core >= 10.6.23; drupal/core >= 11.3.23; drupal/core >= 11.4.14; drupal/core >= 11.5.0-rc1",
+      "tags": [
+        "composer",
+        "core",
+        "drupal",
+        "drupal-core"
+      ],
+      "references": [
+        {
+          "label": "https://www.drupal.org/sa-core-2026-019",
+          "url": "https://www.drupal.org/sa-core-2026-019"
+        },
+        {
+          "label": "GitHub Security Advisory",
+          "url": "https://github.com/advisories/GHSA-qqvx-wc6h-6prm"
+        },
+        {
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+        },
+        {
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716"
+        },
+        {
+          "label": "https://github.com/drupal/drupal/commit/073d93313497f890d01a23afe21c42699ee047d6",
+          "url": "https://github.com/drupal/drupal/commit/073d93313497f890d01a23afe21c42699ee047d6"
+        }
+      ],
+      "nuclei": {
+        "has_template": true,
+        "template_path": "http/cves/2026/CVE-2026-136716.yaml",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-136716.yaml"
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 39,
+      "priority_tier": "LOW",
+      "score_breakdown": {
+        "cvss": 24.5,
+        "exploitation": 30.0,
+        "weaponization": 10.0,
+        "social": 0.0,
+        "decay_factor": 0.6
+      },
+      "badges": [
+        "KEV",
+        "NUCLEI"
+      ],
+      "poc_summary": {
+        "total": 0,
+        "verified": 0,
+        "unverified": 0,
+        "suspicious": 0
+      }
+    },
+    {
+      "cve_id": "CVE-2026-95855",
+      "title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
+      "description": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.",
+      "published_at": "2026-12-09T22:06:46.438Z",
+      "last_activity_at": "2026-12-25T10:12:54Z",
+      "cvss": {
+        "score": 9.0,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
+      },
+      "epss": {
+        "score": 0.00389,
+        "percentile": 0.3498
+      },
+      "is_kev": false,
+      "kev_due_date": null,
+      "cwes": [
+        "CWE-346: Origin Validation Error",
+        "CWE-918: Server-Side Request Forgery"
+      ],
+      "affected_summary": "CircleCI-Public mcp-server-circleci (< 0.17.0)",
+      "patched_summary": "@circleci/mcp-server-circleci >= 0.17.0",
+      "tags": [
+        "circleci-public",
+        "mcp-server-circleci",
+        "npm"
+      ],
+      "references": [
+        {
+          "label": "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-jwj7-74jh-",
+          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-jwj7-74jh-p5c4"
+        },
+        {
+          "label": "https://github.com/CircleCI-Public/mcp-server-circleci/pull/171",
+          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/pull/171"
+        },
+        {
+          "label": "https://github.com/CircleCI-Public/mcp-server-circleci/commit/e10e4a8b823b044281c1dee599d9",
+          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/commit/e10e4a8b823b044281c1dee599d9634f7f41ed2d"
+        },
+        {
+          "label": "GitHub Security Advisory",
+          "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
+        },
+        {
+          "label": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4",
+          "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
+        }
+      ],
+      "nuclei": {
+        "has_template": false
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [
+        {
+          "repo": "ManoelVictorD/mcp-sem-rebinding",
+          "url": "https://github.com/ManoelVictorD/mcp-sem-rebinding",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "updated_at": "2026-12-25T10:12:54Z",
+          "trust_level": "verified",
+          "trust_score": 90,
+          "reasons_en": [
+            "Established researcher account (>180d)",
+            "Executable Python PoC source code present"
+          ],
+          "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
+            "仓库包含可审计的 Python 验证/利用源码"
+          ]
+        }
+      ],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 38,
+      "priority_tier": "LOW",
+      "score_breakdown": {
+        "cvss": 22.5,
+        "exploitation": 0.0,
+        "weaponization": 15.0,
+        "social": 0.0,
+        "decay_factor": 1.0
+      },
+      "badges": [
+        "VERIFIED_POC"
+      ],
+      "poc_summary": {
+        "total": 1,
+        "verified": 1,
         "unverified": 0,
         "suspicious": 0
       }
@@ -7810,102 +7826,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-95855",
-      "title": "CircleCI MCP Server: DNS rebinding allows invocation of MCP tools using the server-held PAT",
-      "description": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.",
-      "published_at": "2026-12-09T22:06:46.438Z",
-      "last_activity_at": "2026-12-25T08:06:03Z",
-      "cvss": {
-        "score": 9.0,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
-      },
-      "epss": {
-        "score": 0.00389,
-        "percentile": 0.3498
-      },
-      "is_kev": false,
-      "kev_due_date": null,
-      "cwes": [
-        "CWE-346: Origin Validation Error",
-        "CWE-918: Server-Side Request Forgery"
-      ],
-      "affected_summary": "CircleCI-Public mcp-server-circleci (< 0.17.0)",
-      "patched_summary": "@circleci/mcp-server-circleci >= 0.17.0",
-      "tags": [
-        "circleci-public",
-        "mcp-server-circleci",
-        "npm"
-      ],
-      "references": [
-        {
-          "label": "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-jwj7-74jh-",
-          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/security/advisories/GHSA-jwj7-74jh-p5c4"
-        },
-        {
-          "label": "https://github.com/CircleCI-Public/mcp-server-circleci/pull/171",
-          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/pull/171"
-        },
-        {
-          "label": "https://github.com/CircleCI-Public/mcp-server-circleci/commit/e10e4a8b823b044281c1dee599d9",
-          "url": "https://github.com/CircleCI-Public/mcp-server-circleci/commit/e10e4a8b823b044281c1dee599d9634f7f41ed2d"
-        },
-        {
-          "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
-        },
-        {
-          "label": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4",
-          "url": "https://github.com/advisories/GHSA-jwj7-74jh-p5c4"
-        }
-      ],
-      "nuclei": {
-        "has_template": false
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "ManoelVictorD/mcp-sem-rebinding",
-          "url": "https://github.com/ManoelVictorD/mcp-sem-rebinding",
-          "stars": 0,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-12-25T08:06:03Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 38,
-      "priority_tier": "LOW",
-      "score_breakdown": {
-        "cvss": 22.5,
-        "exploitation": 0.0,
-        "weaponization": 15.0,
-        "social": 0.0,
-        "decay_factor": 1.0
-      },
-      "badges": [
-        "VERIFIED_POC"
-      ],
-      "poc_summary": {
-        "total": 1,
-        "verified": 1,
-        "unverified": 0,
-        "suspicious": 0
-      }
-    },
-    {
       "cve_id": "CVE-2026-159640",
       "title": "Dokploy 0.28.0 before 0.31.0 OS Command Injection via Patch filePath",
       "description": "Dokploy 0.28.0 before 0.31.0 contains an OS command injection and path traversal vulnerability in generateApplyPatchesCommand() that allows authenticated users to inject shell commands via an unsanitized patch filePath. Attackers with service create permission can store a patch via patch.create or patch.saveFileAsPatch containing command substitution or ../ sequences to execute commands or modify files outside the code directory during deployment.",
@@ -8159,11 +8079,13 @@
           "language": "Python",
           "updated_at": "2026-12-24T23:04:07Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -8255,11 +8177,13 @@
           "language": "Python",
           "updated_at": "2026-12-24T17:07:07Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -8353,12 +8277,14 @@
           "language": "Python",
           "updated_at": "2026-12-24T15:31:28Z",
           "trust_level": "verified",
-          "trust_score": 80,
+          "trust_score": 100,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present",
             "Organic community star/fork engagement"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码",
             "具备正常的社区 Star/Fork 互动"
           ]
@@ -8441,11 +8367,13 @@
           "language": "C++",
           "updated_at": "2026-12-23T22:11:47Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable C++ PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 C++ 验证/利用源码"
           ]
         }
@@ -8538,11 +8466,13 @@
           "language": "Python",
           "updated_at": "2026-12-22T08:09:19Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -8791,11 +8721,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T07:51:27Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -9823,11 +9755,13 @@
           "language": "Python",
           "updated_at": "2026-12-24T18:38:32Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -10012,11 +9946,13 @@
           "language": "Shell",
           "updated_at": "2026-12-24T16:08:44Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Shell PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Shell 验证/利用源码"
           ]
         }
@@ -10142,7 +10078,7 @@
       "title": "mcp-atlassian 0.22.0 before 0.24.1 JQL/CQL Injection Bypasses Project/Space Allowlist",
       "description": "mcp-atlassian from 0.22.0 before 0.24.1 contains a JQL/CQL injection vulnerability that allows MCP server users to bypass the JIRA_PROJECTS_FILTER and CONFLUENCE_SPACES_FILTER allowlists by injecting unbalanced parentheses. Attackers can supply jql, cql, or project_key values containing ') OR (' to escape the allowlist wrapper and read Jira issues or Confluence pages from restricted projects and spaces.",
       "published_at": "2026-12-15T21:44:07.449Z",
-      "last_activity_at": "2026-12-25T09:41:49Z",
+      "last_activity_at": "2026-12-25T10:10:51Z",
       "cvss": {
         "score": 7.1,
         "severity": "HIGH",
@@ -10197,13 +10133,15 @@
           "stars": 0,
           "forks": 0,
           "language": "Python",
-          "updated_at": "2026-12-25T09:41:49Z",
+          "updated_at": "2026-12-25T10:10:51Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -10287,11 +10225,13 @@
           "language": "Shell",
           "updated_at": "2026-12-25T04:36:12Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Shell PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Shell 验证/利用源码"
           ]
         }
@@ -10492,11 +10432,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T06:30:30Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -10677,11 +10619,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T08:08:53Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -11401,11 +11345,13 @@
           "language": "Shell",
           "updated_at": "2026-12-24T19:25:24Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Shell PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Shell 验证/利用源码"
           ]
         }
@@ -11494,11 +11440,13 @@
           "language": "Shell",
           "updated_at": "2026-12-24T19:25:21Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Shell PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Shell 验证/利用源码"
           ]
         }
@@ -11587,11 +11535,13 @@
           "language": "Shell",
           "updated_at": "2026-12-24T19:25:21Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Shell PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Shell 验证/利用源码"
           ]
         }
@@ -11658,11 +11608,13 @@
           "language": "Shell",
           "updated_at": "2026-12-24T16:08:44Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Shell PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Shell 验证/利用源码"
           ]
         }

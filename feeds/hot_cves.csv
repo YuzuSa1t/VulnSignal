@@ -2,7 +2,6 @@ cve_id,actionable_score,priority_tier,cvss,epss_pct,is_kev,verified_pocs,suspici
 CVE-2026-142748,80,CRITICAL,9.8,99.84,true,1,4,true,true,false,.net-framework|microsoft|microsoft-.net-framework-3.5|microsoft-.net-framework-4.8,2026-12-25T10:02:02Z
 CVE-2026-63030,80,CRITICAL,9.8,96.26,true,1,0,true,true,false,core|wordpress,2026-12-24T20:17:27Z
 CVE-2026-15409,80,CRITICAL,10.0,91.48,true,0,1,true,true,false,sma1000|sma1000-appliances|sonicwall,2026-12-24T18:02:35Z
-CVE-2026-136716,80,CRITICAL,9.8,55.34,true,3,0,true,false,false,composer|core|drupal|drupal-core,2026-12-23T02:34:14Z
 CVE-2026-142383,80,CRITICAL,9.8,71.91,true,0,0,true,true,false,fortinet|fortiweb,2026-12-21T16:57:30Z
 CVE-2026-109619,78,HIGH,9.2,100.00,true,1,0,true,true,true,php|php-group,2026-12-24T21:42:27Z
 CVE-2026-109618,78,HIGH,9.2,100.00,true,1,0,true,true,true,php|php-group,2026-12-24T21:42:27Z
@@ -64,7 +63,7 @@ CVE-2026-155112,47,MEDIUM,8.8,3.13,true,0,0,false,false,false,micollab|mitel,202
 CVE-2026-146888,47,MEDIUM,9.0,3.84,true,0,0,false,false,false,micollab|mitel,2026-12-19T04:55:27Z
 CVE-2026-140097,47,MEDIUM,9.1,59.48,true,0,0,true,false,false,npm|vite|vite-plus|vitejs,2026-12-14T13:59:12Z
 CVE-2026-136858,47,MEDIUM,9.1,68.50,true,0,0,true,false,false,jetbrains|teamcity,2026-12-11T04:55:55Z
-CVE-2026-129243,46,MEDIUM,8.8,39.58,true,2,0,true,true,false,geoserver|osgeo,2026-12-03T20:02:15Z
+CVE-2026-129243,46,MEDIUM,8.8,39.58,true,0,0,true,true,false,geoserver|osgeo,2026-12-03T20:02:15Z
 CVE-2026-120705,46,MEDIUM,8.6,71.81,true,0,0,true,true,false,geoserver|osgeo,2026-12-03T20:01:59Z
 CVE-2026-155111,45,MEDIUM,8.1,1.74,true,0,0,false,false,false,micollab|mitel,2026-12-19T04:55:31Z
 CVE-2026-155117,45,MEDIUM,7.8,0.57,true,0,0,false,false,false,micollab|mitel,2026-12-19T04:55:30Z
@@ -81,8 +80,9 @@ CVE-2026-103934,40,MEDIUM,10.0,0.53,false,1,0,false,false,false,agentfront|core|
 CVE-2026-14284,40,MEDIUM,9.8,0.74,false,1,0,false,false,false,keras-team|keras-team/keras,2026-12-25T04:51:10Z
 CVE-2025-46279,40,MEDIUM,9.8,0.39,false,1,0,false,false,false,apple|ios-and-ipados|macos|tvos|visionos|watchos,2026-12-24T01:03:13Z
 CVE-2026-147577,40,MEDIUM,9.6,10.61,true,0,0,false,false,false,fortianalyzer|fortianalyzer-and-fortimanager|fortianalyzer-cloud|fortimanager|fortimanager-cloud|fortinet,2026-12-15T10:51:50Z
+CVE-2026-136716,39,LOW,9.8,55.34,true,0,0,true,false,false,composer|core|drupal|drupal-core,2026-12-01T19:37:29Z
+CVE-2026-95855,38,LOW,9.0,0.39,false,1,0,false,false,false,circleci-public|mcp-server-circleci|npm,2026-12-25T10:12:54Z
 CVE-2026-43499,38,LOW,7.8,1.75,false,9,0,false,false,false,linux,2026-12-25T09:59:53Z
-CVE-2026-95855,38,LOW,9.0,0.39,false,1,0,false,false,false,circleci-public|mcp-server-circleci|npm,2026-12-25T08:06:03Z
 CVE-2026-159640,38,LOW,9.4,0.00,false,1,0,false,false,false,dokploy,2026-12-25T05:03:54Z
 CVE-2026-159580,38,LOW,9.0,0.00,false,1,0,false,false,false,argo-cd|argoproj,2026-12-25T02:04:30Z
 CVE-2026-159278,38,LOW,9.2,0.64,false,1,0,false,false,false,lookyloo|playwrightcapture,2026-12-24T23:04:07Z
@@ -104,7 +104,7 @@ CVE-2025-48815,34,LOW,7.8,0.49,false,1,0,false,false,false,microsoft|windows-10-
 CVE-2026-99163,34,LOW,7.8,0.24,false,1,0,false,false,false,linux,2026-12-24T18:33:12Z
 CVE-2026-155801,34,LOW,7.8,0.21,false,1,0,false,false,false,red-hat|red-hat-enterprise-linux-10|red-hat-enterprise-linux-6|red-hat-enterprise-linux-7|red-hat-enterprise-linux-8|red-hat-enterprise-linux-9,2026-12-24T16:08:44Z
 CVE-2026-143204,34,LOW,7.8,0.34,false,1,0,false,false,false,linux,2026-12-22T06:08:22Z
-CVE-2026-152976,33,LOW,7.1,0.54,false,1,0,false,false,false,mcp-atlassian|sooperset,2026-12-25T09:41:49Z
+CVE-2026-152976,33,LOW,7.1,0.54,false,1,0,false,false,false,mcp-atlassian|sooperset,2026-12-25T10:10:51Z
 CVE-2026-138269,33,LOW,7.1,0.66,false,1,0,false,false,false,webpros|whmcs,2026-12-25T04:36:12Z
 CVE-2026-159651,32,LOW,7.0,0.00,false,2,0,false,false,false,anacron|itzur,2026-12-25T08:15:02Z
 CVE-2026-149781,32,LOW,6.8,0.52,false,1,0,false,false,false,pydantic|pydantic-ai|pydantic-ai-harness|pydantic-ai-slim,2026-12-25T06:30:30Z
