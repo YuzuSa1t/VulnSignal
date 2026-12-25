@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="#-what-is-vulnsignal">English</a> · <a href="#-简体中文说明">简体中文</a>
+  <strong>English</strong> · <a href="README_ZH.md">简体中文</a>
 </p>
 
 <p align="center">
@@ -83,30 +83,3 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 - **Public Telemetry Aggregation Only**: VulnSignal only collects, indexes, and summarizes publicly available vulnerability metadata and open-source references from public feeds (CISA, FIRST, CVEProject, GitHub, Exploit-DB, etc.). **This project does NOT host, create, or distribute any exploit payloads or malicious tools.**
 - **Defensive & Authorized Use Only**: All information provided here is strictly for defensive security operations, vulnerability remediation, threat monitoring, and authorized security research. Any unauthorized testing or misuse is strictly prohibited, and the maintainers assume no liability for any consequences resulting from the use of third-party links or data.
 - **Third-Party PoC Warning**: Automated PoC trust ratings are heuristic aids only and do not guarantee safety. Always inspect external repositories inside an isolated sandbox environment.
-
----
-
-## 🇨🇳 简体中文说明
-
-### 💡 项目简介
-每天 NVD 与 GitHub 上都会涌现大量低价值漏洞噪音，同时充斥着伪装成 CVE PoC 的钓鱼木马仓库。
-
-**VulnSignal** 是一个**每 3 小时自动刷新**的实时漏洞威胁情报与利用态势监测平台。它融合 **CISA KEV（在野利用）**、**FIRST EPSS（利用概率）**、**CVEProject / GHSA**、**GitHub PoC 仓库**、**Nuclei 检测模板**、**Exploit-DB**、**Metasploit** 与安全社区舆情，帮助蓝队、安全运营（SecOps）与安全研究员一眼锁定**今天真正值得关注的高危实战漏洞**。
-
-> ⭐ **如果 VulnSignal 帮你节省了每天筛选高危漏洞的时间，欢迎点一个 Star 持续追踪每日自动更新！**
-
-### ✨ 核心亮点
-- **🎯 综合实战优先级评分（`0–100`）**：综合在野利用、EPSS、武器化程度、社区讨论热度与时间衰减，彻底告别纯 CVSS 刷屏。
-- **🛡️ GitHub PoC 可信度评级与防投毒拦截**：自动对公开 PoC 仓库进行多维静态安全评估（`Verified` / `Unverified` / `Suspicious`），默认折叠疑似钓鱼/窃密投毒仓。
-- **📋 7 要素标准漏洞情报卡**：提炼「漏洞名称、漏洞类型、危害等级、漏洞危害、影响范围、修复方案、参考链接」，支持 **EN / 中文** 双语切换与一键复制通报。
-- **⚡ 全类型武器化聚合**：一站式覆盖 GitHub 各语言 PoC 仓库、Nuclei（支持一键复制扫描命令）、Exploit-DB 与 Metasploit 模块。
-- **📡 标准化开放情报出口**：免费提供静态 `JSON`、`CSV` 与分级 `RSS`，可直接接入 SIEM、脚本或 RSS 阅读器。
-
-### 📦 仓库内容说明
-- **[在线交互式看板（支持中英切换）](https://yuzusa1t.github.io/VulnSignal/)**：深色威胁情报终端，支持全屏双栏详情页与 `#/cve/CVE-xxxx` 直链分享
-- [`feeds/latest.json`](feeds/latest.json) / [`feeds/kev_poc.json`](feeds/kev_poc.json) / [`feeds/hot_cves.csv`](feeds/hot_cves.csv)：近 30 天结构化情报数据与高优子集
-- [`cves/`](cves/)：按年份归档的高优漏洞 7 要素 Markdown 情报卡（内置中英双语）
-- [`rss/critical.xml`](https://yuzusa1t.github.io/VulnSignal/rss/critical.xml) · [`rss/all.xml`](https://yuzusa1t.github.io/VulnSignal/rss/all.xml)：高优与全量 RSS 订阅源
-
-### ⚠️ 免责声明
-本项目仅对互联网公开的漏洞情报、官方通告及开源社区公开链接进行自动化采集、去噪与结构化整理，**不存储、不编写、不分发任何漏洞利用载荷或攻击工具**。所有数据仅供安全防御、漏洞排查、应急响应与合法授权的安全研究使用；第三方外链及 PoC 存在潜在风险，请务必在隔离沙箱中自行核验，因违规使用或访问第三方内容产生的一切后果均由使用者自行承担。
