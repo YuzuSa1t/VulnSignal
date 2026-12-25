@@ -24,7 +24,7 @@
 
 Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noise, and many public "CVE PoC" repositories are fake malware lures.
 
-**VulnSignal** cuts through the noise. Updated automatically every **3 hours**, it correlates **CISA KEV**, **FIRST EPSS**, **CVEProject / GHSA**, **GitHub PoCs**, **Nuclei Templates**, **Exploit-DB**, **Metasploit**, and **security researcher telemetry** into a single prioritized intelligence hub — so defenders, SecOps teams, and researchers immediately see **what actually matters today**.
+**VulnSignal** cuts through the noise. Updated automatically every **12 hours**, it correlates **CISA KEV**, **FIRST EPSS**, **CVEProject / GHSA**, **GitHub PoCs**, **Nuclei Templates**, **Exploit-DB**, **Metasploit**, and **security researcher telemetry** into a single prioritized intelligence hub — so defenders, SecOps teams, and researchers immediately see **what actually matters today**.
 
 > ⭐ **If VulnSignal saves you time triaging CVEs or helps you avoid fake PoCs, please give this repository a Star to follow daily automated updates!**
 
@@ -58,7 +58,7 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 ---
 
-## 🔥 Top Hot Signals (Auto-Updated Every 3h)
+## 🔥 Top Hot Signals (Auto-Updated Every 12h)
 
 | Score | CVE | CVSS | EPSS | Signals | GitHub PoC (Verified / Blocked) | Detection |
 | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
