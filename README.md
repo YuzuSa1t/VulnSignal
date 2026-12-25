@@ -50,11 +50,11 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 ---
 
-## 📊 Live Snapshot (`2026-12-25T17:16:40Z`)
+## 📊 Live Snapshot (`2026-12-25T22:59:40Z`)
 
 | 24h Hot Signals | Active CISA KEV | Verified PoC CVEs | Suspicious PoCs Filtered | Nuclei Ready |
 | :---: | :---: | :---: | :---: | :---: |
-| **52** | **74** | **58** | 🛡️ **1** | ⚡ **33** |
+| **59** | **74** | **66** | 🛡️ **1** | ⚡ **33** |
 
 ---
 
@@ -62,14 +62,14 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 | Score | CVE | CVSS | EPSS | Signals | GitHub PoC (Verified / Blocked) | Detection |
 | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
-| **80** | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | 🚨 KEV 💣 MSF  | 🟢 3 | ⚡ Nuclei |
+| **80** | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | 🚨 KEV 💣 MSF  | 🟢 2 | ⚡ Nuclei |
 | **80** | [**CVE-2026-63077**](cves/2026/CVE-2026-63077.md) | `9.8` | `97.0%` | 🚨 KEV 💣 MSF  | 🟢 1 | ⚡ Nuclei |
 | **80** | [**CVE-2026-75650**](cves/2026/CVE-2026-75650.md) | `10.0` | `99.6%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
-| **80** | [**CVE-2026-63030**](cves/2026/CVE-2026-63030.md) | `9.8` | `96.3%` | 🚨 KEV 💣 MSF  | 🟢 1 | ⚡ Nuclei |
-| **78** | [**CVE-2026-109618**](cves/2026/CVE-2026-109618.md) | `9.2` | `100.0%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 4 | ⚡ Nuclei |
+| **78** | [**CVE-2026-109618**](cves/2026/CVE-2026-109618.md) | `9.2` | `100.0%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 5 | ⚡ Nuclei |
 | **78** | [**CVE-2026-109619**](cves/2026/CVE-2026-109619.md) | `9.2` | `100.0%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 3 | ⚡ Nuclei |
 | **78** | [**CVE-2025-29927**](cves/2025/CVE-2025-29927.md) | `9.1` | `99.7%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 0 | ⚡ Nuclei |
 | **75** | [**CVE-2026-105519**](cves/2026/CVE-2026-105519.md) | `8.1` | `99.2%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
+| **74** | [**CVE-2026-127507**](cves/2026/CVE-2026-127507.md) | `9.8` | `50.6%` |  | 🟢 1 | ⚡ Nuclei |
 | **74** | [**CVE-2026-59309**](cves/2026/CVE-2026-59309.md) | `9.8` | `56.0%` |  | 🟢 1 | ⚡ Nuclei |
 | **73** | [**CVE-2025-32463**](cves/2025/CVE-2025-32463.md) | `9.3` | `53.8%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 2 | — |
 
