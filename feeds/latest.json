@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T10:20:01Z",
+  "generated_at": "2026-12-25T10:22:13Z",
   "window_days": 30,
   "total": 126,
   "items": [
@@ -191,7 +191,18 @@
         }
       ],
       "social_posts": [],
-      "ai_brief": null,
+      "ai_brief": {
+        "name_en": ".NET Framework Remote Code Execution Vulnerability",
+        "name_zh": ".NET Framework 远程代码执行漏洞",
+        "vuln_type_en": "Remote Code Execution",
+        "vuln_type_zh": "远程代码执行",
+        "impact_en": "An unauthorized attacker can execute arbitrary code over a network via specially crafted HTTP requests, potentially taking full control of the affected system.",
+        "impact_zh": "未经授权的攻击者可以通过网络发送特制的 HTTP 请求执行任意代码，从而可能完全控制受影响的系统。",
+        "affected_scope_en": "Microsoft .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, and 4.8 (Refer to vendor advisory for specific version mappings)",
+        "affected_scope_zh": "Microsoft .NET Framework 3.5、4.6.2、4.7、4.7.1、4.7.2 及 4.8（具体版本映射详见厂商安全公告）",
+        "remediation_en": "Apply mitigations in accordance with vendor instructions and CISA BOD 26-04 guidance.",
+        "remediation_zh": "按照厂商说明及 CISA BOD 26-04 指导方针应用官方修复或缓解措施。"
+      },
       "actionable_score": 80,
       "priority_tier": "CRITICAL",
       "score_breakdown": {
@@ -290,7 +301,18 @@
         }
       ],
       "social_posts": [],
-      "ai_brief": null,
+      "ai_brief": {
+        "name_en": "WordPress REST API Batch-Route Confusion and SQL Injection RCE Vulnerability",
+        "name_zh": "WordPress REST API 批量路由混淆与 SQL 注入远程代码执行漏洞",
+        "vuln_type_en": "Remote Code Execution",
+        "vuln_type_zh": "远程代码执行 (RCE)",
+        "impact_en": "An attacker can exploit this vulnerability to perform SQL injection and achieve remote code execution on the underlying system.",
+        "impact_zh": "攻击者利用该漏洞可执行 SQL 注入，并在底层系统上实现远程代码执行。",
+        "affected_scope_en": "WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2",
+        "affected_scope_zh": "WordPress 6.9.x 版本（6.9.5 之前）及 7.0.x 版本（7.0.2 之前）",
+        "remediation_en": "Apply mitigations or updates in accordance with vendor instructions and CISA guidance.",
+        "remediation_zh": "按照厂商说明及 CISA 指导应用官方安全补丁或缓解措施。"
+      },
       "actionable_score": 80,
       "priority_tier": "CRITICAL",
       "score_breakdown": {
@@ -397,7 +419,18 @@
         }
       ],
       "social_posts": [],
-      "ai_brief": null,
+      "ai_brief": {
+        "name_en": "SonicWall SMA1000 Appliance Work Place Server-Side Request Forgery Vulnerability",
+        "name_zh": "SonicWall SMA1000 设备工作区服务端请求伪造漏洞",
+        "vuln_type_en": "Server-Side Request Forgery (SSRF)",
+        "vuln_type_zh": "服务端请求伪造 (SSRF)",
+        "impact_en": "A remote unauthenticated attacker can exploit this vulnerability to cause the appliance to send arbitrary requests to unintended locations, potentially leading to internal network compromise or data exfiltration.",
+        "impact_zh": "未经身份验证的远程攻击者可利用该漏洞迫使设备向非预期位置发送任意请求，从而可能导致内网失陷或数据外泄。",
+        "affected_scope_en": "SonicWall SMA1000 versions 12.4.3-03245 through 12.4.3-03434, and 12.5.0-02283 through 12.5.0-02800",
+        "affected_scope_zh": "SonicWall SMA1000 12.4.3-03245 至 12.4.3-03434 版本，以及 12.5.0-02283 至 12.5.0-02800 版本",
+        "remediation_en": "Apply mitigations in accordance with vendor instructions and CISA guidance.",
+        "remediation_zh": "按照厂商说明及相关安全指南应用修复措施。"
+      },
       "actionable_score": 80,
       "priority_tier": "CRITICAL",
       "score_breakdown": {
@@ -490,7 +523,18 @@
       ],
       "pocs": [],
       "social_posts": [],
-      "ai_brief": null,
+      "ai_brief": {
+        "name_en": "Fortinet FortiWeb Path Traversal Authentication Bypass Vulnerability",
+        "name_zh": "Fortinet FortiWeb 路径遍历身份认证绕过漏洞",
+        "vuln_type_en": "Path Traversal",
+        "vuln_type_zh": "路径遍历",
+        "impact_en": "A remote unauthenticated attacker can exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges.",
+        "impact_zh": "未经身份验证的远程攻击者可利用此漏洞绕过身份认证，并以管理员权限执行任意请求。",
+        "affected_scope_en": "Fortinet FortiWeb 8.0.2 through 8.0.5, 7.6.5 through 7.6.9, 7.4.10 through 7.4.13, and 7.2.12",
+        "affected_scope_zh": "Fortinet FortiWeb 8.0.2 至 8.0.5、7.6.5 至 7.6.9、7.4.10 至 7.4.13 以及 7.2.12 版本",
+        "remediation_en": "Apply mitigations in accordance with vendor instructions and CISA BOD 26-04 guidance.",
+        "remediation_zh": "按照厂商说明及 CISA BOD 26-04 指导应用官方缓解措施。"
+      },
       "actionable_score": 80,
       "priority_tier": "CRITICAL",
       "score_breakdown": {
@@ -589,7 +633,18 @@
         }
       ],
       "social_posts": [],
-      "ai_brief": null,
+      "ai_brief": {
+        "name_en": "PHP Stale Internal Request-State Remote Code Execution Vulnerability",
+        "name_zh": "PHP 内部请求状态陈旧导致的远程代码执行漏洞",
+        "vuln_type_en": "Remote Code Execution",
+        "vuln_type_zh": "远程代码执行 (RCE)",
+        "impact_en": "An unauthenticated attacker can exploit stale global state to achieve remote code execution, compromising the confidentiality, integrity, and availability of the system.",
+        "impact_zh": "未经身份验证的攻击者可利用陈旧的全局状态实现远程代码执行，从而破坏系统的机密性、完整性和可用性。",
+        "affected_scope_en": "PHP 8.2.* < 8.2.35, 8.3.* < 8.3.36, 8.4.* < 8.4.27, 8.5.* < 8.5.12",
+        "affected_scope_zh": "PHP 8.2.* < 8.2.35, 8.3.* < 8.3.36, 8.4.* < 8.4.27, 8.5.* < 8.5.12",
+        "remediation_en": "Apply mitigations and updates in accordance with vendor instructions and CISA BOD 26-04 guidelines.",
+        "remediation_zh": "按照厂商说明及 CISA BOD 26-04 指导原则应用官方安全补丁和缓解措施。"
+      },
       "actionable_score": 78,
       "priority_tier": "HIGH",
       "score_breakdown": {
@@ -690,7 +745,18 @@
         }
       ],
       "social_posts": [],
-      "ai_brief": null,
+      "ai_brief": {
+        "name_en": "PHP OOM Memory Corruption Remote Code Execution Vulnerability",
+        "name_zh": "PHP OOM 内存损坏远程代码执行漏洞",
+        "vuln_type_en": "Remote Code Execution",
+        "vuln_type_zh": "远程代码执行",
+        "impact_en": "An attacker can trigger out-of-memory errors to corrupt uninitialized request memory, potentially leading to remote code execution.",
+        "impact_zh": "攻击者可通过触发内存耗尽错误导致未初始化的请求内存损坏，从而可能实现远程代码执行。",
+        "affected_scope_en": "PHP Group PHP 8.2.* < 8.2.35, 8.3.* < 8.3.36, 8.4.* < 8.4.27, 8.5.* < 8.5.12",
+        "affected_scope_zh": "PHP Group PHP 8.2.* < 8.2.35, 8.3.* < 8.3.36, 8.4.* < 8.4.27, 8.5.* < 8.5.12",
+        "remediation_en": "Apply mitigations in accordance with vendor instructions and update to the latest patched versions.",
+        "remediation_zh": "按照厂商说明应用缓解措施，并更新至受支持的安全版本。"
+      },
       "actionable_score": 78,
       "priority_tier": "HIGH",
       "score_breakdown": {
@@ -811,7 +877,18 @@
         }
       ],
       "social_posts": [],
-      "ai_brief": null,
+      "ai_brief": {
+        "name_en": "WebPros cPanel and WHM Authentication Bypass Vulnerability",
+        "name_zh": "WebPros cPanel 与 WHM 身份认证绕过漏洞",
+        "vuln_type_en": "Authentication Bypass",
+        "vuln_type_zh": "身份认证绕过",
+        "impact_en": "Unauthenticated remote attackers can exploit this vulnerability to gain unauthorized administrative access to the control panel, potentially compromising the underlying servers and data.",
+        "impact_zh": "未授权的远程攻击者可利用此漏洞获取控制面板的未授权管理员访问权限，进而可能危及底层服务器及数据安全。",
+        "affected_scope_en": "WebPros cPanel, WHM, and WP2 (WordPress Squared) versions specified in the affected summary.",
+        "affected_scope_zh": "受影响摘要中指定的 WebPros cPanel、WHM 及 WP2 (WordPress Squared) 版本。",
+        "remediation_en": "Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use if mitigations are unavailable.",
+        "remediation_zh": "根据厂商说明应用缓解措施，遵循适用的云服务 BOD 22-01 指导方针，若无缓解措施则停止使用该产品。"
+      },
       "actionable_score": 78,
       "priority_tier": "HIGH",
       "score_breakdown": {
@@ -932,7 +1009,18 @@
         }
       ],
       "social_posts": [],
-      "ai_brief": null,
+      "ai_brief": {
+        "name_en": "Next.js Middleware Authorization Bypass Vulnerability",
+        "name_zh": "Next.js 中间件授权绕过漏洞",
+        "vuln_type_en": "Authorization Bypass",
+        "vuln_type_zh": "身份认证与授权绕过",
+        "impact_en": "An attacker can bypass authorization checks enforced by Next.js middleware, leading to unauthorized access to protected application resources.",
+        "impact_zh": "攻击者可以绕过由 Next.js 中间件实施的授权检查，从而未经授权访问受保护的应用程序资源。",
+        "affected_scope_en": "Next.js starting from 1.11.4 and prior to 12.3.5, 13.5.9, 14.2.25, and 15.2.3",
+        "affected_scope_zh": "Next.js 1.11.4 及以上且早于 12.3.5、13.5.9、14.2.25 和 15.2.3 的版本",
+        "remediation_en": "Upgrade to Next.js version 12.3.5, 13.5.9, 14.2.25, 15.2.3 or later, or prevent external user requests containing the x-middleware-subrequest header from reaching the application.",
+        "remediation_zh": "升级到 Next.js 12.3.5、13.5.9、14.2.25、15.2.3 或更高版本，或阻止包含 x-middleware-subrequest 头的外部用户请求到达应用程序。"
+      },
       "actionable_score": 78,
       "priority_tier": "HIGH",
       "score_breakdown": {

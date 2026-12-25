@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:20:01Z",
+  "generated_at": "2026-12-25T10:22:13Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
@@ -17,13 +17,13 @@
       "status": "ok",
       "items": 1867,
       "recent_30d": 62,
-      "updated_at": "2026-12-25T10:19:25Z"
+      "updated_at": "2026-12-25T10:21:26Z"
     },
     "bluesky": {
       "status": "error",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-25T10:19:25Z"
+      "updated_at": "2026-12-25T10:21:26Z"
     },
     "mastodon": {
       "status": "skipped",
@@ -33,43 +33,43 @@
       "status": "ok",
       "repos": 109,
       "cves": 70,
-      "updated_at": "2026-12-25T10:19:32Z"
+      "updated_at": "2026-12-25T10:21:34Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5058,
       "mode": "cves.json",
-      "updated_at": "2026-12-25T10:19:32Z"
+      "updated_at": "2026-12-25T10:21:35Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-25T10:19:33Z"
+      "updated_at": "2026-12-25T10:21:35Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3247,
-      "updated_at": "2026-12-25T10:19:33Z"
+      "updated_at": "2026-12-25T10:21:35Z"
     },
     "advisories": {
       "status": "ok",
       "fetched": 0,
       "cached": 123,
       "nvd_fallbacks": 3,
-      "updated_at": "2026-12-25T10:19:40Z"
+      "updated_at": "2026-12-25T10:22:03Z"
     },
     "first_epss": {
       "status": "ok",
       "items": 117,
       "errors": 0,
-      "updated_at": "2026-12-25T10:19:40Z"
+      "updated_at": "2026-12-25T10:22:03Z"
     },
     "llm_enricher": {
-      "status": "degraded",
-      "enriched_this_run": 0,
-      "daily_used": 0,
+      "status": "ok",
+      "enriched_this_run": 8,
+      "daily_used": 8,
       "daily_limit": 25,
-      "updated_at": "2026-12-25T10:20:01Z"
+      "updated_at": "2026-12-25T10:22:13Z"
     }
   }
 }

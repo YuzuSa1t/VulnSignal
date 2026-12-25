@@ -50,7 +50,7 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 ---
 
-## 📊 Live Snapshot (`2026-12-25T10:20:01Z`)
+## 📊 Live Snapshot (`2026-12-25T10:22:13Z`)
 
 | 24h Hot Signals | Active CISA KEV | Verified PoC CVEs | Suspicious PoCs Filtered | Nuclei Ready |
 | :---: | :---: | :---: | :---: | :---: |
