@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T10:07:36Z",
+  "generated_at": "2026-12-25T10:10:59Z",
   "window_days": 30,
   "total": 126,
   "items": [
@@ -9,7 +9,7 @@
       "title": ".NET Framework Remote Code Execution Vulnerability",
       "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
       "published_at": "2026-12-08T17:59:34.908Z",
-      "last_activity_at": "2026-12-25T08:38:12Z",
+      "last_activity_at": "2026-12-25T10:02:02Z",
       "cvss": {
         "score": 9.8,
         "severity": "CRITICAL",
@@ -70,104 +70,6 @@
       ],
       "pocs": [
         {
-          "repo": "AabyssZG/NemesIIS-CVE-2026-142748",
-          "url": "https://github.com/AabyssZG/NemesIIS-CVE-2026-142748",
-          "stars": 340,
-          "forks": 146,
-          "language": "Python",
-          "updated_at": "2026-12-20T14:29:28Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "dinosn/CVE-2026-142748",
-          "url": "https://github.com/dinosn/CVE-2026-142748",
-          "stars": 257,
-          "forks": 91,
-          "language": "Python",
-          "updated_at": "2026-12-14T14:13:36Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "ynsmroztas/IISniper",
-          "url": "https://github.com/ynsmroztas/IISniper",
-          "stars": 205,
-          "forks": 55,
-          "language": "Python",
-          "updated_at": "2026-12-11T06:23:25Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "cssxn/CVE-2026-142748",
-          "url": "https://github.com/cssxn/CVE-2026-142748",
-          "stars": 187,
-          "forks": 63,
-          "language": "Python",
-          "updated_at": "2026-12-09T10:33:38Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "bdziyi/CVE-2026-142748",
-          "url": "https://github.com/bdziyi/CVE-2026-142748",
-          "stars": 122,
-          "forks": 89,
-          "language": "Python",
-          "updated_at": "2026-12-10T08:11:23Z",
-          "trust_level": "verified",
-          "trust_score": 80,
-          "reasons_en": [
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
           "repo": "offseq/nemesiis-check",
           "url": "https://github.com/offseq/nemesiis-check",
           "stars": 107,
@@ -188,83 +90,103 @@
           ]
         },
         {
-          "repo": "dr34mhacks/NemesIIS-CVE-2026-142748-POC",
-          "url": "https://github.com/dr34mhacks/NemesIIS-CVE-2026-142748-POC",
-          "stars": 79,
+          "repo": "pseudosu/nemesiis-iocs",
+          "url": "https://github.com/pseudosu/nemesiis-iocs",
+          "stars": 12,
+          "forks": 3,
+          "language": "None",
+          "updated_at": "2026-12-25T10:02:02Z",
+          "trust_level": "unverified",
+          "trust_score": 65,
+          "reasons_en": [
+            "Established researcher account (>180d)",
+            "No executable PoC source code detected (writeup or placeholder)",
+            "Organic community star/fork engagement"
+          ],
+          "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
+            "未检测到可执行源码（可能为纯技术分析或占位仓）",
+            "具备正常的社区 Star/Fork 互动"
+          ]
+        },
+        {
+          "repo": "cicinauramaya/NemesIIS-Mitigation",
+          "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+          "stars": 591,
+          "forks": 33,
+          "language": "None",
+          "updated_at": "2026-12-24T19:04:46Z",
+          "trust_level": "suspicious",
+          "trust_score": 0,
+          "reasons_en": [
+            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
+            "Newly created GitHub account (<30d)",
+            "No executable PoC source code detected (writeup or placeholder)",
+            "Organic community star/fork engagement"
+          ],
+          "reasons_zh": [
+            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
+            "新注册 GitHub 账号（不足 30 天且公开仓库极少）",
+            "未检测到可执行源码（可能为纯技术分析或占位仓）",
+            "具备正常的社区 Star/Fork 互动"
+          ]
+        },
+        {
+          "repo": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+          "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
+          "stars": 466,
+          "forks": 17,
+          "language": "None",
+          "updated_at": "2026-12-24T19:26:27Z",
+          "trust_level": "suspicious",
+          "trust_score": 5,
+          "reasons_en": [
+            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
+            "No executable PoC source code detected (writeup or placeholder)",
+            "Organic community star/fork engagement"
+          ],
+          "reasons_zh": [
+            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
+            "未检测到可执行源码（可能为纯技术分析或占位仓）",
+            "具备正常的社区 Star/Fork 互动"
+          ]
+        },
+        {
+          "repo": "owencherry/CVE-2026-142748-Defender",
+          "url": "https://github.com/owencherry/CVE-2026-142748-Defender",
+          "stars": 463,
           "forks": 32,
-          "language": "Python",
-          "updated_at": "2026-12-11T10:05:11Z",
-          "trust_level": "verified",
-          "trust_score": 100,
+          "language": "None",
+          "updated_at": "2026-12-24T19:29:43Z",
+          "trust_level": "suspicious",
+          "trust_score": 5,
           "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
+            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
+            "No executable PoC source code detected (writeup or placeholder)",
             "Organic community star/fork engagement"
           ],
           "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
+            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
+            "未检测到可执行源码（可能为纯技术分析或占位仓）",
             "具备正常的社区 Star/Fork 互动"
           ]
         },
         {
-          "repo": "axoncs/IIS2heal",
-          "url": "https://github.com/axoncs/IIS2heal",
-          "stars": 77,
-          "forks": 18,
-          "language": "PowerShell",
-          "updated_at": "2026-12-15T22:49:43Z",
-          "trust_level": "verified",
-          "trust_score": 100,
+          "repo": "owencherry/NemesIIS-Shield",
+          "url": "https://github.com/owencherry/NemesIIS-Shield",
+          "stars": 386,
+          "forks": 0,
+          "language": "None",
+          "updated_at": "2026-12-24T19:34:25Z",
+          "trust_level": "suspicious",
+          "trust_score": 0,
           "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable PowerShell PoC source code present",
-            "Organic community star/fork engagement"
+            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
+            "No executable PoC source code detected (writeup or placeholder)"
           ],
           "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 PowerShell 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "Lulztigre/nemesiis-CVE-2026-142748",
-          "url": "https://github.com/Lulztigre/nemesiis-CVE-2026-142748",
-          "stars": 48,
-          "forks": 12,
-          "language": "Python",
-          "updated_at": "2026-12-11T10:09:03Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "stevenyu113228/nemesiis-cve-2026-142748",
-          "url": "https://github.com/stevenyu113228/nemesiis-cve-2026-142748",
-          "stars": 47,
-          "forks": 21,
-          "language": "Python",
-          "updated_at": "2026-12-10T06:37:26Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
+            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
+            "未检测到可执行源码（可能为纯技术分析或占位仓）"
           ]
         }
       ],
@@ -283,13 +205,14 @@
         "KEV",
         "NUCLEI",
         "VERIFIED_POC",
-        "METASPLOIT"
+        "METASPLOIT",
+        "FAKE_POC_ALERT"
       ],
       "poc_summary": {
-        "total": 10,
-        "verified": 10,
-        "unverified": 0,
-        "suspicious": 0
+        "total": 6,
+        "verified": 1,
+        "unverified": 1,
+        "suspicious": 4
       }
     },
     {
@@ -495,6 +418,144 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-136716",
+      "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
+      "description": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.",
+      "published_at": "2026-11-26T00:44:43.920Z",
+      "last_activity_at": "2026-12-23T02:34:14Z",
+      "cvss": {
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "epss": {
+        "score": 0.55343,
+        "percentile": 0.9908
+      },
+      "is_kev": true,
+      "kev_due_date": "2026-11-30",
+      "cwes": [
+        "CWE-754 Improper Check for Unusual or Exceptional Conditions"
+      ],
+      "affected_summary": "Drupal Drupal core (0.0.0 < 10.6.23, 11.0.0 < 11.3.23, 11.4.0 < 11.4.14)",
+      "patched_summary": "drupal/core >= 10.6.23; drupal/core >= 11.3.23; drupal/core >= 11.4.14; drupal/core >= 11.5.0-rc1",
+      "tags": [
+        "composer",
+        "core",
+        "drupal",
+        "drupal-core"
+      ],
+      "references": [
+        {
+          "label": "https://www.drupal.org/sa-core-2026-019",
+          "url": "https://www.drupal.org/sa-core-2026-019"
+        },
+        {
+          "label": "GitHub Security Advisory",
+          "url": "https://github.com/advisories/GHSA-qqvx-wc6h-6prm"
+        },
+        {
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
+        },
+        {
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716"
+        },
+        {
+          "label": "https://github.com/drupal/drupal/commit/073d93313497f890d01a23afe21c42699ee047d6",
+          "url": "https://github.com/drupal/drupal/commit/073d93313497f890d01a23afe21c42699ee047d6"
+        }
+      ],
+      "nuclei": {
+        "has_template": true,
+        "template_path": "http/cves/2026/CVE-2026-136716.yaml",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-136716.yaml"
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [
+        {
+          "repo": "al4n4n/achilles-heel",
+          "url": "https://github.com/al4n4n/achilles-heel",
+          "stars": 18,
+          "forks": 2,
+          "language": "Python",
+          "updated_at": "2026-12-23T02:34:14Z",
+          "trust_level": "verified",
+          "trust_score": 100,
+          "reasons_en": [
+            "Established researcher account (>180d)",
+            "Executable Python PoC source code present",
+            "Organic community star/fork engagement"
+          ],
+          "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
+            "仓库包含可审计的 Python 验证/利用源码",
+            "具备正常的社区 Star/Fork 互动"
+          ]
+        },
+        {
+          "repo": "googlesky/CVE-2026-136716",
+          "url": "https://github.com/googlesky/CVE-2026-136716",
+          "stars": 1,
+          "forks": 0,
+          "language": "Python",
+          "updated_at": "2026-11-26T08:18:38Z",
+          "trust_level": "verified",
+          "trust_score": 90,
+          "reasons_en": [
+            "Established researcher account (>180d)",
+            "Executable Python PoC source code present"
+          ],
+          "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
+            "仓库包含可审计的 Python 验证/利用源码"
+          ]
+        },
+        {
+          "repo": "foxcornlab/drupal-installer-scanner",
+          "url": "https://github.com/foxcornlab/drupal-installer-scanner",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "updated_at": "2026-11-27T04:27:00Z",
+          "trust_level": "verified",
+          "trust_score": 90,
+          "reasons_en": [
+            "Established researcher account (>180d)",
+            "Executable Python PoC source code present"
+          ],
+          "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
+            "仓库包含可审计的 Python 验证/利用源码"
+          ]
+        }
+      ],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 80,
+      "priority_tier": "CRITICAL",
+      "score_breakdown": {
+        "cvss": 24.5,
+        "exploitation": 30.0,
+        "weaponization": 25.0,
+        "social": 0.0,
+        "decay_factor": 1.0
+      },
+      "badges": [
+        "KEV",
+        "NUCLEI",
+        "VERIFIED_POC"
+      ],
+      "poc_summary": {
+        "total": 3,
+        "verified": 3,
+        "unverified": 0,
+        "suspicious": 0
       }
     },
     {
@@ -1030,280 +1091,6 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
-      }
-    },
-    {
-      "cve_id": "CVE-2026-105519",
-      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
-      "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
-      "published_at": "2026-12-10T19:17:29.320Z",
-      "last_activity_at": "2026-12-24T19:26:27Z",
-      "cvss": {
-        "score": 8.1,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
-      },
-      "epss": {
-        "score": 0.9918,
-        "percentile": 0.9994
-      },
-      "is_kev": true,
-      "kev_due_date": "2026-12-13",
-      "cwes": [
-        "CWE-41: Improper Resolution of Path Equivalence"
-      ],
-      "affected_summary": "Microsoft Microsoft Visual Studio 2017 version 15.9 (15.9.0 < 15.9.87); Microsoft Microsoft Visual Studio 2019 version 16.11 (16.11.0 < 16.11.65); Microsoft Microsoft Visual Studio 2022 version 17.14 (17.14.0 < 17.14.47); Microsoft Microsoft Visual Studio 2026 version 18.11 (18.11.0 < 18.11.6)",
-      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "tags": [
-        "microsoft",
-        "windows",
-        "windows-10-version-1607"
-      ],
-      "references": [
-        {
-          "label": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
-        },
-        {
-          "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-h493-m329-h2qp"
-        },
-        {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-        },
-        {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519"
-        },
-        {
-          "label": "https://cert-portal.siemens.com/productcert/html/ssa-135195.html",
-          "url": "https://cert-portal.siemens.com/productcert/html/ssa-135195.html"
-        }
-      ],
-      "nuclei": {
-        "has_template": true,
-        "template_path": "http/cves/2026/CVE-2026-105519.yaml",
-        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-105519.yaml"
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "axoncs/IIS2heal",
-          "url": "https://github.com/axoncs/IIS2heal",
-          "stars": 77,
-          "forks": 18,
-          "language": "PowerShell",
-          "updated_at": "2026-12-15T22:49:43Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable PowerShell PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 PowerShell 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
-          "url": "https://github.com/BLuef0x27/IIS2Bleed-Nemesiis-detection-kit",
-          "stars": 29,
-          "forks": 13,
-          "language": "PowerShell",
-          "updated_at": "2026-12-23T17:26:07Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable PowerShell PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 PowerShell 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
-          "url": "https://github.com/mr-r3b00t/CVE-2026-142748-CVE-2026-105519-IIS-audit",
-          "stars": 25,
-          "forks": 3,
-          "language": "PowerShell",
-          "updated_at": "2026-12-11T10:48:16Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable PowerShell PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 PowerShell 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "tc4dy/CVE-2026-105519-PoC-Exploit",
-          "url": "https://github.com/tc4dy/CVE-2026-105519-PoC-Exploit",
-          "stars": 8,
-          "forks": 3,
-          "language": "Python",
-          "updated_at": "2026-12-21T16:40:36Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "Salehswt/Hunt-NemesIISBleedPass",
-          "url": "https://github.com/Salehswt/Hunt-NemesIISBleedPass",
-          "stars": 4,
-          "forks": 0,
-          "language": "PowerShell",
-          "updated_at": "2026-12-11T18:22:42Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable PowerShell PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 PowerShell 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "cve-2026-105519/cve-2026-105519",
-          "url": "https://github.com/cve-2026-105519/cve-2026-105519",
-          "stars": 2,
-          "forks": 1,
-          "language": "PowerShell",
-          "updated_at": "2026-12-11T15:19:59Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable PowerShell PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 PowerShell 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "hazartaspinar/IIS-Exploit-Pack",
-          "url": "https://github.com/hazartaspinar/IIS-Exploit-Pack",
-          "stars": 2,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-12-22T15:09:06Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "secuvera/security-tools",
-          "url": "https://github.com/secuvera/security-tools",
-          "stars": 2,
-          "forks": 0,
-          "language": "PowerShell",
-          "updated_at": "2026-12-11T12:28:29Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable PowerShell PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 PowerShell 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "cicinauramaya/NemesIIS-Mitigation",
-          "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-          "stars": 591,
-          "forks": 33,
-          "language": "None",
-          "updated_at": "2026-12-24T19:04:46Z",
-          "trust_level": "suspicious",
-          "trust_score": 0,
-          "reasons_en": [
-            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
-            "Newly created GitHub account (<30d)",
-            "No executable PoC source code detected (writeup or placeholder)",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
-            "新注册 GitHub 账号（不足 30 天且公开仓库极少）",
-            "未检测到可执行源码（可能为纯技术分析或占位仓）",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "owencherry/ASPNET-CVE-2026-142748-Hardening",
-          "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
-          "stars": 466,
-          "forks": 17,
-          "language": "None",
-          "updated_at": "2026-12-24T19:26:27Z",
-          "trust_level": "suspicious",
-          "trust_score": 5,
-          "reasons_en": [
-            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
-            "No executable PoC source code detected (writeup or placeholder)",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
-            "未检测到可执行源码（可能为纯技术分析或占位仓）",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 75,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "cvss": 20.2,
-        "exploitation": 30.0,
-        "weaponization": 25.0,
-        "social": 0.0,
-        "decay_factor": 1.0
-      },
-      "badges": [
-        "KEV",
-        "NUCLEI",
-        "VERIFIED_POC",
-        "FAKE_POC_ALERT"
-      ],
-      "poc_summary": {
-        "total": 10,
-        "verified": 8,
-        "unverified": 0,
-        "suspicious": 2
       }
     },
     {
@@ -1888,118 +1675,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-145717",
-      "title": "BIG-IP APM vulnerability",
-      "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
-      "published_at": "2026-12-09T15:39:21.317Z",
-      "last_activity_at": "2026-12-24T09:27:45Z",
-      "cvss": {
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
-      },
-      "epss": {
-        "score": 0.13865,
-        "percentile": 0.9673
-      },
-      "is_kev": true,
-      "kev_due_date": "2026-12-12",
-      "cwes": [
-        "CWE-95 Improper Neutralization of Directives in Dynamically Evaluated Code"
-      ],
-      "affected_summary": "F5 BIG-IP (21.1.0 < 21.1.0.4.0.48.3-EHF, 17.5.0 < *, 17.1.0 < *)",
-      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "tags": [
-        "big-ip",
-        "big-ip-apm",
-        "f5"
-      ],
-      "references": [
-        {
-          "label": "https://my.f5.com/manage/s/article/K000163963",
-          "url": "https://my.f5.com/manage/s/article/K000163963"
-        },
-        {
-          "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-wr63-7jq2-93pr"
-        },
-        {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
-        },
-        {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717"
-        },
-        {
-          "label": "https://github.com/advisories/GHSA-wr63-7jq2-93pr",
-          "url": "https://github.com/advisories/GHSA-wr63-7jq2-93pr"
-        }
-      ],
-      "nuclei": {
-        "has_template": false
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717",
-          "url": "https://github.com/CaptainAI-Labs/BIG-IP-F5-CVE-2026-145717",
-          "stars": 12,
-          "forks": 3,
-          "language": "Python",
-          "updated_at": "2026-12-24T09:27:45Z",
-          "trust_level": "verified",
-          "trust_score": 80,
-          "reasons_en": [
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "dinosn/CVE-2026-145717",
-          "url": "https://github.com/dinosn/CVE-2026-145717",
-          "stars": 4,
-          "forks": 2,
-          "language": "Python",
-          "updated_at": "2026-12-17T17:22:03Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 70,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "cvss": 24.5,
-        "exploitation": 30.0,
-        "weaponization": 15.0,
-        "social": 0.0,
-        "decay_factor": 1.0
-      },
-      "badges": [
-        "KEV",
-        "VERIFIED_POC"
-      ],
-      "poc_summary": {
-        "total": 2,
-        "verified": 2,
-        "unverified": 0,
-        "suspicious": 0
-      }
-    },
-    {
       "cve_id": "CVE-2025-46337",
       "title": "SQL injection in ADOdb PostgreSQL driver pg_insert_id() method",
       "description": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.",
@@ -2191,208 +1866,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-145693",
-      "title": "Microsoft Exchange Server Spoofing Vulnerability",
-      "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-      "published_at": "2026-12-07T18:51:33.669Z",
-      "last_activity_at": "2026-12-22T15:48:40Z",
-      "cvss": {
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C"
-      },
-      "epss": {
-        "score": 0.30282,
-        "percentile": 0.9832
-      },
-      "is_kev": true,
-      "kev_due_date": "2026-12-10",
-      "cwes": [
-        "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
-      ],
-      "affected_summary": "Microsoft Microsoft Exchange Server Subscription Edition RTM (-)",
-      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "tags": [
-        "exchange-server",
-        "microsoft"
-      ],
-      "references": [
-        {
-          "label": "Microsoft Exchange Server Spoofing Vulnerability",
-          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
-        },
-        {
-          "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-xfhp-2854-w5g9"
-        },
-        {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
-        },
-        {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693"
-        },
-        {
-          "label": "https://github.com/advisories/GHSA-xfhp-2854-w5g9",
-          "url": "https://github.com/advisories/GHSA-xfhp-2854-w5g9"
-        }
-      ],
-      "nuclei": {
-        "has_template": false
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "slabbdev/exchange-owa-cve-2026-145693",
-          "url": "https://github.com/slabbdev/exchange-owa-cve-2026-145693",
-          "stars": 1,
-          "forks": 0,
-          "language": "PowerShell",
-          "updated_at": "2026-12-09T12:43:12Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable PowerShell PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 PowerShell 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "CVEs-Labs/CVE-2026-145693",
-          "url": "https://github.com/CVEs-Labs/CVE-2026-145693",
-          "stars": 0,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-12-08T18:53:19Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "Fland0ru/CVE-2026-145693-Exploit",
-          "url": "https://github.com/Fland0ru/CVE-2026-145693-Exploit",
-          "stars": 0,
-          "forks": 1,
-          "language": "Python",
-          "updated_at": "2026-12-17T12:23:55Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "ucanml/CVE-2026-145693-poc",
-          "url": "https://github.com/ucanml/CVE-2026-145693-poc",
-          "stars": 0,
-          "forks": 0,
-          "language": "None",
-          "updated_at": "2026-12-07T09:04:36Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable None PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 None 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "hashgraph-online/cve-2026-145693-exchange-owa",
-          "url": "https://github.com/hashgraph-online/cve-2026-145693-exchange-owa",
-          "stars": 0,
-          "forks": 0,
-          "language": "None",
-          "updated_at": "2026-12-11T13:38:00Z",
-          "trust_level": "unverified",
-          "trust_score": 55,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "No executable PoC source code detected (writeup or placeholder)"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "未检测到可执行源码（可能为纯技术分析或占位仓）"
-          ]
-        },
-        {
-          "repo": "ubitquity/cve-2026-145693-exchange-virtual-patch",
-          "url": "https://github.com/ubitquity/cve-2026-145693-exchange-virtual-patch",
-          "stars": 0,
-          "forks": 0,
-          "language": "None",
-          "updated_at": "2026-12-07T21:33:39Z",
-          "trust_level": "unverified",
-          "trust_score": 55,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "No executable PoC source code detected (writeup or placeholder)"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "未检测到可执行源码（可能为纯技术分析或占位仓）"
-          ]
-        },
-        {
-          "repo": "fazilbaig1/CVE-2026-145693-PROD_PATCH",
-          "url": "https://github.com/fazilbaig1/CVE-2026-145693-PROD_PATCH",
-          "stars": 0,
-          "forks": 0,
-          "language": "PowerShell",
-          "updated_at": "2026-12-12T06:46:14Z",
-          "trust_level": "suspicious",
-          "trust_score": 50,
-          "reasons_en": [
-            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
-            "Established researcher account (>180d)",
-            "Executable PowerShell PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 PowerShell 验证/利用源码"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 68,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "cvss": 23.2,
-        "exploitation": 30.0,
-        "weaponization": 15.0,
-        "social": 0.0,
-        "decay_factor": 1.0
-      },
-      "badges": [
-        "KEV",
-        "VERIFIED_POC",
-        "FAKE_POC_ALERT"
-      ],
-      "poc_summary": {
-        "total": 7,
-        "verified": 4,
-        "unverified": 2,
-        "suspicious": 1
-      }
-    },
-    {
       "cve_id": "CVE-2026-43284",
       "title": "xfrm: esp: avoid in-place decrypt on shared skb frags",
       "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: esp: avoid in-place decrypt on shared skb frags\n\nMSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP\nmarks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(),\nso later paths that may modify packet data can first make a private\ncopy. The IPv4/IPv6 datagram append paths did not set this flag when\nsplicing pages into UDP skbs.\n\nThat leaves an ESP-in-UDP packet made from shared pipe pages looking\nlike an ordinary uncloned nonlinear skb. ESP input then takes the no-COW\nfast path for uncloned skbs without a frag_list and decrypts in place\nover data that is not owned privately by the skb.\n\nMark IPv4/IPv6 datagram splice frags with SKBFL_SHARED_FRAG, matching\nTCP. Also make ESP input fall back to skb_cow_data() when the flag is\npresent, so ESP does not decrypt externally backed frags in place.\nPrivate nonlinear skb frags still use the existing fast path.\n\nThis intentionally does not change ESP output. In esp_output_head(),\nthe path that appends the ESP trailer to existing skb tailroom without\ncalling skb_cow_data() is not reachable for nonlinear skbs:\nskb_tailroom() returns zero when skb->data_len is nonzero, while ESP\ntailen is positive. Thus ESP output will either use the separate\ndestination-frag path or fall back to skb_cow_data().",
@@ -2493,11 +1966,13 @@
           "language": "Shell",
           "updated_at": "2026-12-24T22:27:19Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Shell PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Shell 验证/利用源码"
           ]
         }
@@ -2897,11 +2372,13 @@
           "language": "Shell",
           "updated_at": "2026-12-24T22:27:19Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Shell PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Shell 验证/利用源码"
           ]
         }
@@ -2926,213 +2403,6 @@
         "total": 1,
         "verified": 1,
         "unverified": 0,
-        "suspicious": 0
-      }
-    },
-    {
-      "cve_id": "CVE-2026-52910",
-      "title": "bpf: Free reuseport cBPF prog after RCU grace period.",
-      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Free reuseport cBPF prog after RCU grace period.\n\nEulgyu Kim reported the splat below with a repro. [0]\n\nThe repro sets up a UDP reuseport group with a cBPF prog and\nreplaces it with a new one while another thread is sending\na UDP packet to the group.\n\nThe reuseport prog is freed by sk_reuseport_prog_free().\nbpf_prog_put() is called for \"e\"BPF prog to destruct through\nmultiple stages while cBPF prog is freed immediately by\nbpf_release_orig_filter() and bpf_prog_free().\n\nIf a reuseport prog is detached from the setsockopt() path\n(reuseport_attach_prog() or reuseport_detach_prog()),\nsk_reuseport_prog_free() is called without waiting for RCU\nreaders to complete, resulting in various bugs.\n\nLet's defer freeing the reuseport cBPF prog after one RCU\ngrace period.\n\nNote \"e\"BPF prog is safe as is unless the fast path starts\nto touch fields destroyed in bpf_prog_put_deferred() and\n__bpf_prog_put_noref().\n\n[0]:\nBUG: KASAN: vmalloc-out-of-bounds in reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596\nRead of size 4 at addr ffffc9000051e004 by task slowme/10208\nCPU: 6 UID: 1000 PID: 10208 Comm: slowme Not tainted 7.0.0-geb7ac95ff75e #32 PREEMPT(full)\nHardware name: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps fix, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014\nCall Trace:\n <IRQ>\n dump_stack_lvl+0xe8/0x150 lib/dump_stack.c:120\n print_address_description mm/kasan/report.c:378 [inline]\n print_report+0xca/0x240 mm/kasan/report.c:482\n kasan_report+0x118/0x150 mm/kasan/report.c:595\n reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596\n udp4_lib_lookup2+0x3bc/0x950 net/ipv4/udp.c:495\n __udp4_lib_lookup+0x768/0xe20 net/ipv4/udp.c:723\n __udp4_lib_lookup_skb+0x297/0x390 net/ipv4/udp.c:752\n __udp4_lib_rcv+0x1312/0x2620 net/ipv4/udp.c:2752\n ip_protocol_deliver_rcu+0x282/0x440 net/ipv4/ip_input.c:207\n ip_local_deliver_finish+0x3bb/0x6f0 net/ipv4/ip_input.c:241\n NF_HOOK+0x30c/0x3a0 include/linux/netfilter.h:318\n NF_HOOK+0x30c/0x3a0 include/linux/netfilter.h:318\n __netif_receive_skb_one_core net/core/dev.c:6181 [inline]\n __netif_receive_skb net/core/dev.c:6294 [inline]\n process_backlog+0xaa4/0x1960 net/core/dev.c:6645\n __napi_poll+0xae/0x340 net/core/dev.c:7709\n napi_poll net/core/dev.c:7772 [inline]\n net_rx_action+0x5d7/0xf50 net/core/dev.c:7929\n handle_softirqs+0x22b/0x870 kernel/softirq.c:622\n do_softirq+0x76/0xd0 kernel/softirq.c:523\n </IRQ>\n <TASK>\n __local_bh_enable_ip+0xf8/0x130 kernel/softirq.c:450\n local_bh_enable include/linux/bottom_half.h:33 [inline]\n rcu_read_unlock_bh include/linux/rcupdate.h:924 [inline]\n __dev_queue_xmit+0x1dd7/0x3710 net/core/dev.c:4890\n neigh_output include/net/neighbour.h:556 [inline]\n ip_finish_output2+0xca9/0x1070 net/ipv4/ip_output.c:237\n NF_HOOK_COND include/linux/netfilter.h:307 [inline]\n ip_output+0x29f/0x450 net/ipv4/ip_output.c:438\n ip_send_skb+0x45/0xc0 net/ipv4/ip_output.c:1508\n udp_send_skb+0xb04/0x1510 net/ipv4/udp.c:1195\n udp_sendmsg+0x1a71/0x2350 net/ipv4/udp.c:1485\n sock_sendmsg_nosec net/socket.c:727 [inline]\n __sock_sendmsg net/socket.c:742 [inline]\n __sys_sendto+0x554/0x680 net/socket.c:2206\n __do_sys_sendto net/socket.c:2213 [inline]\n __se_sys_sendto net/socket.c:2209 [inline]\n __x64_sys_sendto+0xde/0x100 net/socket.c:2209\n do_syscall_x64 arch/x86/entry/syscall_64.c:63 [inline]\n do_syscall_64+0x160/0xf80 arch/x86/entry/syscall_64.c:94\n entry_SYSCALL_64_after_hwframe+0x77/0x7f\nRIP: 0033:0x415a2d\nCode: b3 66 2e 0f 1f 84 00 00 00 00 00 66 90 f3 0f 1e fa 48 89 f8 48 89 f7 48 89 d6 48 89 ca 4d 89 c2 4d 89 c8 4c 8b 4c 24 08 0f 05 <48> 3d 01 f0 ff ff 73 01 c3 48 c7 c1 b8 ff ff ff f7 d8 64 89 01 48\nRSP: 002b:00007f6bc31e41e8 EFLAGS: 00000212 ORIG_RAX: 000000000000002c\nRAX: ffffffffffffffda RBX: 00007f6bc31e4cdc RCX: 0000000000415a2d\nRDX: 0000000000000001 RSI: 00007f6bc31e421f RDI: 0000000000000003\nRBP: 00007f6bc31e4240 R08: 00007f6bc31e4220 R09: 0000000000000010\nR10: 0000000000000000 R11: \n---truncated---",
-      "published_at": "2026-06-19T14:43:33.952Z",
-      "last_activity_at": "2026-12-24T05:40:43Z",
-      "cvss": {
-        "score": 7.8,
-        "severity": "HIGH",
-        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
-      },
-      "epss": {
-        "score": 0.00668,
-        "percentile": 0.5373
-      },
-      "is_kev": true,
-      "kev_due_date": "2026-12-12",
-      "cwes": [],
-      "affected_summary": "Linux Linux (538950a1b7527a0a52ccd9337e3fcd304f027f13 < 08264d5bba0bdd3a79bc2984fee09286aba0c4eb, 538950a1b7527a0a52ccd9337e3fcd304f027f13 < fec41484e7c2aa7ded44c541bba98872be937754, 538950a1b7527a0a52ccd9337e3fcd304f027f13 < c3e3fddda6b5d9ba505d218b4055e7d8a282ac57, 538950a1b7527a0a52ccd9337e3fcd304f027f13 < f8b8f1d4bb76098e87b8269a0631019648330e6d); Linux Linux (4.5)",
-      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "tags": [
-        "kernel",
-        "linux"
-      ],
-      "references": [
-        {
-          "label": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
-          "url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
-        },
-        {
-          "label": "https://git.kernel.org/stable/c/fec41484e7c2aa7ded44c541bba98872be937754",
-          "url": "https://git.kernel.org/stable/c/fec41484e7c2aa7ded44c541bba98872be937754"
-        },
-        {
-          "label": "https://git.kernel.org/stable/c/c3e3fddda6b5d9ba505d218b4055e7d8a282ac57",
-          "url": "https://git.kernel.org/stable/c/c3e3fddda6b5d9ba505d218b4055e7d8a282ac57"
-        },
-        {
-          "label": "https://git.kernel.org/stable/c/f8b8f1d4bb76098e87b8269a0631019648330e6d",
-          "url": "https://git.kernel.org/stable/c/f8b8f1d4bb76098e87b8269a0631019648330e6d"
-        },
-        {
-          "label": "https://git.kernel.org/stable/c/298db6167f81e9c470a57cf652e4e47757b4293e",
-          "url": "https://git.kernel.org/stable/c/298db6167f81e9c470a57cf652e4e47757b4293e"
-        },
-        {
-          "label": "https://git.kernel.org/stable/c/87dfb977bdb6eaa47e9993a34e18f44970f88b1f",
-          "url": "https://git.kernel.org/stable/c/87dfb977bdb6eaa47e9993a34e18f44970f88b1f"
-        }
-      ],
-      "nuclei": {
-        "has_template": false
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "Markakd/Container_escape",
-          "url": "https://github.com/Markakd/Container_escape",
-          "stars": 53,
-          "forks": 13,
-          "language": "C++",
-          "updated_at": "2026-09-22T19:41:59Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable C++ PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 C++ 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "Dere3046/ScreenOff",
-          "url": "https://github.com/Dere3046/ScreenOff",
-          "stars": 11,
-          "forks": 5,
-          "language": "C",
-          "updated_at": "2026-07-21T04:47:44Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable C PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 C 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "yolkfull/cve-2026-52910-poc",
-          "url": "https://github.com/yolkfull/cve-2026-52910-poc",
-          "stars": 1,
-          "forks": 1,
-          "language": "C",
-          "updated_at": "2026-09-15T01:53:54Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable C PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 C 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "FuckYourAndroid/CVE-2026-52910",
-          "url": "https://github.com/FuckYourAndroid/CVE-2026-52910",
-          "stars": 1,
-          "forks": 1,
-          "language": "C",
-          "updated_at": "2026-12-24T05:40:43Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable C PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 C 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "seguridadentrerios/CVE-2026-52910",
-          "url": "https://github.com/seguridadentrerios/CVE-2026-52910",
-          "stars": 0,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-12-11T11:21:01Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "hashgraph-online/cve-2026-52910-linux-kernel-kev",
-          "url": "https://github.com/hashgraph-online/cve-2026-52910-linux-kernel-kev",
-          "stars": 0,
-          "forks": 0,
-          "language": "None",
-          "updated_at": "2026-12-11T19:35:04Z",
-          "trust_level": "unverified",
-          "trust_score": 55,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "No executable PoC source code detected (writeup or placeholder)"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "未检测到可执行源码（可能为纯技术分析或占位仓）"
-          ]
-        },
-        {
-          "repo": "rifkyards/Container_escape-CVE-2026-80521-CVE-2026-52910",
-          "url": "https://github.com/rifkyards/Container_escape-CVE-2026-80521-CVE-2026-52910",
-          "stars": 0,
-          "forks": 0,
-          "language": "None",
-          "updated_at": "2026-09-22T19:41:59Z",
-          "trust_level": "unverified",
-          "trust_score": 55,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "No executable PoC source code detected (writeup or placeholder)"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "未检测到可执行源码（可能为纯技术分析或占位仓）"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 64,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "cvss": 19.5,
-        "exploitation": 30.0,
-        "weaponization": 15.0,
-        "social": 0.0,
-        "decay_factor": 1.0
-      },
-      "badges": [
-        "KEV",
-        "VERIFIED_POC"
-      ],
-      "poc_summary": {
-        "total": 7,
-        "verified": 5,
-        "unverified": 2,
         "suspicious": 0
       }
     },
@@ -3396,264 +2666,164 @@
       }
     },
     {
-      "cve_id": "CVE-2026-147577",
-      "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2,...",
-      "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
-      "published_at": "2026-12-09T21:57:49.429Z",
-      "last_activity_at": "2026-12-17T12:24:38Z",
+      "cve_id": "CVE-2026-105519",
+      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+      "published_at": "2026-12-10T19:17:29.320Z",
+      "last_activity_at": "2026-12-24T19:34:25Z",
       "cvss": {
-        "score": 9.6,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
+        "score": 8.1,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
       },
       "epss": {
-        "score": 0.10608,
-        "percentile": 0.9604
+        "score": 0.9918,
+        "percentile": 0.9994
       },
       "is_kev": true,
       "kev_due_date": "2026-12-13",
       "cwes": [
-        "Execute unauthorized code or commands"
+        "CWE-41: Improper Resolution of Path Equivalence"
       ],
-      "affected_summary": "Fortinet FortiAnalyzer (8.0.1 <= 8.0.2, 7.6.8); Fortinet FortiAnalyzer Cloud (8.0.1 <= 8.0.2, 7.6.8); Fortinet FortiManager (8.0.1 <= 8.0.2, 7.6.8); Fortinet FortiManager Cloud (8.0.1 <= 8.0.2, 7.6.8)",
+      "affected_summary": "Microsoft Microsoft Visual Studio 2017 version 15.9 (15.9.0 < 15.9.87); Microsoft Microsoft Visual Studio 2019 version 16.11 (16.11.0 < 16.11.65); Microsoft Microsoft Visual Studio 2022 version 17.14 (17.14.0 < 17.14.47); Microsoft Microsoft Visual Studio 2026 version 18.11 (18.11.0 < 18.11.6)",
       "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "tags": [
-        "fortianalyzer",
-        "fortianalyzer-and-fortimanager",
-        "fortianalyzer-cloud",
-        "fortimanager",
-        "fortimanager-cloud",
-        "fortinet"
+        "microsoft",
+        "windows",
+        "windows-10-version-1607"
       ],
       "references": [
         {
-          "label": "https://fortiguard.fortinet.com/psirt/#9222",
-          "url": "https://fortiguard.fortinet.com/psirt/#9222"
+          "label": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519"
         },
         {
           "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-x8ww-qjvr-29h7"
+          "url": "https://github.com/advisories/GHSA-h493-m329-h2qp"
         },
         {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
         },
         {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577"
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519"
         },
         {
-          "label": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
-          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290"
+          "label": "https://cert-portal.siemens.com/productcert/html/ssa-135195.html",
+          "url": "https://cert-portal.siemens.com/productcert/html/ssa-135195.html"
         }
       ],
       "nuclei": {
-        "has_template": false
+        "has_template": true,
+        "template_path": "http/cves/2026/CVE-2026-105519.yaml",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-105519.yaml"
       },
       "exploitdb": [],
       "metasploit": [],
       "pocs": [
         {
-          "repo": "Fland0ru/CVE-2026-147577-Exploit",
-          "url": "https://github.com/Fland0ru/CVE-2026-147577-Exploit",
-          "stars": 0,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-12-17T12:24:38Z",
-          "trust_level": "verified",
-          "trust_score": 70,
+          "repo": "cicinauramaya/NemesIIS-Mitigation",
+          "url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
+          "stars": 591,
+          "forks": 33,
+          "language": "None",
+          "updated_at": "2026-12-24T19:04:46Z",
+          "trust_level": "suspicious",
+          "trust_score": 0,
           "reasons_en": [
-            "Executable Python PoC source code present"
+            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
+            "Newly created GitHub account (<30d)",
+            "No executable PoC source code detected (writeup or placeholder)",
+            "Organic community star/fork engagement"
           ],
           "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码"
+            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
+            "新注册 GitHub 账号（不足 30 天且公开仓库极少）",
+            "未检测到可执行源码（可能为纯技术分析或占位仓）",
+            "具备正常的社区 Star/Fork 互动"
           ]
         },
         {
-          "repo": "dexteon/CVE-2026-147577-poc",
-          "url": "https://github.com/dexteon/CVE-2026-147577-poc",
-          "stars": 0,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-12-12T10:08:12Z",
-          "trust_level": "verified",
-          "trust_score": 90,
+          "repo": "owencherry/ASPNET-CVE-2026-142748-Hardening",
+          "url": "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
+          "stars": 466,
+          "forks": 17,
+          "language": "None",
+          "updated_at": "2026-12-24T19:26:27Z",
+          "trust_level": "suspicious",
+          "trust_score": 5,
           "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present"
+            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
+            "No executable PoC source code detected (writeup or placeholder)",
+            "Organic community star/fork engagement"
           ],
           "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码"
+            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
+            "未检测到可执行源码（可能为纯技术分析或占位仓）",
+            "具备正常的社区 Star/Fork 互动"
           ]
         },
         {
-          "repo": "hashgraph-online/cve-2026-147577-fortimanager-auth-bypass",
-          "url": "https://github.com/hashgraph-online/cve-2026-147577-fortimanager-auth-bypass",
-          "stars": 0,
+          "repo": "owencherry/CVE-2026-142748-Defender",
+          "url": "https://github.com/owencherry/CVE-2026-142748-Defender",
+          "stars": 463,
+          "forks": 32,
+          "language": "None",
+          "updated_at": "2026-12-24T19:29:43Z",
+          "trust_level": "suspicious",
+          "trust_score": 5,
+          "reasons_en": [
+            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
+            "No executable PoC source code detected (writeup or placeholder)",
+            "Organic community star/fork engagement"
+          ],
+          "reasons_zh": [
+            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
+            "未检测到可执行源码（可能为纯技术分析或占位仓）",
+            "具备正常的社区 Star/Fork 互动"
+          ]
+        },
+        {
+          "repo": "owencherry/NemesIIS-Shield",
+          "url": "https://github.com/owencherry/NemesIIS-Shield",
+          "stars": 386,
           "forks": 0,
           "language": "None",
-          "updated_at": "2026-12-11T13:38:02Z",
-          "trust_level": "unverified",
-          "trust_score": 55,
+          "updated_at": "2026-12-24T19:34:25Z",
+          "trust_level": "suspicious",
+          "trust_score": 0,
           "reasons_en": [
-            "Established researcher account (>180d)",
+            "Contains pre-compiled Windows binary (.exe/.msi/.dll) in repo or releases",
             "No executable PoC source code detected (writeup or placeholder)"
           ],
           "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "未检测到可执行源码（可能为纯技术分析或占位仓）"
-          ]
-        },
-        {
-          "repo": "ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste",
-          "url": "https://github.com/ansonhsu-ai/fortimanager-fortianalyzer-cve-2026-147577-ste",
-          "stars": 0,
-          "forks": 0,
-          "language": "None",
-          "updated_at": "2026-12-10T10:00:22Z",
-          "trust_level": "unverified",
-          "trust_score": 55,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "No executable PoC source code detected (writeup or placeholder)"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
+            "仓库或 Release 附件包含可疑预编译二进制文件（.exe/.msi/.dll）",
             "未检测到可执行源码（可能为纯技术分析或占位仓）"
           ]
         }
       ],
       "social_posts": [],
       "ai_brief": null,
-      "actionable_score": 62,
+      "actionable_score": 60,
       "priority_tier": "HIGH",
       "score_breakdown": {
-        "cvss": 24.0,
+        "cvss": 20.2,
         "exploitation": 30.0,
-        "weaponization": 15.0,
-        "social": 0.0,
-        "decay_factor": 0.9
-      },
-      "badges": [
-        "KEV",
-        "VERIFIED_POC"
-      ],
-      "poc_summary": {
-        "total": 4,
-        "verified": 2,
-        "unverified": 2,
-        "suspicious": 0
-      }
-    },
-    {
-      "cve_id": "CVE-2026-131530",
-      "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
-      "description": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.\r\n\r\nThis vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system.\r\nNote: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined,&nbsp;could result in an attacker elevating privileges to root. The fixed software that is mentioned in this advisory blocks the whole attack chain.",
-      "published_at": "2026-12-09T16:22:02.652Z",
-      "last_activity_at": "2026-12-22T09:39:50Z",
-      "cvss": {
-        "score": 6.5,
-        "severity": "MEDIUM",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
-      },
-      "epss": {
-        "score": 0.10178,
-        "percentile": 0.9592
-      },
-      "is_kev": true,
-      "kev_due_date": "2026-12-12",
-      "cwes": [
-        "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
-      ],
-      "affected_summary": "Cisco Cisco Secure Email (14.0.0-698, 13.5.1-277, 13.0.0-392, 14.2.0-620)",
-      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "tags": [
-        "cisco",
-        "cisco-secure-email",
-        "secure-email-gateway"
-      ],
-      "references": [
-        {
-          "label": "cisco-sa-esa-code-inj-8zUTerfW",
-          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
-        },
-        {
-          "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-6hc7-hwmv-jgqp"
-        },
-        {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
-        },
-        {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530"
-        },
-        {
-          "label": "https://github.com/advisories/GHSA-6hc7-hwmv-jgqp",
-          "url": "https://github.com/advisories/GHSA-6hc7-hwmv-jgqp"
-        }
-      ],
-      "nuclei": {
-        "has_template": false
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "slabbdev/cisco-esa-cve-2026-131530",
-          "url": "https://github.com/slabbdev/cisco-esa-cve-2026-131530",
-          "stars": 0,
-          "forks": 0,
-          "language": "Shell",
-          "updated_at": "2026-12-10T10:26:53Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable Shell PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Shell 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "maxprog-svg/CVE-2026-131530",
-          "url": "https://github.com/maxprog-svg/CVE-2026-131530",
-          "stars": 0,
-          "forks": 0,
-          "language": "None",
-          "updated_at": "2026-12-22T09:39:50Z",
-          "trust_level": "unverified",
-          "trust_score": 35,
-          "reasons_en": [
-            "No executable PoC source code detected (writeup or placeholder)"
-          ],
-          "reasons_zh": [
-            "未检测到可执行源码（可能为纯技术分析或占位仓）"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 61,
-      "priority_tier": "HIGH",
-      "score_breakdown": {
-        "cvss": 16.2,
-        "exploitation": 30.0,
-        "weaponization": 15.0,
+        "weaponization": 10.0,
         "social": 0.0,
         "decay_factor": 1.0
       },
       "badges": [
         "KEV",
-        "VERIFIED_POC"
+        "NUCLEI",
+        "FAKE_POC_ALERT"
       ],
       "poc_summary": {
-        "total": 2,
-        "verified": 1,
-        "unverified": 1,
-        "suspicious": 0
+        "total": 4,
+        "verified": 0,
+        "unverified": 0,
+        "suspicious": 4
       }
     },
     {
@@ -4830,6 +4000,81 @@
       }
     },
     {
+      "cve_id": "CVE-2026-145693",
+      "title": "Microsoft Exchange Server Spoofing Vulnerability",
+      "description": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+      "published_at": "2026-12-07T18:51:33.669Z",
+      "last_activity_at": "2026-12-22T15:48:40Z",
+      "cvss": {
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:N/E:F/RL:O/RC:C"
+      },
+      "epss": {
+        "score": 0.30282,
+        "percentile": 0.9832
+      },
+      "is_kev": true,
+      "kev_due_date": "2026-12-10",
+      "cwes": [
+        "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+      ],
+      "affected_summary": "Microsoft Microsoft Exchange Server Subscription Edition RTM (-)",
+      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "tags": [
+        "exchange-server",
+        "microsoft"
+      ],
+      "references": [
+        {
+          "label": "Microsoft Exchange Server Spoofing Vulnerability",
+          "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693"
+        },
+        {
+          "label": "GitHub Security Advisory",
+          "url": "https://github.com/advisories/GHSA-xfhp-2854-w5g9"
+        },
+        {
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
+        },
+        {
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145693"
+        },
+        {
+          "label": "https://github.com/advisories/GHSA-xfhp-2854-w5g9",
+          "url": "https://github.com/advisories/GHSA-xfhp-2854-w5g9"
+        }
+      ],
+      "nuclei": {
+        "has_template": false
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 53,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "cvss": 23.2,
+        "exploitation": 30.0,
+        "weaponization": 0.0,
+        "social": 0.0,
+        "decay_factor": 1.0
+      },
+      "badges": [
+        "KEV"
+      ],
+      "poc_summary": {
+        "total": 0,
+        "verified": 0,
+        "unverified": 0,
+        "suspicious": 0
+      }
+    },
+    {
       "cve_id": "CVE-2023-45648",
       "title": "Apache Tomcat: Trailer header parsing too lenient",
       "description": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially \ncrafted, invalid trailer header could cause Tomcat to treat a single \nrequest as multiple requests leading to the possibility of request \nsmuggling when behind a reverse proxy.\n\nOlder, EOL versions may also be affected.\n\n\nUsers are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
@@ -5567,6 +4812,83 @@
       }
     },
     {
+      "cve_id": "CVE-2026-52910",
+      "title": "bpf: Free reuseport cBPF prog after RCU grace period.",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nbpf: Free reuseport cBPF prog after RCU grace period.\n\nEulgyu Kim reported the splat below with a repro. [0]\n\nThe repro sets up a UDP reuseport group with a cBPF prog and\nreplaces it with a new one while another thread is sending\na UDP packet to the group.\n\nThe reuseport prog is freed by sk_reuseport_prog_free().\nbpf_prog_put() is called for \"e\"BPF prog to destruct through\nmultiple stages while cBPF prog is freed immediately by\nbpf_release_orig_filter() and bpf_prog_free().\n\nIf a reuseport prog is detached from the setsockopt() path\n(reuseport_attach_prog() or reuseport_detach_prog()),\nsk_reuseport_prog_free() is called without waiting for RCU\nreaders to complete, resulting in various bugs.\n\nLet's defer freeing the reuseport cBPF prog after one RCU\ngrace period.\n\nNote \"e\"BPF prog is safe as is unless the fast path starts\nto touch fields destroyed in bpf_prog_put_deferred() and\n__bpf_prog_put_noref().\n\n[0]:\nBUG: KASAN: vmalloc-out-of-bounds in reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596\nRead of size 4 at addr ffffc9000051e004 by task slowme/10208\nCPU: 6 UID: 1000 PID: 10208 Comm: slowme Not tainted 7.0.0-geb7ac95ff75e #32 PREEMPT(full)\nHardware name: QEMU Ubuntu 24.04 PC v2 (i440FX + PIIX, arch_caps fix, 1996), BIOS 1.16.3-debian-1.16.3-2 04/01/2014\nCall Trace:\n <IRQ>\n dump_stack_lvl+0xe8/0x150 lib/dump_stack.c:120\n print_address_description mm/kasan/report.c:378 [inline]\n print_report+0xca/0x240 mm/kasan/report.c:482\n kasan_report+0x118/0x150 mm/kasan/report.c:595\n reuseport_select_sock+0xedc/0x1220 net/core/sock_reuseport.c:596\n udp4_lib_lookup2+0x3bc/0x950 net/ipv4/udp.c:495\n __udp4_lib_lookup+0x768/0xe20 net/ipv4/udp.c:723\n __udp4_lib_lookup_skb+0x297/0x390 net/ipv4/udp.c:752\n __udp4_lib_rcv+0x1312/0x2620 net/ipv4/udp.c:2752\n ip_protocol_deliver_rcu+0x282/0x440 net/ipv4/ip_input.c:207\n ip_local_deliver_finish+0x3bb/0x6f0 net/ipv4/ip_input.c:241\n NF_HOOK+0x30c/0x3a0 include/linux/netfilter.h:318\n NF_HOOK+0x30c/0x3a0 include/linux/netfilter.h:318\n __netif_receive_skb_one_core net/core/dev.c:6181 [inline]\n __netif_receive_skb net/core/dev.c:6294 [inline]\n process_backlog+0xaa4/0x1960 net/core/dev.c:6645\n __napi_poll+0xae/0x340 net/core/dev.c:7709\n napi_poll net/core/dev.c:7772 [inline]\n net_rx_action+0x5d7/0xf50 net/core/dev.c:7929\n handle_softirqs+0x22b/0x870 kernel/softirq.c:622\n do_softirq+0x76/0xd0 kernel/softirq.c:523\n </IRQ>\n <TASK>\n __local_bh_enable_ip+0xf8/0x130 kernel/softirq.c:450\n local_bh_enable include/linux/bottom_half.h:33 [inline]\n rcu_read_unlock_bh include/linux/rcupdate.h:924 [inline]\n __dev_queue_xmit+0x1dd7/0x3710 net/core/dev.c:4890\n neigh_output include/net/neighbour.h:556 [inline]\n ip_finish_output2+0xca9/0x1070 net/ipv4/ip_output.c:237\n NF_HOOK_COND include/linux/netfilter.h:307 [inline]\n ip_output+0x29f/0x450 net/ipv4/ip_output.c:438\n ip_send_skb+0x45/0xc0 net/ipv4/ip_output.c:1508\n udp_send_skb+0xb04/0x1510 net/ipv4/udp.c:1195\n udp_sendmsg+0x1a71/0x2350 net/ipv4/udp.c:1485\n sock_sendmsg_nosec net/socket.c:727 [inline]\n __sock_sendmsg net/socket.c:742 [inline]\n __sys_sendto+0x554/0x680 net/socket.c:2206\n __do_sys_sendto net/socket.c:2213 [inline]\n __se_sys_sendto net/socket.c:2209 [inline]\n __x64_sys_sendto+0xde/0x100 net/socket.c:2209\n do_syscall_x64 arch/x86/entry/syscall_64.c:63 [inline]\n do_syscall_64+0x160/0xf80 arch/x86/entry/syscall_64.c:94\n entry_SYSCALL_64_after_hwframe+0x77/0x7f\nRIP: 0033:0x415a2d\nCode: b3 66 2e 0f 1f 84 00 00 00 00 00 66 90 f3 0f 1e fa 48 89 f8 48 89 f7 48 89 d6 48 89 ca 4d 89 c2 4d 89 c8 4c 8b 4c 24 08 0f 05 <48> 3d 01 f0 ff ff 73 01 c3 48 c7 c1 b8 ff ff ff f7 d8 64 89 01 48\nRSP: 002b:00007f6bc31e41e8 EFLAGS: 00000212 ORIG_RAX: 000000000000002c\nRAX: ffffffffffffffda RBX: 00007f6bc31e4cdc RCX: 0000000000415a2d\nRDX: 0000000000000001 RSI: 00007f6bc31e421f RDI: 0000000000000003\nRBP: 00007f6bc31e4240 R08: 00007f6bc31e4220 R09: 0000000000000010\nR10: 0000000000000000 R11: \n---truncated---",
+      "published_at": "2026-06-19T14:43:33.952Z",
+      "last_activity_at": "2026-12-21T20:31:03Z",
+      "cvss": {
+        "score": 7.8,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "epss": {
+        "score": 0.00668,
+        "percentile": 0.5373
+      },
+      "is_kev": true,
+      "kev_due_date": "2026-12-12",
+      "cwes": [],
+      "affected_summary": "Linux Linux (538950a1b7527a0a52ccd9337e3fcd304f027f13 < 08264d5bba0bdd3a79bc2984fee09286aba0c4eb, 538950a1b7527a0a52ccd9337e3fcd304f027f13 < fec41484e7c2aa7ded44c541bba98872be937754, 538950a1b7527a0a52ccd9337e3fcd304f027f13 < c3e3fddda6b5d9ba505d218b4055e7d8a282ac57, 538950a1b7527a0a52ccd9337e3fcd304f027f13 < f8b8f1d4bb76098e87b8269a0631019648330e6d); Linux Linux (4.5)",
+      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "tags": [
+        "kernel",
+        "linux"
+      ],
+      "references": [
+        {
+          "label": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb",
+          "url": "https://git.kernel.org/stable/c/08264d5bba0bdd3a79bc2984fee09286aba0c4eb"
+        },
+        {
+          "label": "https://git.kernel.org/stable/c/fec41484e7c2aa7ded44c541bba98872be937754",
+          "url": "https://git.kernel.org/stable/c/fec41484e7c2aa7ded44c541bba98872be937754"
+        },
+        {
+          "label": "https://git.kernel.org/stable/c/c3e3fddda6b5d9ba505d218b4055e7d8a282ac57",
+          "url": "https://git.kernel.org/stable/c/c3e3fddda6b5d9ba505d218b4055e7d8a282ac57"
+        },
+        {
+          "label": "https://git.kernel.org/stable/c/f8b8f1d4bb76098e87b8269a0631019648330e6d",
+          "url": "https://git.kernel.org/stable/c/f8b8f1d4bb76098e87b8269a0631019648330e6d"
+        },
+        {
+          "label": "https://git.kernel.org/stable/c/298db6167f81e9c470a57cf652e4e47757b4293e",
+          "url": "https://git.kernel.org/stable/c/298db6167f81e9c470a57cf652e4e47757b4293e"
+        },
+        {
+          "label": "https://git.kernel.org/stable/c/87dfb977bdb6eaa47e9993a34e18f44970f88b1f",
+          "url": "https://git.kernel.org/stable/c/87dfb977bdb6eaa47e9993a34e18f44970f88b1f"
+        }
+      ],
+      "nuclei": {
+        "has_template": false
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 50,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "cvss": 19.5,
+        "exploitation": 30.0,
+        "weaponization": 0.0,
+        "social": 0.0,
+        "decay_factor": 1.0
+      },
+      "badges": [
+        "KEV"
+      ],
+      "poc_summary": {
+        "total": 0,
+        "verified": 0,
+        "unverified": 0,
+        "suspicious": 0
+      }
+    },
+    {
       "cve_id": "CVE-2024-38474",
       "title": "Apache HTTP Server weakness with encoded question marks in backreferences",
       "description": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in\ndirectories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI.\n\nUsers are recommended to upgrade to version 2.4.60, which fixes this issue.\n\nSome RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
@@ -6042,117 +5364,6 @@
         "total": 0,
         "verified": 0,
         "unverified": 0,
-        "suspicious": 0
-      }
-    },
-    {
-      "cve_id": "CVE-2026-0342",
-      "title": "PAN-OS: Improper Signature Validation Vulnerability",
-      "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.",
-      "published_at": "2026-12-09T22:39:01.361Z",
-      "last_activity_at": "2026-12-11T13:38:00Z",
-      "cvss": {
-        "score": 8.3,
-        "severity": "HIGH",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red"
-      },
-      "epss": {
-        "score": 0.04342,
-        "percentile": 0.9174
-      },
-      "is_kev": true,
-      "kev_due_date": "2026-12-24",
-      "cwes": [
-        "CWE-347: Improper Verification of Cryptographic Signature"
-      ],
-      "affected_summary": "Palo Alto Networks Cloud NGFW; Palo Alto Networks PAN-OS (12.2.0 < 12.2.4-h5, 12.1.0 < 12.1.11-h1, 11.2.0 < 11.2.16-h4, 11.1.0 < 11.1.16-h8); Palo Alto Networks Prisma Access (12.1.0 < 12.1.10-h7, 11.2.0 < 11.2.7-h26, 10.2.0 < 10.2.10-h46)",
-      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
-      "tags": [
-        "cloud-ngfw",
-        "palo-alto-networks",
-        "pan-os",
-        "prisma-access"
-      ],
-      "references": [
-        {
-          "label": "https://security.paloaltonetworks.com/CVE-2026-0342",
-          "url": "https://security.paloaltonetworks.com/CVE-2026-0342"
-        },
-        {
-          "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-p6w6-23f4-735x"
-        },
-        {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
-        },
-        {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342"
-        },
-        {
-          "label": "https://github.com/advisories/GHSA-p6w6-23f4-735x",
-          "url": "https://github.com/advisories/GHSA-p6w6-23f4-735x"
-        }
-      ],
-      "nuclei": {
-        "has_template": false
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook",
-          "url": "https://github.com/donxud/PAN-OS-CVE-2026-0342-Defensive-Playbook",
-          "stars": 1,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-12-10T14:53:54Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "hashgraph-online/cve-2026-0342-pan-os-saml",
-          "url": "https://github.com/hashgraph-online/cve-2026-0342-pan-os-saml",
-          "stars": 0,
-          "forks": 0,
-          "language": "None",
-          "updated_at": "2026-12-11T13:38:00Z",
-          "trust_level": "unverified",
-          "trust_score": 35,
-          "reasons_en": [
-            "No executable PoC source code detected (writeup or placeholder)"
-          ],
-          "reasons_zh": [
-            "未检测到可执行源码（可能为纯技术分析或占位仓）"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 49,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "cvss": 20.8,
-        "exploitation": 30.0,
-        "weaponization": 15.0,
-        "social": 0.0,
-        "decay_factor": 0.75
-      },
-      "badges": [
-        "KEV",
-        "VERIFIED_POC"
-      ],
-      "poc_summary": {
-        "total": 2,
-        "verified": 1,
-        "unverified": 1,
         "suspicious": 0
       }
     },
@@ -6861,120 +6072,6 @@
       }
     },
     {
-      "cve_id": "CVE-2026-61500",
-      "title": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key",
-      "description": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
-      "published_at": "2026-07-13T17:21:55.747Z",
-      "last_activity_at": "2026-12-01T19:38:34Z",
-      "cvss": {
-        "score": 9.3,
-        "severity": "CRITICAL",
-        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
-      },
-      "epss": {
-        "score": 0.55588,
-        "percentile": 0.9909
-      },
-      "is_kev": true,
-      "kev_due_date": "2026-12-03",
-      "cwes": [
-        "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)"
-      ],
-      "affected_summary": "rejetto hfs (3.0.0 < 3.2.1)",
-      "patched_summary": "hfs >= 3.2.1",
-      "tags": [
-        "hfs",
-        "http-file-server-(hfs)",
-        "npm",
-        "rejetto"
-      ],
-      "references": [
-        {
-          "label": "hfs v3.2.1 Release Notes",
-          "url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
-        },
-        {
-          "label": "https://www.vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-k",
-          "url": "https://www.vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-key"
-        },
-        {
-          "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-xxrm-3f86-v97j"
-        },
-        {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
-        },
-        {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500"
-        }
-      ],
-      "nuclei": {
-        "has_template": true,
-        "template_path": "http/cves/2026/CVE-2026-61500.yaml",
-        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-61500.yaml"
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "aramosf/CVE-2026-61500",
-          "url": "https://github.com/aramosf/CVE-2026-61500",
-          "stars": 1,
-          "forks": 1,
-          "language": "Python",
-          "updated_at": "2026-09-26T15:32:14Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "foxcornlab/hfs-scanner",
-          "url": "https://github.com/foxcornlab/hfs-scanner",
-          "stars": 1,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-12-01T04:26:26Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 47,
-      "priority_tier": "MEDIUM",
-      "score_breakdown": {
-        "cvss": 23.2,
-        "exploitation": 30.0,
-        "weaponization": 25.0,
-        "social": 0.0,
-        "decay_factor": 0.6
-      },
-      "badges": [
-        "KEV",
-        "NUCLEI",
-        "VERIFIED_POC"
-      ],
-      "poc_summary": {
-        "total": 2,
-        "verified": 2,
-        "unverified": 0,
-        "suspicious": 0
-      }
-    },
-    {
       "cve_id": "CVE-2026-129243",
       "title": "GeoServer: Service security rules bypassed with a prefixed service name such as x/WFS",
       "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2.",
@@ -7036,7 +6133,46 @@
           "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploit/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
         }
       ],
-      "pocs": [],
+      "pocs": [
+        {
+          "repo": "Crypto-Cat/geoserver-unauth-rce-poc",
+          "url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
+          "stars": 43,
+          "forks": 13,
+          "language": "Python",
+          "updated_at": "2026-11-23T23:14:35Z",
+          "trust_level": "verified",
+          "trust_score": 100,
+          "reasons_en": [
+            "Established researcher account (>180d)",
+            "Executable Python PoC source code present",
+            "Organic community star/fork engagement"
+          ],
+          "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
+            "仓库包含可审计的 Python 验证/利用源码",
+            "具备正常的社区 Star/Fork 互动"
+          ]
+        },
+        {
+          "repo": "foxcornlab/geoserver-scanner",
+          "url": "https://github.com/foxcornlab/geoserver-scanner",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "updated_at": "2026-11-28T04:26:26Z",
+          "trust_level": "verified",
+          "trust_score": 90,
+          "reasons_en": [
+            "Established researcher account (>180d)",
+            "Executable Python PoC source code present"
+          ],
+          "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
+            "仓库包含可审计的 Python 验证/利用源码"
+          ]
+        }
+      ],
       "social_posts": [],
       "ai_brief": null,
       "actionable_score": 46,
@@ -7051,11 +6187,12 @@
       "badges": [
         "KEV",
         "NUCLEI",
+        "VERIFIED_POC",
         "METASPLOIT"
       ],
       "poc_summary": {
-        "total": 0,
-        "verified": 0,
+        "total": 2,
+        "verified": 2,
         "unverified": 0,
         "suspicious": 0
       }
@@ -7126,62 +6263,7 @@
           "url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploit/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
         }
       ],
-      "pocs": [
-        {
-          "repo": "Crypto-Cat/geoserver-unauth-rce-poc",
-          "url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
-          "stars": 43,
-          "forks": 13,
-          "language": "Python",
-          "updated_at": "2026-11-23T23:14:35Z",
-          "trust_level": "verified",
-          "trust_score": 100,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present",
-            "Organic community star/fork engagement"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码",
-            "具备正常的社区 Star/Fork 互动"
-          ]
-        },
-        {
-          "repo": "googlesky/CVE-2026-120705",
-          "url": "https://github.com/googlesky/CVE-2026-120705",
-          "stars": 1,
-          "forks": 1,
-          "language": "Python",
-          "updated_at": "2026-12-01T10:10:48Z",
-          "trust_level": "verified",
-          "trust_score": 90,
-          "reasons_en": [
-            "Established researcher account (>180d)",
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        },
-        {
-          "repo": "foxcornlab/geoserver-scanner",
-          "url": "https://github.com/foxcornlab/geoserver-scanner",
-          "stars": 0,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-11-28T04:26:26Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        }
-      ],
+      "pocs": [],
       "social_posts": [],
       "ai_brief": null,
       "actionable_score": 46,
@@ -7196,12 +6278,11 @@
       "badges": [
         "KEV",
         "NUCLEI",
-        "VERIFIED_POC",
         "METASPLOIT"
       ],
       "poc_summary": {
-        "total": 3,
-        "verified": 3,
+        "total": 0,
+        "verified": 0,
         "unverified": 0,
         "suspicious": 0
       }
@@ -7668,11 +6749,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T06:19:32Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -7940,6 +7023,82 @@
       }
     },
     {
+      "cve_id": "CVE-2026-145717",
+      "title": "BIG-IP APM vulnerability",
+      "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+      "published_at": "2026-12-09T15:39:21.317Z",
+      "last_activity_at": "2026-12-16T01:11:55Z",
+      "cvss": {
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "epss": {
+        "score": 0.13865,
+        "percentile": 0.9673
+      },
+      "is_kev": true,
+      "kev_due_date": "2026-12-12",
+      "cwes": [
+        "CWE-95 Improper Neutralization of Directives in Dynamically Evaluated Code"
+      ],
+      "affected_summary": "F5 BIG-IP (21.1.0 < 21.1.0.4.0.48.3-EHF, 17.5.0 < *, 17.1.0 < *)",
+      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "tags": [
+        "big-ip",
+        "big-ip-apm",
+        "f5"
+      ],
+      "references": [
+        {
+          "label": "https://my.f5.com/manage/s/article/K000163963",
+          "url": "https://my.f5.com/manage/s/article/K000163963"
+        },
+        {
+          "label": "GitHub Security Advisory",
+          "url": "https://github.com/advisories/GHSA-wr63-7jq2-93pr"
+        },
+        {
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
+        },
+        {
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717"
+        },
+        {
+          "label": "https://github.com/advisories/GHSA-wr63-7jq2-93pr",
+          "url": "https://github.com/advisories/GHSA-wr63-7jq2-93pr"
+        }
+      ],
+      "nuclei": {
+        "has_template": false
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 41,
+      "priority_tier": "MEDIUM",
+      "score_breakdown": {
+        "cvss": 24.5,
+        "exploitation": 30.0,
+        "weaponization": 0.0,
+        "social": 0.0,
+        "decay_factor": 0.75
+      },
+      "badges": [
+        "KEV"
+      ],
+      "poc_summary": {
+        "total": 0,
+        "verified": 0,
+        "unverified": 0,
+        "suspicious": 0
+      }
+    },
+    {
       "cve_id": "CVE-2026-154815",
       "title": "Apache IoTDB MCP Server: IoTDB MCP Server strict read-only mode still lets SELECT ... INTO write data",
       "description": "Incorrect Authorization vulnerability in Apache IoTDB MCP Server.\n\n\n\nThis issue affects Apache IoTDB MCP Server: from 0.3.0 before 0.4.0.\n\n\n\nUsers are recommended to upgrade to version 0.4.0, which fixes the issue.",
@@ -8182,8 +7341,8 @@
         {
           "repo": "Nxploited/CVE-2026-14284",
           "url": "https://github.com/Nxploited/CVE-2026-14284",
-          "stars": 1,
-          "forks": 0,
+          "stars": 2,
+          "forks": 1,
           "language": "Python",
           "updated_at": "2026-12-25T04:51:10Z",
           "trust_level": "verified",
@@ -8318,54 +7477,55 @@
       }
     },
     {
-      "cve_id": "CVE-2026-23871",
-      "title": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for...",
-      "description": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
-      "published_at": "2026-11-20T16:03:41.055Z",
-      "last_activity_at": "2026-12-14T14:37:02Z",
+      "cve_id": "CVE-2026-147577",
+      "title": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2,...",
+      "description": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+      "published_at": "2026-12-09T21:57:49.429Z",
+      "last_activity_at": "2026-12-15T10:51:50Z",
       "cvss": {
-        "score": 3.5,
-        "severity": "LOW",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N"
+        "score": 9.6,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C"
       },
       "epss": {
-        "score": 0.02656,
-        "percentile": 0.8658
+        "score": 0.10608,
+        "percentile": 0.9604
       },
       "is_kev": true,
-      "kev_due_date": "2026-12-23",
+      "kev_due_date": "2026-12-13",
       "cwes": [
-        "Server-Side Request Forgery (CWE-918)"
+        "Execute unauthorized code or commands"
       ],
-      "affected_summary": "Facebook WhatsApp Business for Android (2.20.198.3 < 2.26.17.4); Facebook WhatsApp for Android (2.20.198.3 < 2.26.17.4)",
+      "affected_summary": "Fortinet FortiAnalyzer (8.0.1 <= 8.0.2, 7.6.8); Fortinet FortiAnalyzer Cloud (8.0.1 <= 8.0.2, 7.6.8); Fortinet FortiManager (8.0.1 <= 8.0.2, 7.6.8); Fortinet FortiManager Cloud (8.0.1 <= 8.0.2, 7.6.8)",
       "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "tags": [
-        "facebook",
-        "meta-platforms",
-        "whatsapp",
-        "whatsapp-business-for-android",
-        "whatsapp-for-android"
+        "fortianalyzer",
+        "fortianalyzer-and-fortimanager",
+        "fortianalyzer-cloud",
+        "fortimanager",
+        "fortimanager-cloud",
+        "fortinet"
       ],
       "references": [
         {
-          "label": "https://www.facebook.com/security/advisories/cve-2026-23871",
-          "url": "https://www.facebook.com/security/advisories/cve-2026-23871"
-        },
-        {
-          "label": "https://www.whatsapp.com/security/advisories/2026",
-          "url": "https://www.whatsapp.com/security/advisories/2026"
+          "label": "https://fortiguard.fortinet.com/psirt/#9222",
+          "url": "https://fortiguard.fortinet.com/psirt/#9222"
         },
         {
           "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-86jh-mmcr-5q78"
+          "url": "https://github.com/advisories/GHSA-x8ww-qjvr-29h7"
         },
         {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
         },
         {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871"
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577"
+        },
+        {
+          "label": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290",
+          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-290"
         }
       ],
       "nuclei": {
@@ -8373,118 +7533,20 @@
       },
       "exploitdb": [],
       "metasploit": [],
-      "pocs": [
-        {
-          "repo": "fevar54/cve-2026-23871-detections-",
-          "url": "https://github.com/fevar54/cve-2026-23871-detections-",
-          "stars": 0,
-          "forks": 0,
-          "language": "YARA",
-          "updated_at": "2026-12-10T16:22:27Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable YARA PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 YARA 验证/利用源码"
-          ]
-        }
-      ],
+      "pocs": [],
       "social_posts": [],
       "ai_brief": null,
       "actionable_score": 40,
       "priority_tier": "MEDIUM",
       "score_breakdown": {
-        "cvss": 8.8,
+        "cvss": 24.0,
         "exploitation": 30.0,
-        "weaponization": 15.0,
+        "weaponization": 0.0,
         "social": 0.0,
         "decay_factor": 0.75
       },
       "badges": [
-        "KEV",
-        "VERIFIED_POC"
-      ],
-      "poc_summary": {
-        "total": 1,
-        "verified": 1,
-        "unverified": 0,
-        "suspicious": 0
-      }
-    },
-    {
-      "cve_id": "CVE-2026-136716",
-      "title": "Drupal core - Highly critical - Access bypass - SA-CORE-2026-019",
-      "description": "Improper Check for Unusual or Exceptional Conditions vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.23, from 11.0.0 to 11.3.23, from 11.4.0 to 11.4.14.",
-      "published_at": "2026-11-26T00:44:43.920Z",
-      "last_activity_at": "2026-12-01T19:37:29Z",
-      "cvss": {
-        "score": 9.8,
-        "severity": "CRITICAL",
-        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
-      },
-      "epss": {
-        "score": 0.55343,
-        "percentile": 0.9908
-      },
-      "is_kev": true,
-      "kev_due_date": "2026-11-30",
-      "cwes": [
-        "CWE-754 Improper Check for Unusual or Exceptional Conditions"
-      ],
-      "affected_summary": "Drupal Drupal core (0.0.0 < 10.6.23, 11.0.0 < 11.3.23, 11.4.0 < 11.4.14)",
-      "patched_summary": "drupal/core >= 10.6.23; drupal/core >= 11.3.23; drupal/core >= 11.4.14; drupal/core >= 11.5.0-rc1",
-      "tags": [
-        "composer",
-        "core",
-        "drupal",
-        "drupal-core"
-      ],
-      "references": [
-        {
-          "label": "https://www.drupal.org/sa-core-2026-019",
-          "url": "https://www.drupal.org/sa-core-2026-019"
-        },
-        {
-          "label": "GitHub Security Advisory",
-          "url": "https://github.com/advisories/GHSA-qqvx-wc6h-6prm"
-        },
-        {
-          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716"
-        },
-        {
-          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716"
-        },
-        {
-          "label": "https://github.com/drupal/drupal/commit/073d93313497f890d01a23afe21c42699ee047d6",
-          "url": "https://github.com/drupal/drupal/commit/073d93313497f890d01a23afe21c42699ee047d6"
-        }
-      ],
-      "nuclei": {
-        "has_template": true,
-        "template_path": "http/cves/2026/CVE-2026-136716.yaml",
-        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-136716.yaml"
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 39,
-      "priority_tier": "LOW",
-      "score_breakdown": {
-        "cvss": 24.5,
-        "exploitation": 30.0,
-        "weaponization": 10.0,
-        "social": 0.0,
-        "decay_factor": 0.6
-      },
-      "badges": [
-        "KEV",
-        "NUCLEI"
+        "KEV"
       ],
       "poc_summary": {
         "total": 0,
@@ -8812,11 +7874,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T08:06:03Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -8907,11 +7971,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T05:03:54Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -9003,11 +8069,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T02:04:30Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -9502,6 +8570,163 @@
       }
     },
     {
+      "cve_id": "CVE-2026-0342",
+      "title": "PAN-OS: Improper Signature Validation Vulnerability",
+      "description": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode.\n\n\n\nThis issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series).\n\n\n\nThe security risk posed by this issue is partially minimized if you secure access to the management  interface https://docs.paloaltonetworks.com/best-practices/10-1/administrative-access-best-practices/administrative-access-best-practices/deploy-administrative-access-best-practices#id2f3da1a1-21d4-4b15-917b-f3602ff20ba1  and the  User-ID™ Authentication Portal https://knowledgebase.paloaltonetworks.com/KCSArticleDetail  (also known as Captive Portal) by restricting access to only trusted internal IP addresses.\n\n\n\nCloud NGFW is not affected by this vulnerability.",
+      "published_at": "2026-12-09T22:39:01.361Z",
+      "last_activity_at": "2026-12-11T04:55:59Z",
+      "cvss": {
+        "score": 8.3,
+        "severity": "HIGH",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red"
+      },
+      "epss": {
+        "score": 0.04342,
+        "percentile": 0.9174
+      },
+      "is_kev": true,
+      "kev_due_date": "2026-12-24",
+      "cwes": [
+        "CWE-347: Improper Verification of Cryptographic Signature"
+      ],
+      "affected_summary": "Palo Alto Networks Cloud NGFW; Palo Alto Networks PAN-OS (12.2.0 < 12.2.4-h5, 12.1.0 < 12.1.11-h1, 11.2.0 < 11.2.16-h4, 11.1.0 < 11.1.16-h8); Palo Alto Networks Prisma Access (12.1.0 < 12.1.10-h7, 11.2.0 < 11.2.7-h26, 10.2.0 < 10.2.10-h46)",
+      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "tags": [
+        "cloud-ngfw",
+        "palo-alto-networks",
+        "pan-os",
+        "prisma-access"
+      ],
+      "references": [
+        {
+          "label": "https://security.paloaltonetworks.com/CVE-2026-0342",
+          "url": "https://security.paloaltonetworks.com/CVE-2026-0342"
+        },
+        {
+          "label": "GitHub Security Advisory",
+          "url": "https://github.com/advisories/GHSA-p6w6-23f4-735x"
+        },
+        {
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342"
+        },
+        {
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342"
+        },
+        {
+          "label": "https://github.com/advisories/GHSA-p6w6-23f4-735x",
+          "url": "https://github.com/advisories/GHSA-p6w6-23f4-735x"
+        }
+      ],
+      "nuclei": {
+        "has_template": false
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 38,
+      "priority_tier": "LOW",
+      "score_breakdown": {
+        "cvss": 20.8,
+        "exploitation": 30.0,
+        "weaponization": 0.0,
+        "social": 0.0,
+        "decay_factor": 0.75
+      },
+      "badges": [
+        "KEV"
+      ],
+      "poc_summary": {
+        "total": 0,
+        "verified": 0,
+        "unverified": 0,
+        "suspicious": 0
+      }
+    },
+    {
+      "cve_id": "CVE-2026-61500",
+      "title": "Rejetto HFS < 3.2.1 Session Forgery via Predictable Signing Key",
+      "description": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
+      "published_at": "2026-07-13T17:21:55.747Z",
+      "last_activity_at": "2026-12-01T19:38:34Z",
+      "cvss": {
+        "score": 9.3,
+        "severity": "CRITICAL",
+        "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+      },
+      "epss": {
+        "score": 0.55588,
+        "percentile": 0.9909
+      },
+      "is_kev": true,
+      "kev_due_date": "2026-12-03",
+      "cwes": [
+        "Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)"
+      ],
+      "affected_summary": "rejetto hfs (3.0.0 < 3.2.1)",
+      "patched_summary": "hfs >= 3.2.1",
+      "tags": [
+        "hfs",
+        "http-file-server-(hfs)",
+        "npm",
+        "rejetto"
+      ],
+      "references": [
+        {
+          "label": "hfs v3.2.1 Release Notes",
+          "url": "https://github.com/rejetto/hfs/releases/tag/v3.2.1"
+        },
+        {
+          "label": "https://www.vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-k",
+          "url": "https://www.vulncheck.com/advisories/rejetto-hfs-session-forgery-via-predictable-signing-key"
+        },
+        {
+          "label": "GitHub Security Advisory",
+          "url": "https://github.com/advisories/GHSA-xxrm-3f86-v97j"
+        },
+        {
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500"
+        },
+        {
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-61500"
+        }
+      ],
+      "nuclei": {
+        "has_template": true,
+        "template_path": "http/cves/2026/CVE-2026-61500.yaml",
+        "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-61500.yaml"
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 38,
+      "priority_tier": "LOW",
+      "score_breakdown": {
+        "cvss": 23.2,
+        "exploitation": 30.0,
+        "weaponization": 10.0,
+        "social": 0.0,
+        "decay_factor": 0.6
+      },
+      "badges": [
+        "KEV",
+        "NUCLEI"
+      ],
+      "poc_summary": {
+        "total": 0,
+        "verified": 0,
+        "unverified": 0,
+        "suspicious": 0
+      }
+    },
+    {
       "cve_id": "CVE-2026-159430",
       "title": "phpRedisAdmin through 1.29.0 Redis Command Injection via export.php",
       "description": "phpRedisAdmin through 1.29.0 contains a command injection vulnerability in export_redis() in export.php that escapes exported keys and values only with addslashes(), leaving newline characters intact. Attackers who can store keys or values in Redis can embed newlines followed by Redis commands that execute when an administrator replays the export with redis-cli.",
@@ -9687,12 +8912,14 @@
           "language": "Go",
           "updated_at": "2026-12-24T15:59:52Z",
           "trust_level": "verified",
-          "trust_score": 80,
+          "trust_score": 100,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Go PoC source code present",
             "Organic community star/fork engagement"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Go 验证/利用源码",
             "具备正常的社区 Star/Fork 互动"
           ]
@@ -9895,7 +9122,7 @@
       "title": "ipv6: Remove IPV6_ADDRFORM.",
       "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nipv6: Remove IPV6_ADDRFORM.\n\nRecently, IPV6_ADDRFORM has received many AI-driven bug reports.\nFixing them properly would needlessly churn the fast paths in TCP\nand UDP.\n\nIPV6_ADDRFORM was initially introduced in RFC 2133 in 1997,\nbut only two years later, it was removed from RFC 2553 in 1999.\n\nIn 2026, modern applications natively support dual-stack sockets;\nnotably, systemd's socket activation does not use IPV6_ADDRFORM.\n\nAlso, getsockopt(IPV6_ADDRFORM) can be replaced with SO_DOMAIN.\n\nLet's remove IPV6_ADDRFORM.\n\nLater, we can remove sk->sk_prot_creator and revert commit\nc26c192c3d48 (\"udp: properly deal with xfrm encap and ADDRFORM\").",
       "published_at": "2026-12-07T01:19:56.969Z",
-      "last_activity_at": "2026-12-25T10:04:04Z",
+      "last_activity_at": "2026-12-25T10:06:32Z",
       "cvss": {
         "score": 7.8,
         "severity": "HIGH",
@@ -9951,7 +9178,7 @@
           "stars": 0,
           "forks": 0,
           "language": "C",
-          "updated_at": "2026-12-25T10:04:04Z",
+          "updated_at": "2026-12-25T10:06:32Z",
           "trust_level": "verified",
           "trust_score": 70,
           "reasons_en": [
@@ -10066,12 +9293,14 @@
           "language": "Java",
           "updated_at": "2026-12-25T00:19:09Z",
           "trust_level": "verified",
-          "trust_score": 80,
+          "trust_score": 100,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Java PoC source code present",
             "Organic community star/fork engagement"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Java 验证/利用源码",
             "具备正常的社区 Star/Fork 互动"
           ]
@@ -10102,12 +9331,14 @@
           "language": "Java",
           "updated_at": "2026-12-25T09:30:21Z",
           "trust_level": "verified",
-          "trust_score": 80,
+          "trust_score": 100,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Java PoC source code present",
             "Organic community star/fork engagement"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Java 验证/利用源码",
             "具备正常的社区 Star/Fork 互动"
           ]
@@ -10120,11 +9351,13 @@
           "language": "C",
           "updated_at": "2026-12-25T07:36:21Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable C PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 C 验证/利用源码"
           ]
         },
@@ -10135,12 +9368,14 @@
           "forks": 0,
           "language": "Java",
           "updated_at": "2026-12-24T15:48:56Z",
-          "trust_level": "verified",
-          "trust_score": 70,
+          "trust_level": "suspicious",
+          "trust_score": 35,
           "reasons_en": [
+            "External short-link / file-hosting download lure without source code",
             "Executable Java PoC source code present"
           ],
           "reasons_zh": [
+            "无真实源码且包含短链或网盘外链下载引导",
             "仓库包含可审计的 Java 验证/利用源码"
           ]
         }
@@ -10157,13 +9392,14 @@
         "decay_factor": 1.0
       },
       "badges": [
-        "VERIFIED_POC"
+        "VERIFIED_POC",
+        "FAKE_POC_ALERT"
       ],
       "poc_summary": {
         "total": 6,
-        "verified": 6,
+        "verified": 5,
         "unverified": 0,
-        "suspicious": 0
+        "suspicious": 1
       }
     },
     {
@@ -10229,12 +9465,14 @@
           "language": "C",
           "updated_at": "2026-12-25T08:53:11Z",
           "trust_level": "verified",
-          "trust_score": 80,
+          "trust_score": 100,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable C PoC source code present",
             "Organic community star/fork engagement"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 C 验证/利用源码",
             "具备正常的社区 Star/Fork 互动"
           ]
@@ -10247,11 +9485,13 @@
           "language": "Rust",
           "updated_at": "2026-12-24T22:59:32Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Rust PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Rust 验证/利用源码"
           ]
         },
@@ -10263,11 +9503,13 @@
           "language": "C",
           "updated_at": "2026-12-25T08:53:26Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable C PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 C 验证/利用源码"
           ]
         },
@@ -10279,11 +9521,13 @@
           "language": "Dart",
           "updated_at": "2026-12-25T00:11:59Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Dart PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Dart 验证/利用源码"
           ]
         }
@@ -10372,12 +9616,14 @@
           "language": "Dart",
           "updated_at": "2026-12-25T00:33:57Z",
           "trust_level": "verified",
-          "trust_score": 80,
+          "trust_score": 100,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Dart PoC source code present",
             "Organic community star/fork engagement"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Dart 验证/利用源码",
             "具备正常的社区 Star/Fork 互动"
           ]
@@ -10466,11 +9712,13 @@
           "language": "Python",
           "updated_at": "2026-12-24T21:20:59Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         },
@@ -10482,11 +9730,13 @@
           "language": "Python",
           "updated_at": "2026-12-24T20:59:42Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -11134,11 +10384,13 @@
           "language": "Shell",
           "updated_at": "2026-12-25T00:11:11Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Shell PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Shell 验证/利用源码"
           ]
         },
@@ -11329,11 +10581,13 @@
           "language": "Nix",
           "updated_at": "2026-12-24T23:44:09Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Nix PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Nix 验证/利用源码"
           ]
         }
@@ -11455,6 +10709,84 @@
       }
     },
     {
+      "cve_id": "CVE-2026-23871",
+      "title": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for...",
+      "description": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
+      "published_at": "2026-11-20T16:03:41.055Z",
+      "last_activity_at": "2026-12-14T14:37:02Z",
+      "cvss": {
+        "score": 3.5,
+        "severity": "LOW",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N"
+      },
+      "epss": {
+        "score": 0.02656,
+        "percentile": 0.8658
+      },
+      "is_kev": true,
+      "kev_due_date": "2026-12-23",
+      "cwes": [
+        "Server-Side Request Forgery (CWE-918)"
+      ],
+      "affected_summary": "Facebook WhatsApp Business for Android (2.20.198.3 < 2.26.17.4); Facebook WhatsApp for Android (2.20.198.3 < 2.26.17.4)",
+      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "tags": [
+        "facebook",
+        "meta-platforms",
+        "whatsapp",
+        "whatsapp-business-for-android",
+        "whatsapp-for-android"
+      ],
+      "references": [
+        {
+          "label": "https://www.facebook.com/security/advisories/cve-2026-23871",
+          "url": "https://www.facebook.com/security/advisories/cve-2026-23871"
+        },
+        {
+          "label": "https://www.whatsapp.com/security/advisories/2026",
+          "url": "https://www.whatsapp.com/security/advisories/2026"
+        },
+        {
+          "label": "GitHub Security Advisory",
+          "url": "https://github.com/advisories/GHSA-86jh-mmcr-5q78"
+        },
+        {
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871"
+        },
+        {
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-23871"
+        }
+      ],
+      "nuclei": {
+        "has_template": false
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 29,
+      "priority_tier": "LOW",
+      "score_breakdown": {
+        "cvss": 8.8,
+        "exploitation": 30.0,
+        "weaponization": 0.0,
+        "social": 0.0,
+        "decay_factor": 0.75
+      },
+      "badges": [
+        "KEV"
+      ],
+      "poc_summary": {
+        "total": 0,
+        "verified": 0,
+        "unverified": 0,
+        "suspicious": 0
+      }
+    },
+    {
       "cve_id": "CVE-2026-87887",
       "title": "Sensitive information disclosure due to improper authorization. The following products are...",
       "description": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
@@ -11514,6 +10846,82 @@
       "priority_tier": "LOW",
       "score_breakdown": {
         "cvss": 18.8,
+        "exploitation": 30.0,
+        "weaponization": 0.0,
+        "social": 0.0,
+        "decay_factor": 0.6
+      },
+      "badges": [
+        "KEV"
+      ],
+      "poc_summary": {
+        "total": 0,
+        "verified": 0,
+        "unverified": 0,
+        "suspicious": 0
+      }
+    },
+    {
+      "cve_id": "CVE-2026-131530",
+      "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+      "description": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.\r\n\r\nThis vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system.\r\nNote: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined,&nbsp;could result in an attacker elevating privileges to root. The fixed software that is mentioned in this advisory blocks the whole attack chain.",
+      "published_at": "2026-12-09T16:22:02.652Z",
+      "last_activity_at": "2026-12-10T04:56:59Z",
+      "cvss": {
+        "score": 6.5,
+        "severity": "MEDIUM",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+      },
+      "epss": {
+        "score": 0.10178,
+        "percentile": 0.9592
+      },
+      "is_kev": true,
+      "kev_due_date": "2026-12-12",
+      "cwes": [
+        "Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+      ],
+      "affected_summary": "Cisco Cisco Secure Email (14.0.0-698, 13.5.1-277, 13.0.0-392, 14.2.0-620)",
+      "patched_summary": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "tags": [
+        "cisco",
+        "cisco-secure-email",
+        "secure-email-gateway"
+      ],
+      "references": [
+        {
+          "label": "cisco-sa-esa-code-inj-8zUTerfW",
+          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+        },
+        {
+          "label": "GitHub Security Advisory",
+          "url": "https://github.com/advisories/GHSA-6hc7-hwmv-jgqp"
+        },
+        {
+          "label": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
+        },
+        {
+          "label": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131530"
+        },
+        {
+          "label": "https://github.com/advisories/GHSA-6hc7-hwmv-jgqp",
+          "url": "https://github.com/advisories/GHSA-6hc7-hwmv-jgqp"
+        }
+      ],
+      "nuclei": {
+        "has_template": false
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 28,
+      "priority_tier": "LOW",
+      "score_breakdown": {
+        "cvss": 16.2,
         "exploitation": 30.0,
         "weaponization": 0.0,
         "social": 0.0,
@@ -11658,11 +11066,13 @@
           "language": "None",
           "updated_at": "2026-12-24T20:47:55Z",
           "trust_level": "unverified",
-          "trust_score": 35,
+          "trust_score": 55,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "No executable PoC source code detected (writeup or placeholder)"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "未检测到可执行源码（可能为纯技术分析或占位仓）"
           ]
         }
@@ -11748,11 +11158,13 @@
           "language": "None",
           "updated_at": "2026-12-24T17:28:18Z",
           "trust_level": "unverified",
-          "trust_score": 35,
+          "trust_score": 55,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "No executable PoC source code detected (writeup or placeholder)"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "未检测到可执行源码（可能为纯技术分析或占位仓）"
           ]
         }
@@ -11839,12 +11251,14 @@
           "language": "Java",
           "updated_at": "2026-12-25T09:30:21Z",
           "trust_level": "verified",
-          "trust_score": 80,
+          "trust_score": 100,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Java PoC source code present",
             "Organic community star/fork engagement"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Java 验证/利用源码",
             "具备正常的社区 Star/Fork 互动"
           ]
@@ -11873,11 +11287,13 @@
           "language": "C",
           "updated_at": "2026-12-25T07:36:21Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable C PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 C 验证/利用源码"
           ]
         }
@@ -11982,11 +11398,13 @@
           "language": "C",
           "updated_at": "2026-12-25T08:53:26Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable C PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 C 验证/利用源码"
           ]
         },
@@ -12024,77 +11442,6 @@
       "poc_summary": {
         "total": 3,
         "verified": 3,
-        "unverified": 0,
-        "suspicious": 0
-      }
-    },
-    {
-      "cve_id": "CVE-2026-88464",
-      "title": "CVE-2026-88464",
-      "description": "No official description published yet.",
-      "published_at": "2026-12-25T08:43:11Z",
-      "last_activity_at": "2026-12-25T08:43:11Z",
-      "cvss": {
-        "score": null,
-        "severity": "UNKNOWN",
-        "vector": ""
-      },
-      "epss": {
-        "score": 0.0,
-        "percentile": 0.0
-      },
-      "is_kev": false,
-      "kev_due_date": null,
-      "cwes": [],
-      "affected_summary": "",
-      "patched_summary": "",
-      "tags": [],
-      "references": [
-        {
-          "label": "NVD CVE-2026-88464",
-          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88464"
-        }
-      ],
-      "nuclei": {
-        "has_template": false
-      },
-      "exploitdb": [],
-      "metasploit": [],
-      "pocs": [
-        {
-          "repo": "BinopsyAI/Mikrotik-CVE-2026-88464",
-          "url": "https://github.com/BinopsyAI/Mikrotik-CVE-2026-88464",
-          "stars": 0,
-          "forks": 0,
-          "language": "Python",
-          "updated_at": "2026-12-25T08:43:11Z",
-          "trust_level": "verified",
-          "trust_score": 70,
-          "reasons_en": [
-            "Executable Python PoC source code present"
-          ],
-          "reasons_zh": [
-            "仓库包含可审计的 Python 验证/利用源码"
-          ]
-        }
-      ],
-      "social_posts": [],
-      "ai_brief": null,
-      "actionable_score": 25,
-      "priority_tier": "LOW",
-      "score_breakdown": {
-        "cvss": 10.0,
-        "exploitation": 0.0,
-        "weaponization": 15.0,
-        "social": 0.0,
-        "decay_factor": 1.0
-      },
-      "badges": [
-        "VERIFIED_POC"
-      ],
-      "poc_summary": {
-        "total": 1,
-        "verified": 1,
         "unverified": 0,
         "suspicious": 0
       }
@@ -12140,11 +11487,13 @@
           "language": "Python",
           "updated_at": "2026-12-25T08:12:31Z",
           "trust_level": "verified",
-          "trust_score": 70,
+          "trust_score": 90,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "Executable Python PoC source code present"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "仓库包含可审计的 Python 验证/利用源码"
           ]
         }
@@ -12577,11 +11926,13 @@
           "language": "None",
           "updated_at": "2026-12-25T02:17:29Z",
           "trust_level": "unverified",
-          "trust_score": 35,
+          "trust_score": 55,
           "reasons_en": [
+            "Established researcher account (>180d)",
             "No executable PoC source code detected (writeup or placeholder)"
           ],
           "reasons_zh": [
+            "老牌 GitHub 账号（注册超过 180 天且有正常历史项目）",
             "未检测到可执行源码（可能为纯技术分析或占位仓）"
           ]
         }
@@ -12592,6 +11943,77 @@
       "priority_tier": "LOW",
       "score_breakdown": {
         "cvss": 16.2,
+        "exploitation": 0.0,
+        "weaponization": 6.0,
+        "social": 0.0,
+        "decay_factor": 1.0
+      },
+      "badges": [],
+      "poc_summary": {
+        "total": 1,
+        "verified": 0,
+        "unverified": 1,
+        "suspicious": 0
+      }
+    },
+    {
+      "cve_id": "CVE-2026-88464",
+      "title": "CVE-2026-88464",
+      "description": "No official description published yet.",
+      "published_at": "2026-12-25T08:43:11Z",
+      "last_activity_at": "2026-12-25T08:43:11Z",
+      "cvss": {
+        "score": null,
+        "severity": "UNKNOWN",
+        "vector": ""
+      },
+      "epss": {
+        "score": 0.0,
+        "percentile": 0.0
+      },
+      "is_kev": false,
+      "kev_due_date": null,
+      "cwes": [],
+      "affected_summary": "",
+      "patched_summary": "",
+      "tags": [],
+      "references": [
+        {
+          "label": "NVD CVE-2026-88464",
+          "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88464"
+        }
+      ],
+      "nuclei": {
+        "has_template": false
+      },
+      "exploitdb": [],
+      "metasploit": [],
+      "pocs": [
+        {
+          "repo": "BinopsyAI/Mikrotik-CVE-2026-88464",
+          "url": "https://github.com/BinopsyAI/Mikrotik-CVE-2026-88464",
+          "stars": 0,
+          "forks": 0,
+          "language": "Python",
+          "updated_at": "2026-12-25T08:43:11Z",
+          "trust_level": "unverified",
+          "trust_score": 50,
+          "reasons_en": [
+            "Newly created GitHub account (<30d)",
+            "Executable Python PoC source code present"
+          ],
+          "reasons_zh": [
+            "新注册 GitHub 账号（不足 30 天且公开仓库极少）",
+            "仓库包含可审计的 Python 验证/利用源码"
+          ]
+        }
+      ],
+      "social_posts": [],
+      "ai_brief": null,
+      "actionable_score": 16,
+      "priority_tier": "LOW",
+      "score_breakdown": {
+        "cvss": 10.0,
         "exploitation": 0.0,
         "weaponization": 6.0,
         "social": 0.0,
