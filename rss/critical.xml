@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>VulnSignal — Critical &amp; Exploited Signals</title>
+    <link>https://yuzusa1t.github.io/VulnSignal</link>
+    <description>High-priority vulnerabilities (Actionable Score &gt;= 70 or CISA KEV).</description>
+    <lastBuildDate>Sat, 26 Dec 2026 13:11:02 +0000</lastBuildDate>
+    <item>
+      <title>CVE-2026-142748 — .NET Framework Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>Sat, 26 Dec 2026 13:04:50 +0000</pubDate>
+      <description>[Score 80/100 | CVSS 9.8 | EPSS 99.8%] An unauthorized attacker can execute arbitrary code over a network via specially crafted HTTP requests, potentially taking full control of the affected system.</description>
+    </item>
+    <item>
+      <title>CVE-2026-75650 — Adobe Commerce Template Engine Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-75650</link>
+      <guid isPermaLink="false">CVE-2026-75650</guid>
+      <pubDate>Sat, 26 Dec 2026 12:31:03 +0000</pubDate>
+      <description>[Score 80/100 | CVSS 10.0 | EPSS 99.6%] An attacker can exploit this vulnerability to execute arbitrary code in the context of the current user without requiring user interaction.</description>
+    </item>
+    <item>
+      <title>CVE-2026-125615 — Movable Type OS Command Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-125615</link>
+      <guid isPermaLink="false">CVE-2026-125615</guid>
+      <pubDate>Sat, 26 Dec 2026 04:18:13 +0000</pubDate>
+      <description>[Score 80/100 | CVSS 9.8 | EPSS 82.5%] An unauthenticated remote attacker can execute arbitrary operating system commands by sending a specially crafted request to mt-wizard.cgi, leading to full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-63077 — JetBrains TeamCity Unauthenticated Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-63077</link>
+      <guid isPermaLink="false">CVE-2026-63077</guid>
+      <pubDate>Sat, 26 Dec 2026 01:38:32 +0000</pubDate>
+      <description>[Score 80/100 | CVSS 9.8 | EPSS 97.0%] An unauthenticated remote attacker can execute arbitrary code on the affected system via the agent polling protocol, leading to full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-109618 — PHP OOM Memory Corruption Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-109618</link>
+      <guid isPermaLink="false">CVE-2026-109618</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:59 +0000</pubDate>
+      <description>[Score 78/100 | CVSS 9.2 | EPSS 100.0%] An attacker can trigger out-of-memory errors to corrupt uninitialized request memory, potentially leading to remote code execution.</description>
+    </item>
+    <item>
+      <title>CVE-2026-109619 — PHP Stale Internal Request-State Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-109619</link>
+      <guid isPermaLink="false">CVE-2026-109619</guid>
+      <pubDate>Fri, 25 Dec 2026 22:51:28 +0000</pubDate>
+      <description>[Score 78/100 | CVSS 9.2 | EPSS 100.0%] An unauthenticated attacker can exploit stale global state to achieve remote code execution, compromising the confidentiality, integrity, and availability of the system.</description>
+    </item>
+    <item>
+      <title>CVE-2026-105519 — Microsoft Internet Information Services Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-105519</link>
+      <guid isPermaLink="false">CVE-2026-105519</guid>
+      <pubDate>Sat, 26 Dec 2026 08:52:11 +0000</pubDate>
+      <description>[Score 75/100 | CVSS 8.1 | EPSS 99.2%] An unauthorized attacker can execute arbitrary code over the network on vulnerable systems, potentially leading to a full compromise of the affected application.</description>
+    </item>
+    <item>
+      <title>CVE-2026-127507 — Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that...</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-127507</link>
+      <guid isPermaLink="false">CVE-2026-127507</guid>
+      <pubDate>Fri, 25 Dec 2026 21:56:39 +0000</pubDate>
+      <description>[Score 74/100 | CVSS 9.8 | EPSS 50.6%] Vulnerability in the XML Database component of Oracle Database Server.  Supported versions that are affected are 19.3-19.32,   21.3-21.24 and   23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database.  Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts).  CVSS Vector: (CV</description>
+    </item>
+    <item>
+      <title>CVE-2025-32463 — Sudo Local Root Privilege Escalation Vulnerability via Chroot Option</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-32463</link>
+      <guid isPermaLink="false">CVE-2025-32463</guid>
+      <pubDate>Thu, 24 Dec 2026 08:35:07 +0000</pubDate>
+      <description>[Score 73/100 | CVSS 9.3 | EPSS 53.8%] A local attacker can leverage sudo&#x27;s --chroot option to run arbitrary commands as root, leading to full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-142383 — Fortinet FortiWeb Path Traversal Authentication Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-142383</link>
+      <guid isPermaLink="false">CVE-2026-142383</guid>
+      <pubDate>Mon, 21 Dec 2026 16:57:30 +0000</pubDate>
+      <description>[Score 72/100 | CVSS 9.8 | EPSS 71.9%] A remote unauthenticated attacker can exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges.</description>
+    </item>
+    <item>
+      <title>CVE-2025-32432 — Craft CMS Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-32432</link>
+      <guid isPermaLink="false">CVE-2025-32432</guid>
+      <pubDate>Mon, 21 Dec 2026 01:51:16 +0000</pubDate>
+      <description>[Score 72/100 | CVSS 10.0 | EPSS 99.8%] An unauthenticated remote attacker can execute arbitrary code on the target system, potentially leading to full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2025-55182 — React Server Components Pre-Auth RCE Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-55182</link>
+      <guid isPermaLink="false">CVE-2025-55182</guid>
+      <pubDate>Sun, 20 Dec 2026 02:05:03 +0000</pubDate>
+      <description>[Score 72/100 | CVSS 10.0 | EPSS 99.7%] An unauthenticated remote attacker can execute arbitrary code on the underlying system by sending maliciously crafted HTTP request payloads to Server Function endpoints.</description>
+    </item>
+    <item>
+      <title>CVE-2026-31431 — Linux Kernel algif_aead Incorrect Resource Transfer Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-31431</link>
+      <guid isPermaLink="false">CVE-2026-31431</guid>
+      <pubDate>Sat, 26 Dec 2026 11:15:54 +0000</pubDate>
+      <description>[Score 70/100 | CVSS 7.8 | EPSS 100.0%] An attacker can exploit this vulnerability to achieve local privilege escalation on the affected system.</description>
+    </item>
+    <item>
+      <title>CVE-2025-29927 — Next.js Middleware Authorization Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-29927</link>
+      <guid isPermaLink="false">CVE-2025-29927</guid>
+      <pubDate>Tue, 22 Dec 2026 02:25:23 +0000</pubDate>
+      <description>[Score 70/100 | CVSS 9.1 | EPSS 99.7%] An attacker can bypass authorization checks enforced by Next.js middleware, leading to unauthorized access to protected application resources.</description>
+    </item>
+    <item>
+      <title>CVE-2026-111497 — Google Brotli Decoder Out-of-Bounds Write Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-111497</link>
+      <guid isPermaLink="false">CVE-2026-111497</guid>
+      <pubDate>Sat, 26 Dec 2026 06:55:13 +0000</pubDate>
+      <description>[Score 68/100 | CVSS 9.2 | EPSS 100.0%] An attacker can exploit this vulnerability via a crafted Brotli-compressed stream to corrupt memory, disclose sensitive data, cause a denial of service, or execute arbitrary code.</description>
+    </item>
+    <item>
+      <title>CVE-2026-138442 — Unauthenticated Sandbox Escape in ServiceNow AI Platform</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-138442</link>
+      <guid isPermaLink="false">CVE-2026-138442</guid>
+      <pubDate>Fri, 25 Dec 2026 04:16:41 +0000</pubDate>
+      <description>[Score 68/100 | CVSS 9.3 | EPSS 3.1%] An unauthenticated remote attacker can bypass script sandbox restrictions and execute arbitrary code on the affected instance, leading to full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-156441 — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-156441</link>
+      <guid isPermaLink="false">CVE-2026-156441</guid>
+      <pubDate>Thu, 24 Dec 2026 04:55:49 +0000</pubDate>
+      <description>[Score 68/100 | CVSS 9.1 | EPSS 1.6%] A remote unauthenticated attacker can create unauthorized user accounts, including administrator accounts, to gain authenticated access to the application.</description>
+    </item>
+    <item>
+      <title>CVE-2026-152070 — Acronis Backup Plugin Improper Authorization Local Privilege Escalation Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-152070</link>
+      <guid isPermaLink="false">CVE-2026-152070</guid>
+      <pubDate>Wed, 23 Dec 2026 15:47:28 +0000</pubDate>
+      <description>[Score 67/100 | CVSS 8.8 | EPSS 1.0%] An attacker with local access can exploit improper authorization in system log collection to elevate privileges on the affected system.</description>
+    </item>
+    <item>
+      <title>CVE-2026-152079 — Acronis Backup cPanel &amp; WHM Plugin OS Command Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-152079</link>
+      <guid isPermaLink="false">CVE-2026-152079</guid>
+      <pubDate>Wed, 23 Dec 2026 15:47:16 +0000</pubDate>
+      <description>[Score 67/100 | CVSS 8.8 | EPSS 3.5%] An attacker with local access can exploit this vulnerability to inject malicious OS commands, leading to local privilege escalation and full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2025-4123 — Grafana Cross-Site Scripting and Open Redirect Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-4123</link>
+      <guid isPermaLink="false">CVE-2025-4123</guid>
+      <pubDate>Mon, 21 Dec 2026 16:54:54 +0000</pubDate>
+      <description>[Score 67/100 | CVSS 7.6 | EPSS 98.8%] Attackers can redirect users to a malicious site to execute arbitrary JavaScript in their browser, and leverage the Grafana Image Renderer plugin for server-side request forgery (SSRF).</description>
+    </item>
+    <item>
+      <title>CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-52910</link>
+      <guid isPermaLink="false">CVE-2026-52910</guid>
+      <pubDate>Sat, 26 Dec 2026 12:40:18 +0000</pubDate>
+      <description>[Score 64/100 | CVSS 7.8 | EPSS 0.7%] An attacker with local access can exploit this vulnerability to trigger memory corruption, potentially escalating privileges and achieving root-level execution.</description>
+    </item>
+    <item>
+      <title>CVE-2026-144980 — Six Apart Movable Type Observable Discrepancy Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-144980</link>
+      <guid isPermaLink="false">CVE-2026-144980</guid>
+      <pubDate>Sat, 26 Dec 2026 04:18:13 +0000</pubDate>
+      <description>[Score 64/100 | CVSS 7.5 | EPSS 1.3%] An unauthenticated remote attacker can exploit this vulnerability to obtain sensitive information from list endpoints.</description>
+    </item>
+    <item>
+      <title>CVE-2026-156442 — Quantum CatDV Server SQL Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-156442</link>
+      <guid isPermaLink="false">CVE-2026-156442</guid>
+      <pubDate>Thu, 24 Dec 2026 04:55:48 +0000</pubDate>
+      <description>[Score 64/100 | CVSS 7.7 | EPSS 1.1%] Allows authenticated attackers to degrade confidentiality and integrity via network access.</description>
+    </item>
+    <item>
+      <title>CVE-2025-46337 — ADOdb PostgreSQL Driver pg_insert_id() SQL Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-46337</link>
+      <guid isPermaLink="false">CVE-2025-46337</guid>
+      <pubDate>Tue, 22 Dec 2026 09:19:08 +0000</pubDate>
+      <description>[Score 63/100 | CVSS 10.0 | EPSS 1.6%] An attacker can exploit this vulnerability to execute arbitrary SQL statements against the underlying database, potentially leading to unauthorized data access, modification, or system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-146868 — Mitel MiCollab and MiVoice Arbitrary File Upload Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-146868</link>
+      <guid isPermaLink="false">CVE-2026-146868</guid>
+      <pubDate>Mon, 21 Dec 2026 04:20:56 +0000</pubDate>
+      <description>[Score 63/100 | CVSS 9.9 | EPSS 2.5%] An authenticated attacker can upload a crafted file to execute arbitrary code, leading to system compromise, data modification, and service disruption.</description>
+    </item>
+    <item>
+      <title>CVE-2026-145459 — Apple iOS and iPadOS SQLite Processing Arbitrary Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-145459</link>
+      <guid isPermaLink="false">CVE-2026-145459</guid>
+      <pubDate>Sat, 26 Dec 2026 02:00:39 +0000</pubDate>
+      <description>[Score 62/100 | CVSS 7.0 | EPSS 1.8%] An attacker can execute arbitrary code on targeted devices by processing a maliciously crafted SQLite database during backup.</description>
+    </item>
+    <item>
+      <title>CVE-2026-146888 — Mitel MiCollab AWV Conferencing OS Command Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-146888</link>
+      <guid isPermaLink="false">CVE-2026-146888</guid>
+      <pubDate>Sun, 20 Dec 2026 11:04:55 +0000</pubDate>
+      <description>[Score 61/100 | CVSS 9.0 | EPSS 3.8%] An unauthenticated remote attacker can execute arbitrary commands on the affected system, leading to a complete compromise of confidentiality, integrity, and availability.</description>
+    </item>
+    <item>
+      <title>CVE-2025-21479 — Qualcomm Multiple Chipsets Incorrect Authorization Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-21479</link>
+      <guid isPermaLink="false">CVE-2025-21479</guid>
+      <pubDate>Tue, 22 Dec 2026 06:08:22 +0000</pubDate>
+      <description>[Score 60/100 | CVSS 8.6 | EPSS 0.8%] An attacker can exploit this vulnerability to achieve memory corruption due to unauthorized command execution in the GPU micronode, leading to potential system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-123903 — vCenter Directory Service Authentication Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-123903</link>
+      <guid isPermaLink="false">CVE-2026-123903</guid>
+      <pubDate>Wed, 16 Dec 2026 04:55:20 +0000</pubDate>
+      <description>[Score 60/100 | CVSS 9.8 | EPSS 83.6%] An unauthenticated remote attacker can bypass authentication to perform unauthorized privileged directory operations, potentially creating administrator accounts and accessing sensitive SSO information.</description>
+    </item>
+    <item>
+      <title>CVE-2026-86934 — Claris FileMaker Server Web Publishing Engine Authorization Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-86934</link>
+      <guid isPermaLink="false">CVE-2026-86934</guid>
+      <pubDate>Mon, 21 Dec 2026 16:57:43 +0000</pubDate>
+      <description>[Score 57/100 | CVSS 9.1 | EPSS 10.5%] An attacker can bypass disabled Custom Web Publishing settings to access the XML Web Publishing interface, potentially leading to unauthorized data access or system manipulation.</description>
+    </item>
+    <item>
+      <title>CVE-2026-133146 — Ping Identity PingAM Privilege Escalation Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-133146</link>
+      <guid isPermaLink="false">CVE-2026-133146</guid>
+      <pubDate>Thu, 24 Dec 2026 04:55:47 +0000</pubDate>
+      <description>[Score 54/100 | CVSS 9.5 | EPSS 2.9%] An attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access in unhardened self-hosted deployments.</description>
+    </item>
+    <item>
+      <title>CVE-2026-139934 — Azure API Management Incorrect Authorization Elevation of Privilege Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-139934</link>
+      <guid isPermaLink="false">CVE-2026-139934</guid>
+      <pubDate>Tue, 22 Dec 2026 15:48:27 +0000</pubDate>
+      <description>[Score 54/100 | CVSS 9.8 | EPSS 11.7%] An unauthenticated remote attacker can send specially crafted requests to affected instances to perform unauthorized administrative operations, including secrets-management operations.</description>
+    </item>
+    <item>
+      <title>CVE-2026-145693 — Microsoft Exchange Server Cross-Site Scripting Spoofing Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-145693</link>
+      <guid isPermaLink="false">CVE-2026-145693</guid>
+      <pubDate>Tue, 22 Dec 2026 15:48:40 +0000</pubDate>
+      <description>[Score 53/100 | CVSS 9.3 | EPSS 30.3%] An unauthenticated attacker can send a crafted email that executes scripts in a user&#x27;s OWA session, allowing them to read or send mail as the victim.</description>
+    </item>
+    <item>
+      <title>CVE-2025-54249 — Adobe Experience Manager Server-Side Request Forgery Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-54249</link>
+      <guid isPermaLink="false">CVE-2025-54249</guid>
+      <pubDate>Mon, 21 Dec 2026 16:55:34 +0000</pubDate>
+      <description>[Score 51/100 | CVSS 6.5 | EPSS 25.8%] A low-privileged attacker can manipulate server-side requests to bypass security controls and gain unauthorized read access.</description>
+    </item>
+    <item>
+      <title>CVE-2025-4388 — Liferay Portal and DXP Reflected XSS Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-4388</link>
+      <guid isPermaLink="false">CVE-2025-4388</guid>
+      <pubDate>Mon, 21 Dec 2026 16:55:21 +0000</pubDate>
+      <description>[Score 51/100 | CVSS 6.9 | EPSS 17.1%] An unauthenticated remote attacker can inject arbitrary JavaScript into the Marketplace App Manager component, executing in a user&#x27;s browser to compromise session security.</description>
+    </item>
+    <item>
+      <title>CVE-2025-4576 — Liferay Portal blogs-web Reflected XSS Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-4576</link>
+      <guid isPermaLink="false">CVE-2025-4576</guid>
+      <pubDate>Mon, 21 Dec 2026 16:55:08 +0000</pubDate>
+      <description>[Score 51/100 | CVSS 6.9 | EPSS 3.5%] An unauthenticated remote attacker can inject malicious JavaScript into a blog entry&#x27;s cover image caption, which executes in the victim&#x27;s browser.</description>
+    </item>
+    <item>
+      <title>CVE-2026-120017 — Missing Authentication in SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-120017</link>
+      <guid isPermaLink="false">CVE-2026-120017</guid>
+      <pubDate>Mon, 21 Dec 2026 16:57:17 +0000</pubDate>
+      <description>[Score 50/100 | CVSS 10.0 | EPSS 1.3%] SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected sys</description>
+    </item>
+    <item>
+      <title>CVE-2024-25608 — Liferay Portal and Liferay DXP&#x27;s HtmlUtil.escapeRedirect Can Be Circumvented via Replacement Character</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2024-25608</link>
+      <guid isPermaLink="false">CVE-2024-25608</guid>
+      <pubDate>Mon, 21 Dec 2026 16:56:38 +0000</pubDate>
+      <description>[Score 50/100 | CVSS 6.1 | EPSS 2.1%] HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the &#x27;REPLACEMENT CHARACTER&#x27; (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) &#x27;redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) o</description>
+    </item>
+    <item>
+      <title>CVE-2026-145705 — Windows HTTP.sys Information Disclosure Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-145705</link>
+      <guid isPermaLink="false">CVE-2026-145705</guid>
+      <pubDate>Tue, 22 Dec 2026 15:48:12 +0000</pubDate>
+      <description>[Score 49/100 | CVSS 7.5 | EPSS 80.8%] An unauthorized attacker can exploit this out-of-bounds read vulnerability over a network to disclose sensitive memory by sending crafted HTTP requests.</description>
+    </item>
+    <item>
+      <title>CVE-2023-45648 — Apache Tomcat: Trailer header parsing too lenient</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2023-45648</link>
+      <guid isPermaLink="false">CVE-2023-45648</guid>
+      <pubDate>Mon, 21 Dec 2026 16:58:22 +0000</pubDate>
+      <description>[Score 48/100 | CVSS 5.3 | EPSS 27.8%] Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially 
+crafted, invalid trailer header could cause Tomcat to treat a single 
+request as multiple requests leading to the possibility of request 
+smuggling when behind a reverse proxy.
+
+Older, EOL versions may also be af</description>
+    </item>
+    <item>
+      <title>CVE-2026-58073 — A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to...</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-58073</link>
+      <guid isPermaLink="false">CVE-2026-58073</guid>
+      <pubDate>Mon, 21 Dec 2026 16:56:51 +0000</pubDate>
+      <description>[Score 48/100 | CVSS 9.5 | EPSS 1.6%] A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent&#x27;s credentials.</description>
+    </item>
+    <item>
+      <title>CVE-2024-37152 — Unauthenticated Access to sensitive settings in Argo CD</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2024-37152</link>
+      <guid isPermaLink="false">CVE-2024-37152</guid>
+      <pubDate>Mon, 21 Dec 2026 16:55:59 +0000</pubDate>
+      <description>[Score 48/100 | CVSS 5.3 | EPSS 20.0%] Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. The vulnerability allows unauthorized access to the sensitive settings exposed by  /api/v1/settings endpoint without authentication. All sensitive settings are hidden except passwordPattern. This vulnerability is fixed in 2.11.3, 2.10.12, and 2.9.17.</description>
+    </item>
+    <item>
+      <title>CVE-2022-0342 — An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware...</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2022-0342</link>
+      <guid isPermaLink="false">CVE-2022-0342</guid>
+      <pubDate>Thu, 17 Dec 2026 04:56:27 +0000</pubDate>
+      <description>[Score 48/100 | CVSS 9.8 | EPSS 99.8%] An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.</description>
+    </item>
+    <item>
+      <title>CVE-2026-142119 — Unauthenticated Remote Code Execution Through ASP.NET ViewState</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-142119</link>
+      <guid isPermaLink="false">CVE-2026-142119</guid>
+      <pubDate>Wed, 16 Dec 2026 04:55:21 +0000</pubDate>
+      <description>[Score 48/100 | CVSS 9.8 | EPSS 34.1%] ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.</description>
+    </item>
+    <item>
+      <title>CVE-2026-58072 — A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management...</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-58072</link>
+      <guid isPermaLink="false">CVE-2026-58072</guid>
+      <pubDate>Mon, 21 Dec 2026 16:57:04 +0000</pubDate>
+      <description>[Score 47/100 | CVSS 9.0 | EPSS 1.4%] A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.</description>
+    </item>
+    <item>
+      <title>CVE-2026-155112 — A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of...</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-155112</link>
+      <guid isPermaLink="false">CVE-2026-155112</guid>
+      <pubDate>Sat, 19 Dec 2026 04:55:32 +0000</pubDate>
+      <description>[Score 47/100 | CVSS 8.8 | EPSS 3.1%] A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the</description>
+    </item>
+    <item>
+      <title>CVE-2026-140097 — Vite: Remote code execution using `__vite-browser-external` virtual module</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-140097</link>
+      <guid isPermaLink="false">CVE-2026-140097</guid>
+      <pubDate>Mon, 14 Dec 2026 13:59:12 +0000</pubDate>
+      <description>[Score 47/100 | CVSS 9.1 | EPSS 59.5%] Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:&lt;suffix&gt; and __vite-optional-peer-dep:&lt;suffix&gt; virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to </description>
+    </item>
+    <item>
+      <title>CVE-2024-3157 — Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a...</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2024-3157</link>
+      <guid isPermaLink="false">CVE-2024-3157</guid>
+      <pubDate>Mon, 21 Dec 2026 16:56:12 +0000</pubDate>
+      <description>[Score 46/100 | CVSS 8.3 | EPSS 1.9%] Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)</description>
+    </item>
+    <item>
+      <title>CVE-2022-26771 — A memory corruption issue was addressed with improved state management. This issue is fixed in...</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2022-26771</link>
+      <guid isPermaLink="false">CVE-2022-26771</guid>
+      <pubDate>Mon, 21 Dec 2026 16:54:28 +0000</pubDate>
+      <description>[Score 46/100 | CVSS 8.4 | EPSS 2.8%] A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges.</description>
+    </item>
+    <item>
+      <title>CVE-2026-129243 — GeoServer: Service security rules bypassed with a prefixed service name such as x/WFS</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-129243</link>
+      <guid isPermaLink="false">CVE-2026-129243</guid>
+      <pubDate>Thu, 03 Dec 2026 20:02:15 +0000</pubDate>
+      <description>[Score 46/100 | CVSS 8.8 | EPSS 39.6%] GeoServer is an open source server that allows users to share and edit geospatial data. Prior to &quot;org.geoserver:gs-ows&quot; versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuer</description>
+    </item>
+  </channel>
+</rss>
