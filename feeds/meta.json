@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T18:56:26Z",
+  "generated_at": "2026-12-26T23:43:12Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
-    "total_active_30d": 123,
+    "total_active_30d": 126,
     "hot_signals_24h": 51,
-    "must_read_count": 6,
-    "active_kev_count": 73,
-    "verified_poc_cves": 61,
+    "must_read_count": 9,
+    "active_kev_count": 74,
+    "verified_poc_cves": 66,
     "suspicious_pocs_filtered": 2,
     "nuclei_ready_count": 31
   },
@@ -17,13 +17,13 @@
       "status": "ok",
       "items": 1867,
       "recent_30d": 62,
-      "updated_at": "2026-12-26T18:53:49Z"
+      "updated_at": "2026-12-26T23:41:35Z"
     },
     "bluesky": {
       "status": "error",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-26T18:53:49Z"
+      "updated_at": "2026-12-26T23:41:35Z"
     },
     "mastodon": {
       "status": "skipped",
@@ -31,46 +31,45 @@
     },
     "github_poc": {
       "status": "ok",
-      "repos": 107,
-      "cves": 66,
-      "updated_at": "2026-12-26T18:53:57Z"
+      "repos": 109,
+      "cves": 68,
+      "updated_at": "2026-12-26T23:41:43Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5058,
       "mode": "cves.json",
-      "updated_at": "2026-12-26T18:54:35Z"
+      "updated_at": "2026-12-26T23:42:20Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-26T18:54:35Z"
+      "updated_at": "2026-12-26T23:42:20Z"
     },
     "metasploit": {
-      "status": "degraded",
-      "error": "503 Server Error: Backend.max_conn reached for url: https://raw.githubusercontent.com/rapid7/metasploit-framework/master/db/modules_metadata",
-      "cves": 0,
-      "updated_at": "2026-12-26T18:54:35Z"
+      "status": "ok",
+      "cves": 3247,
+      "updated_at": "2026-12-26T23:42:20Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 56,
-      "cached": 74,
-      "nvd_fallbacks": 7,
-      "updated_at": "2026-12-26T18:55:25Z"
+      "fetched": 12,
+      "cached": 121,
+      "nvd_fallbacks": 1,
+      "updated_at": "2026-12-26T23:42:29Z"
     },
     "first_epss": {
       "status": "ok",
-      "items": 129,
+      "items": 132,
       "errors": 0,
-      "updated_at": "2026-12-26T18:55:26Z"
+      "updated_at": "2026-12-26T23:42:30Z"
     },
     "llm_enricher": {
       "status": "ok",
-      "enriched_this_run": 8,
-      "daily_used": 24,
+      "enriched_this_run": 1,
+      "daily_used": 25,
       "daily_limit": 25,
-      "updated_at": "2026-12-26T18:56:26Z"
+      "updated_at": "2026-12-26T23:43:12Z"
     }
   }
 }
