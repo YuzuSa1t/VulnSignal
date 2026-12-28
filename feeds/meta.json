@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T06:44:36Z",
+  "generated_at": "2026-12-28T06:56:42Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
     "total_active_30d": 125,
-    "hot_signals_24h": 49,
-    "must_read_count": 4,
+    "hot_signals_24h": 50,
+    "must_read_count": 7,
     "active_kev_count": 65,
-    "verified_poc_cves": 65,
-    "suspicious_pocs_filtered": 5,
+    "verified_poc_cves": 57,
+    "suspicious_pocs_filtered": 10,
     "nuclei_ready_count": 23
   },
   "sources_health": {
@@ -17,61 +17,61 @@
       "status": "ok",
       "items": 1867,
       "recent_30d": 59,
-      "updated_at": "2026-12-28T06:43:42Z"
+      "updated_at": "2026-12-28T06:56:25Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-28T06:43:43Z"
+      "updated_at": "2026-12-28T06:56:25Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-28T06:43:44Z"
+      "updated_at": "2026-12-28T06:56:27Z"
     },
     "github_poc": {
       "status": "ok",
       "repos": 99,
       "cves": 69,
-      "updated_at": "2026-12-28T06:43:52Z"
+      "updated_at": "2026-12-28T06:56:35Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5058,
       "mode": "cves.json",
-      "updated_at": "2026-12-28T06:44:28Z"
+      "updated_at": "2026-12-28T06:56:36Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-28T06:44:29Z"
+      "updated_at": "2026-12-28T06:56:36Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3247,
-      "updated_at": "2026-12-28T06:44:29Z"
+      "updated_at": "2026-12-28T06:56:37Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 1,
       "cached": 134,
-      "nvd_fallbacks": 2,
-      "updated_at": "2026-12-28T06:44:34Z"
+      "nvd_fallbacks": 1,
+      "updated_at": "2026-12-28T06:56:41Z"
     },
     "first_epss": {
       "status": "ok",
       "items": 124,
       "errors": 0,
-      "updated_at": "2026-12-28T06:44:35Z"
+      "updated_at": "2026-12-28T06:56:42Z"
     },
     "llm_enricher": {
       "status": "ok",
       "enriched_this_run": 0,
       "daily_used": 1,
       "daily_limit": 25,
-      "updated_at": "2026-12-28T06:44:36Z"
+      "updated_at": "2026-12-28T06:56:42Z"
     }
   }
 }
