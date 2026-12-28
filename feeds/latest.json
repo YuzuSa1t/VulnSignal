@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-28T06:56:42Z",
+  "generated_at": "2026-12-28T07:08:39Z",
   "window_days": 30,
   "total": 125,
   "items": [
@@ -9,7 +9,7 @@
       "title": ".NET Framework Remote Code Execution Vulnerability",
       "description": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
       "published_at": "2026-12-08T17:59:34.908Z",
-      "last_activity_at": "2026-12-28T06:05:51Z",
+      "last_activity_at": "2026-12-28T07:06:09Z",
       "cvss": {
         "score": 9.8,
         "severity": "CRITICAL",
@@ -145,7 +145,7 @@
           "stars": 12,
           "forks": 3,
           "language": "None",
-          "updated_at": "2026-12-28T06:05:51Z",
+          "updated_at": "2026-12-28T07:06:09Z",
           "trust_level": "unverified",
           "trust_score": 65,
           "reasons_en": [
@@ -284,6 +284,21 @@
         "verified": 4,
         "unverified": 1,
         "suspicious": 4
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 1,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 71,
+            "s": 94
+          }
+        ]
       }
     },
     {
@@ -427,6 +442,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 2,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 42,
+            "s": 88
+          }
+        ]
       }
     },
     {
@@ -553,6 +583,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 3,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 42,
+            "s": 87
+          }
+        ]
       }
     },
     {
@@ -705,6 +750,21 @@
         "verified": 2,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 4,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 39,
+            "s": 81
+          }
+        ]
       }
     },
     {
@@ -845,6 +905,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 5,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 42,
+            "s": 78
+          }
+        ]
       }
     },
     {
@@ -957,6 +1032,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 6,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 35,
+            "s": 78
+          }
+        ]
       }
     },
     {
@@ -1079,6 +1169,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 7,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 47,
+            "s": 77
+          }
+        ]
       }
     },
     {
@@ -1195,6 +1300,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 8,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 22,
+            "s": 74
+          }
+        ]
       }
     },
     {
@@ -1307,6 +1427,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 9,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 35,
+            "s": 73
+          }
+        ]
       }
     },
     {
@@ -1422,6 +1557,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 10,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 22,
+            "s": 69
+          }
+        ]
       }
     },
     {
@@ -1538,6 +1688,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 11,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 22,
+            "s": 67
+          }
+        ]
       }
     },
     {
@@ -1719,6 +1884,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 4
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 12,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 65
+          }
+        ]
       }
     },
     {
@@ -1828,6 +2008,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 13,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 35,
+            "s": 65
+          }
+        ]
       }
     },
     {
@@ -1934,6 +2129,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 14,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 63
+          }
+        ]
       }
     },
     {
@@ -2038,6 +2248,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 15,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 61
+          }
+        ]
       }
     },
     {
@@ -2136,6 +2361,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 16,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 61
+          }
+        ]
       }
     },
     {
@@ -2237,6 +2477,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 17,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 56
+          }
+        ]
       }
     },
     {
@@ -2338,6 +2593,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 18,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 56
+          }
+        ]
       }
     },
     {
@@ -2437,6 +2707,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 19,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 55
+          }
+        ]
       }
     },
     {
@@ -2538,6 +2823,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 20,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 54
+          }
+        ]
       }
     },
     {
@@ -2643,6 +2943,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 21,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 52
+          }
+        ]
       }
     },
     {
@@ -2738,6 +3053,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 22,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 52
+          }
+        ]
       }
     },
     {
@@ -2840,6 +3170,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 23,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 52
+          }
+        ]
       }
     },
     {
@@ -2935,6 +3280,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 24,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 52
+          }
+        ]
       }
     },
     {
@@ -3037,6 +3397,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 25,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 52
+          }
+        ]
       }
     },
     {
@@ -3135,6 +3510,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 26,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 52
+          }
+        ]
       }
     },
     {
@@ -3235,6 +3625,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 27,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 52
+          }
+        ]
       }
     },
     {
@@ -3330,6 +3735,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 28,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 51
+          }
+        ]
       }
     },
     {
@@ -3425,6 +3845,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 29,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 51
+          }
+        ]
       }
     },
     {
@@ -3520,6 +3955,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 30,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 51
+          }
+        ]
       }
     },
     {
@@ -3615,6 +4065,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 31,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 51
+          }
+        ]
       }
     },
     {
@@ -3719,6 +4184,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 32,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 51
+          }
+        ]
       }
     },
     {
@@ -3825,6 +4305,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 33,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 50
+          }
+        ]
       }
     },
     {
@@ -3924,6 +4419,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 34,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 50
+          }
+        ]
       }
     },
     {
@@ -4019,6 +4529,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 35,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 50
+          }
+        ]
       }
     },
     {
@@ -4114,6 +4639,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 36,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 50
+          }
+        ]
       }
     },
     {
@@ -4209,6 +4749,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 37,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 50
+          }
+        ]
       }
     },
     {
@@ -4305,6 +4860,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 38,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 49
+          }
+        ]
       }
     },
     {
@@ -4567,6 +5137,21 @@
         "verified": 10,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 39,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 45,
+            "s": 48
+          }
+        ]
       }
     },
     {
@@ -4668,6 +5253,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 40,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 48
+          }
+        ]
       }
     },
     {
@@ -4768,6 +5368,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 41,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 48
+          }
+        ]
       }
     },
     {
@@ -4870,6 +5485,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 42,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 47
+          }
+        ]
       }
     },
     {
@@ -4969,6 +5599,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 43,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 47
+          }
+        ]
       }
     },
     {
@@ -5068,6 +5713,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 44,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 47
+          }
+        ]
       }
     },
     {
@@ -5165,6 +5825,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 45,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 47
+          }
+        ]
       }
     },
     {
@@ -5267,6 +5942,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 46,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 47
+          }
+        ]
       }
     },
     {
@@ -5377,6 +6067,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 47,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 32,
+            "s": 46
+          }
+        ]
       }
     },
     {
@@ -5472,6 +6177,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 48,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 46
+          }
+        ]
       }
     },
     {
@@ -5567,6 +6287,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 49,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 45
+          }
+        ]
       }
     },
     {
@@ -5649,6 +6384,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 50,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 10,
+            "s": 45
+          }
+        ]
       }
     },
     {
@@ -5755,6 +6505,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 51,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 44
+          }
+        ]
       }
     },
     {
@@ -5855,6 +6620,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 52,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 44
+          }
+        ]
       }
     },
     {
@@ -5954,6 +6734,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 53,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 44
+          }
+        ]
       }
     },
     {
@@ -6048,6 +6843,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 54,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 44
+          }
+        ]
       }
     },
     {
@@ -6145,6 +6955,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 55,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 43
+          }
+        ]
       }
     },
     {
@@ -6241,6 +7066,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 56,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 43
+          }
+        ]
       }
     },
     {
@@ -6340,6 +7180,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 57,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 43
+          }
+        ]
       }
     },
     {
@@ -6512,6 +7367,21 @@
         "verified": 5,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 58,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 40,
+            "s": 42
+          }
+        ]
       }
     },
     {
@@ -6638,6 +7508,21 @@
         "verified": 2,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 59,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 39,
+            "s": 42
+          }
+        ]
       }
     },
     {
@@ -6723,7 +7608,7 @@
         {
           "repo": "taisuii/cve-2026-114015-capture",
           "url": "https://github.com/taisuii/cve-2026-114015-capture",
-          "stars": 389,
+          "stars": 390,
           "forks": 194,
           "language": "Go",
           "updated_at": "2026-12-27T11:19:27Z",
@@ -6772,6 +7657,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 1
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 60,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 13,
+            "s": 42
+          }
+        ]
       }
     },
     {
@@ -6883,6 +7783,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 61,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 24,
+            "s": 42
+          }
+        ]
       }
     },
     {
@@ -6978,6 +7893,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 62,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 42
+          }
+        ]
       }
     },
     {
@@ -7074,6 +8004,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 63,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 42
+          }
+        ]
       }
     },
     {
@@ -7181,6 +8126,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 64,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 41
+          }
+        ]
       }
     },
     {
@@ -7290,6 +8250,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 65,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 22,
+            "s": 41
+          }
+        ]
       }
     },
     {
@@ -7396,6 +8371,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 66,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 41
+          }
+        ]
       }
     },
     {
@@ -7491,6 +8481,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 67,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 41
+          }
+        ]
       }
     },
     {
@@ -7593,6 +8598,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 68,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 41
+          }
+        ]
       }
     },
     {
@@ -7693,6 +8713,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 69,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 25,
+            "s": 41
+          }
+        ]
       }
     },
     {
@@ -7800,6 +8835,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 70,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 40
+          }
+        ]
       }
     },
     {
@@ -7907,6 +8957,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 71,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 40
+          }
+        ]
       }
     },
     {
@@ -8002,6 +9067,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 72,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 40
+          }
+        ]
       }
     },
     {
@@ -8109,6 +9189,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 73,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 39
+          }
+        ]
       }
     },
     {
@@ -8209,6 +9304,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 74,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 39
+          }
+        ]
       }
     },
     {
@@ -8304,6 +9414,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 75,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 39
+          }
+        ]
       }
     },
     {
@@ -8399,6 +9524,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 76,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 39
+          }
+        ]
       }
     },
     {
@@ -8507,6 +9647,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 77,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 38
+          }
+        ]
       }
     },
     {
@@ -8615,6 +9770,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 78,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 22,
+            "s": 38
+          }
+        ]
       }
     },
     {
@@ -8721,6 +9891,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 79,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 38
+          }
+        ]
       }
     },
     {
@@ -8816,6 +10001,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 80,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 38
+          }
+        ]
       }
     },
     {
@@ -8911,6 +10111,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 81,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 38
+          }
+        ]
       }
     },
     {
@@ -9013,6 +10228,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 82,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 14,
+            "s": 37
+          }
+        ]
       }
     },
     {
@@ -9113,6 +10343,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 83,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 37
+          }
+        ]
       }
     },
     {
@@ -9215,6 +10460,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 84,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 37
+          }
+        ]
       }
     },
     {
@@ -9326,6 +10586,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 85,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 37
+          }
+        ]
       }
     },
     {
@@ -9421,6 +10696,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 86,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 37
+          }
+        ]
       }
     },
     {
@@ -9525,6 +10815,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 87,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 36
+          }
+        ]
       }
     },
     {
@@ -9631,6 +10936,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 88,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 36
+          }
+        ]
       }
     },
     {
@@ -9737,6 +11057,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 89,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 36
+          }
+        ]
       }
     },
     {
@@ -9841,6 +11176,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 90,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 36
+          }
+        ]
       }
     },
     {
@@ -9942,6 +11292,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 91,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 36
+          }
+        ]
       }
     },
     {
@@ -10045,6 +11410,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 92,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 36
+          }
+        ]
       }
     },
     {
@@ -10146,6 +11526,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 93,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 35
+          }
+        ]
       }
     },
     {
@@ -10245,6 +11640,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 94,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 35
+          }
+        ]
       }
     },
     {
@@ -10344,6 +11754,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 95,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 11,
+            "s": 35
+          }
+        ]
       }
     },
     {
@@ -10441,6 +11866,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 96,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 35
+          }
+        ]
       }
     },
     {
@@ -10549,6 +11989,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 97,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 35
+          }
+        ]
       }
     },
     {
@@ -10646,6 +12101,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 98,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 34
+          }
+        ]
       }
     },
     {
@@ -10747,6 +12217,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 1
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 99,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 0,
+            "s": 34
+          }
+        ]
       }
     },
     {
@@ -10849,6 +12334,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 100,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 33
+          }
+        ]
       }
     },
     {
@@ -10947,6 +12447,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 101,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 32
+          }
+        ]
       }
     },
     {
@@ -11053,6 +12568,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 102,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 13,
+            "s": 32
+          }
+        ]
       }
     },
     {
@@ -11164,6 +12694,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 103,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 32,
+            "s": 32
+          }
+        ]
       }
     },
     {
@@ -11266,6 +12811,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 104,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 32
+          }
+        ]
       }
     },
     {
@@ -11363,6 +12923,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 105,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 32
+          }
+        ]
       }
     },
     {
@@ -11461,6 +13036,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 106,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 31
+          }
+        ]
       }
     },
     {
@@ -11556,6 +13146,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 107,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 31
+          }
+        ]
       }
     },
     {
@@ -11655,6 +13260,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 108,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 30
+          }
+        ]
       }
     },
     {
@@ -11751,6 +13371,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 109,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 30
+          }
+        ]
       }
     },
     {
@@ -11847,6 +13482,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 110,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 30
+          }
+        ]
       }
     },
     {
@@ -11854,7 +13504,7 @@
       "title": "HID: wacom: Fix Use-After-Free in wacom_intuos_pad",
       "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nHID: wacom: Fix Use-After-Free in wacom_intuos_pad\n\nwacom_intuos_pad() accesses wacom->shared->touch_input locklessly\ninside the interrupt handler context.  If the Touch sibling device\nis disconnected, wacom_remove_shared_data() clears 'touch_input'\noutside any lock, creating a Time-of-Check to Time-of-Use (TOCTOU)\nrace condition where a preempted reader in interrupt context\ndereferences the freed pointer, leading to a Use-After-Free.\n\nResolve this by introducing RCU protection for the touch_input\npointer:\n\n - Annotate 'touch_input' in wacom_shared struct with __rcu\n - Wrap all lockless readers in wacom_wac.c with guard(rcu)() and\n   rcu_dereference() using a unified wacom_report_touch_mute()\n   helper\n - Update writers in wacom_sys.c using rcu_assign_pointer()\n - Call synchronize_rcu() in wacom_remove_shared_data() to ensure\n   all active RCU readers have finished before the input device is\n   freed\n\nAlso wrap wacom_set_shared_values() and touch/pen assignments in\nwacom_add_shared_data() inside the wacom_udev_list_lock to serialize\nconcurrent probe assignments, and verify that 'shared->touch == hdev'\nbefore setting touch_input to prevent concurrent sibling probe state\ndesynchronization.",
       "published_at": "2026-11-19T14:43:32.157Z",
-      "last_activity_at": "2026-12-28T06:29:11Z",
+      "last_activity_at": "2026-12-28T06:57:48Z",
       "cvss": {
         "score": null,
         "severity": "UNKNOWN",
@@ -11910,7 +13560,7 @@
           "stars": 1,
           "forks": 0,
           "language": "Java",
-          "updated_at": "2026-12-28T06:29:11Z",
+          "updated_at": "2026-12-28T06:57:48Z",
           "trust_level": "verified",
           "trust_score": 70,
           "reasons_en": [
@@ -11965,6 +13615,21 @@
         "verified": 2,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 111,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 18,
+            "s": 29
+          }
+        ]
       }
     },
     {
@@ -12068,6 +13733,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 112,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 29
+          }
+        ]
       }
     },
     {
@@ -12171,6 +13851,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 113,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 29
+          }
+        ]
       }
     },
     {
@@ -12257,6 +13952,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 114,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 29
+          }
+        ]
       }
     },
     {
@@ -12359,6 +14069,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 115,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 29
+          }
+        ]
       }
     },
     {
@@ -12450,6 +14175,21 @@
         "verified": 0,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 116,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 15,
+            "s": 29
+          }
+        ]
       }
     },
     {
@@ -12552,6 +14292,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 117,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 14,
+            "s": 28
+          }
+        ]
       }
     },
     {
@@ -12654,6 +14409,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 118,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 11,
+            "s": 27
+          }
+        ]
       }
     },
     {
@@ -12757,6 +14527,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 119,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 27
+          }
+        ]
       }
     },
     {
@@ -12859,6 +14644,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 120,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 11,
+            "s": 27
+          }
+        ]
       }
     },
     {
@@ -12962,6 +14762,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 121,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 26
+          }
+        ]
       }
     },
     {
@@ -13044,6 +14859,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 122,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 26
+          }
+        ]
       }
     },
     {
@@ -13146,6 +14976,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 123,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 26
+          }
+        ]
       }
     },
     {
@@ -13248,6 +15093,21 @@
         "verified": 1,
         "unverified": 0,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 124,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 26
+          }
+        ]
       }
     },
     {
@@ -13349,6 +15209,21 @@
         "verified": 0,
         "unverified": 1,
         "suspicious": 0
+      },
+      "trend": {
+        "days_on_board": 1,
+        "first_seen": "2026-12-28",
+        "rank": 125,
+        "rank_delta": 0,
+        "board_status": "new",
+        "heat_delta": 0,
+        "series": [
+          {
+            "d": "12-28",
+            "h": 7,
+            "s": 25
+          }
+        ]
       }
     }
   ]

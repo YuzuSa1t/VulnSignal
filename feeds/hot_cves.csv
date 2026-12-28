@@ -1,5 +1,5 @@
 cve_id,actionable_score,priority_tier,cvss,epss_pct,is_kev,verified_pocs,suspicious_pocs,has_nuclei,has_metasploit,has_exploitdb,tags,last_activity_at
-CVE-2026-142748,94,CRITICAL,9.8,99.84,true,4,4,true,true,false,.net-framework|microsoft|microsoft-.net-framework-3.5|microsoft-.net-framework-4.8,2026-12-28T06:05:51Z
+CVE-2026-142748,94,CRITICAL,9.8,99.84,true,4,4,true,true,false,.net-framework|microsoft|microsoft-.net-framework-3.5|microsoft-.net-framework-4.8,2026-12-28T07:06:09Z
 CVE-2025-55182,88,CRITICAL,10.0,99.73,true,1,0,true,true,true,meta|npm|react-server-components|react-server-dom-parcel|react-server-dom-turbopack|react-server-dom-webpack,2026-12-27T08:14:07Z
 CVE-2026-39987,87,CRITICAL,9.3,99.80,true,1,0,true,false,true,marimo|marimo-team|pip,2026-12-27T13:52:21Z
 CVE-2025-32463,81,CRITICAL,9.3,53.81,true,2,0,false,true,true,sudo|sudo-project,2026-12-24T08:35:07Z
@@ -109,7 +109,7 @@ CVE-2026-87887,31,LOW,7.5,4.85,true,0,0,false,false,false,acronis|acronis-backup
 CVE-2026-127584,30,LOW,5.5,0.36,false,1,0,false,false,false,oracle-corporation|oracle-vm-virtualbox,2026-12-28T01:43:09Z
 CVE-2026-144435,30,LOW,6.5,5.10,true,0,0,false,false,false,ai-guardrails-and-red-team|f5|f5-ai-guardrails-and-red-team,2026-12-10T18:05:08Z
 CVE-2026-131530,30,LOW,6.5,11.92,true,0,0,false,false,false,cisco|cisco-secure-email|secure-email-gateway,2026-12-10T04:56:59Z
-CVE-2026-99491,29,LOW,,0.32,false,2,0,false,false,false,linux,2026-12-28T06:29:11Z
+CVE-2026-99491,29,LOW,,0.32,false,2,0,false,false,false,linux,2026-12-28T06:57:48Z
 CVE-2026-160662,29,LOW,8.6,0.00,false,0,0,false,false,false,atlantis|runatlantis,2026-12-28T03:29:10Z
 CVE-2026-160661,29,LOW,8.5,0.00,false,0,0,false,false,false,liketrek|trek,2026-12-28T03:21:27Z
 CVE-2026-160591,29,LOW,8.5,0.00,false,0,0,false,false,false,vim,2026-12-27T23:17:51Z
