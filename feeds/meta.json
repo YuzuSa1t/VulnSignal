@@ -1,78 +1,143 @@
 {
-  "generated_at": "2026-12-28T07:29:07Z",
+  "generated_at": "2026-12-28T19:06:31Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
     "total_active_30d": 125,
-    "hot_signals_24h": 50,
-    "must_read_count": 7,
-    "active_kev_count": 65,
-    "verified_poc_cves": 57,
-    "suspicious_pocs_filtered": 10,
-    "nuclei_ready_count": 23
+    "hot_signals_24h": 59,
+    "must_read_count": 13,
+    "active_kev_count": 69,
+    "verified_poc_cves": 68,
+    "suspicious_pocs_filtered": 2,
+    "nuclei_ready_count": 28
   },
-  "recently_dropped": [],
+  "recently_dropped": [
+    {
+      "cve_id": "CVE-2024-25608",
+      "title": "Liferay Portal and Liferay DXP's HtmlUtil.escapeRedirect Can Be Circumvented via Replacement Character",
+      "prev_rank": 20,
+      "current_rank": 36,
+      "prev_heat": 25,
+      "dropped_at": "2026-12-28T19:06:24Z"
+    },
+    {
+      "cve_id": "CVE-2025-54249",
+      "title": "Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)",
+      "prev_rank": 19,
+      "current_rank": 34,
+      "prev_heat": 25,
+      "dropped_at": "2026-12-28T19:06:24Z"
+    },
+    {
+      "cve_id": "CVE-2025-4576",
+      "title": "Liferay Portal Reflected XSS in blogs-web",
+      "prev_rank": 18,
+      "current_rank": 33,
+      "prev_heat": 25,
+      "dropped_at": "2026-12-28T19:06:24Z"
+    },
+    {
+      "cve_id": "CVE-2025-4388",
+      "title": "Liferay Portal Reflected XSS in marketplace-app-manager-web",
+      "prev_rank": 17,
+      "current_rank": 32,
+      "prev_heat": 25,
+      "dropped_at": "2026-12-28T19:06:24Z"
+    },
+    {
+      "cve_id": "CVE-2026-86934",
+      "title": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed...",
+      "prev_rank": 16,
+      "current_rank": 29,
+      "prev_heat": 25,
+      "dropped_at": "2026-12-28T19:06:24Z"
+    },
+    {
+      "cve_id": "CVE-2026-114938",
+      "title": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition...",
+      "prev_rank": 15,
+      "current_rank": 27,
+      "prev_heat": 14,
+      "dropped_at": "2026-12-28T19:06:24Z"
+    },
+    {
+      "cve_id": "CVE-2026-123903",
+      "title": "vCenter authentication-bypass vulnerability",
+      "prev_rank": 13,
+      "current_rank": 25,
+      "prev_heat": 35,
+      "dropped_at": "2026-12-28T19:06:24Z"
+    },
+    {
+      "cve_id": "CVE-2025-46337",
+      "title": "SQL injection in ADOdb PostgreSQL driver pg_insert_id() method",
+      "prev_rank": 11,
+      "current_rank": 21,
+      "prev_heat": 22,
+      "dropped_at": "2026-12-28T19:06:24Z"
+    }
+  ],
   "sources_health": {
     "cisa_kev": {
       "status": "ok",
       "items": 1867,
       "recent_30d": 59,
-      "updated_at": "2026-12-28T07:28:54Z"
+      "updated_at": "2026-12-28T19:04:42Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-28T07:28:54Z"
+      "updated_at": "2026-12-28T19:04:42Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-28T07:28:55Z"
+      "updated_at": "2026-12-28T19:04:43Z"
     },
     "github_poc": {
       "status": "ok",
-      "repos": 100,
+      "repos": 106,
       "cves": 69,
-      "updated_at": "2026-12-28T07:29:02Z"
+      "updated_at": "2026-12-28T19:04:51Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5058,
       "mode": "cves.json",
-      "updated_at": "2026-12-28T07:29:02Z"
+      "updated_at": "2026-12-28T19:05:27Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-28T07:29:03Z"
+      "updated_at": "2026-12-28T19:05:27Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3247,
-      "updated_at": "2026-12-28T07:29:03Z"
+      "updated_at": "2026-12-28T19:05:28Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 0,
-      "cached": 135,
+      "fetched": 60,
+      "cached": 50,
       "nvd_fallbacks": 1,
-      "updated_at": "2026-12-28T07:29:05Z"
+      "updated_at": "2026-12-28T19:05:52Z"
     },
     "first_epss": {
       "status": "ok",
-      "items": 124,
+      "items": 135,
       "errors": 0,
-      "updated_at": "2026-12-28T07:29:05Z"
+      "updated_at": "2026-12-28T19:05:53Z"
     },
     "llm_enricher": {
       "status": "ok",
-      "enriched_this_run": 0,
-      "daily_used": 1,
+      "enriched_this_run": 2,
+      "daily_used": 3,
       "daily_limit": 25,
-      "updated_at": "2026-12-28T07:29:07Z"
+      "updated_at": "2026-12-28T19:06:31Z"
     }
   }
 }

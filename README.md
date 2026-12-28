@@ -50,11 +50,11 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 ---
 
-## 📊 Live Snapshot (`2026-12-28T07:29:07Z`)
+## 📊 Live Snapshot (`2026-12-28T19:06:31Z`)
 
 | 24h Hot Signals | Active CISA KEV | Verified PoC CVEs | Suspicious PoCs Filtered | Nuclei Ready |
 | :---: | :---: | :---: | :---: | :---: |
-| **50** | **65** | **57** | 🛡️ **10** | ⚡ **23** |
+| **59** | **69** | **68** | 🛡️ **2** | ⚡ **28** |
 
 ---
 
@@ -62,16 +62,16 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 | Score | CVE | CVSS | EPSS | Signals | GitHub PoC (Verified / Blocked) | Detection |
 | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
-| **94** | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | 🚨 KEV 💣 MSF 💬 Buzz | 🟢 3 / 🔴 4 blocked | ⚡ Nuclei |
-| **88** | [**CVE-2025-55182**](cves/2025/CVE-2025-55182.md) | `10.0` | `99.7%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 1 | ⚡ Nuclei |
-| **87** | [**CVE-2026-39987**](cves/2026/CVE-2026-39987.md) | `9.3` | `99.8%` | 🚨 KEV 📦 EDB  | 🟢 1 | ⚡ Nuclei |
-| **81** | [**CVE-2025-32463**](cves/2025/CVE-2025-32463.md) | `9.3` | `53.8%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 2 | — |
+| **95** | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | 🚨 KEV 💣 MSF 💬 Buzz | 🟢 2 | ⚡ Nuclei |
+| **91** | [**CVE-2026-109618**](cves/2026/CVE-2026-109618.md) | `9.2` | `100.0%` | 🚨 KEV 💣 MSF 📦 EDB 💬 Buzz | 🟢 3 | ⚡ Nuclei |
+| **90** | [**CVE-2025-55182**](cves/2025/CVE-2025-55182.md) | `10.0` | `99.7%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 1 | ⚡ Nuclei |
+| **89** | [**CVE-2026-109619**](cves/2026/CVE-2026-109619.md) | `9.2` | `100.0%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 2 | ⚡ Nuclei |
+| **88** | [**CVE-2026-75650**](cves/2026/CVE-2026-75650.md) | `10.0` | `99.6%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
+| **87** | [**CVE-2026-125615**](cves/2026/CVE-2026-125615.md) | `9.8` | `82.5%` | 🚨 KEV  | 🟢 2 | ⚡ Nuclei |
+| **86** | [**CVE-2026-105519**](cves/2026/CVE-2026-105519.md) | `8.1` | `99.9%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
+| **86** | [**CVE-2025-20281**](cves/2025/CVE-2025-20281.md) | `10.0` | `97.8%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
+| **82** | [**CVE-2025-32463**](cves/2025/CVE-2025-32463.md) | `9.3` | `53.8%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 3 | — |
 | **78** | [**CVE-2025-29927**](cves/2025/CVE-2025-29927.md) | `9.1` | `99.0%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 0 | ⚡ Nuclei |
-| **78** | [**CVE-2026-142383**](cves/2026/CVE-2026-142383.md) | `9.8` | `78.2%` | 🚨 KEV 💣 MSF  | 🟢 0 | ⚡ Nuclei |
-| **77** | [**CVE-2026-111497**](cves/2026/CVE-2026-111497.md) | `9.2` | `100.0%` | 🚨 KEV  | 🟢 1 | — |
-| **74** | [**CVE-2026-145717**](cves/2026/CVE-2026-145717.md) | `9.8` | `21.5%` | 🚨 KEV  | 🟢 1 | — |
-| **73** | [**CVE-2025-4123**](cves/2025/CVE-2025-4123.md) | `7.6` | `98.8%` | 🚨 KEV 📦 EDB  | 🟢 0 | ⚡ Nuclei |
-| **69** | [**CVE-2026-53362**](cves/2026/CVE-2026-53362.md) | `7.8` | `1.3%` | 🚨 KEV  | 🟢 1 | — |
 
 
 👉 **[Explore All Signals on the Interactive Dashboard →](https://yuzusa1t.github.io/VulnSignal/)**
