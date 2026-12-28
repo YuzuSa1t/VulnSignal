@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:08:39Z",
+  "generated_at": "2026-12-28T07:29:07Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
@@ -18,61 +18,61 @@
       "status": "ok",
       "items": 1867,
       "recent_30d": 59,
-      "updated_at": "2026-12-28T07:08:25Z"
+      "updated_at": "2026-12-28T07:28:54Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-28T07:08:26Z"
+      "updated_at": "2026-12-28T07:28:54Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-28T07:08:27Z"
+      "updated_at": "2026-12-28T07:28:55Z"
     },
     "github_poc": {
       "status": "ok",
-      "repos": 99,
+      "repos": 100,
       "cves": 69,
-      "updated_at": "2026-12-28T07:08:34Z"
+      "updated_at": "2026-12-28T07:29:02Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5058,
       "mode": "cves.json",
-      "updated_at": "2026-12-28T07:08:34Z"
+      "updated_at": "2026-12-28T07:29:02Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-28T07:08:35Z"
+      "updated_at": "2026-12-28T07:29:03Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3247,
-      "updated_at": "2026-12-28T07:08:35Z"
+      "updated_at": "2026-12-28T07:29:03Z"
     },
     "advisories": {
       "status": "ok",
       "fetched": 0,
       "cached": 135,
       "nvd_fallbacks": 1,
-      "updated_at": "2026-12-28T07:08:37Z"
+      "updated_at": "2026-12-28T07:29:05Z"
     },
     "first_epss": {
       "status": "ok",
       "items": 124,
       "errors": 0,
-      "updated_at": "2026-12-28T07:08:37Z"
+      "updated_at": "2026-12-28T07:29:05Z"
     },
     "llm_enricher": {
       "status": "ok",
       "enriched_this_run": 0,
       "daily_used": 1,
       "daily_limit": 25,
-      "updated_at": "2026-12-28T07:08:39Z"
+      "updated_at": "2026-12-28T07:29:07Z"
     }
   }
 }

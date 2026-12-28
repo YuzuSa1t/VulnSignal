@@ -1,5 +1,5 @@
 cve_id,actionable_score,priority_tier,cvss,epss_pct,is_kev,verified_pocs,suspicious_pocs,has_nuclei,has_metasploit,has_exploitdb,tags,last_activity_at
-CVE-2026-142748,94,CRITICAL,9.8,99.84,true,4,4,true,true,false,.net-framework|microsoft|microsoft-.net-framework-3.5|microsoft-.net-framework-4.8,2026-12-28T07:06:09Z
+CVE-2026-142748,94,CRITICAL,9.8,99.84,true,3,4,true,true,false,.net-framework|microsoft|microsoft-.net-framework-3.5|microsoft-.net-framework-4.8,2026-12-28T07:06:09Z
 CVE-2025-55182,88,CRITICAL,10.0,99.73,true,1,0,true,true,true,meta|npm|react-server-components|react-server-dom-parcel|react-server-dom-turbopack|react-server-dom-webpack,2026-12-27T08:14:07Z
 CVE-2026-39987,87,CRITICAL,9.3,99.80,true,1,0,true,false,true,marimo|marimo-team|pip,2026-12-27T13:52:21Z
 CVE-2025-32463,81,CRITICAL,9.3,53.81,true,2,0,false,true,true,sudo|sudo-project,2026-12-24T08:35:07Z
@@ -13,7 +13,7 @@ CVE-2025-46337,67,HIGH,10.0,1.60,true,1,0,false,false,false,adodb|adodb-php|comp
 CVE-2026-105519,65,HIGH,8.1,99.91,true,0,4,true,false,false,microsoft|windows|windows-10-version-1607,2026-12-27T16:35:36Z
 CVE-2026-123903,65,HIGH,9.8,83.14,true,0,0,true,true,false,broadcom|vmware|vmware-cloud-foundation|vmware-telco-cloud-platform|vmware-vcenter-server,2026-12-16T04:55:20Z
 CVE-2026-125615,63,HIGH,9.8,82.46,true,0,0,true,false,false,alfasado-inc.|movable-type|movable-type-advanced|movable-type-premium|powercms|six-apart,2026-12-24T04:55:50Z
-CVE-2026-114938,61,HIGH,8.1,86.15,false,1,0,false,false,false,oracle-corporation|oracle-graalvm-for-jdk|oracle-java-se,2026-12-28T06:26:28Z
+CVE-2026-114938,62,HIGH,8.1,86.15,false,2,0,false,false,false,oracle-corporation|oracle-graalvm-for-jdk|oracle-java-se,2026-12-28T07:20:51Z
 CVE-2026-86934,61,HIGH,9.1,10.49,true,0,0,true,false,false,claris|filemaker-server,2026-12-21T16:57:43Z
 CVE-2025-4388,56,MEDIUM,6.9,17.14,true,0,0,true,false,false,dxp|liferay|maven|portal|portal-and-dxp,2026-12-21T16:55:21Z
 CVE-2025-4576,56,MEDIUM,6.9,3.51,true,0,0,true,false,false,dxp|liferay|maven|portal|portal-and-dxp,2026-12-21T16:55:08Z
@@ -37,7 +37,7 @@ CVE-2026-152070,50,MEDIUM,8.8,0.92,true,0,0,false,false,false,acronis|acronis-ba
 CVE-2026-152079,50,MEDIUM,8.8,3.17,true,0,0,false,false,false,acronis|acronis-backup,2026-12-23T15:47:16Z
 CVE-2026-58072,50,MEDIUM,9.0,1.44,true,0,0,false,false,false,service-provider-console|veeam,2026-12-21T16:57:04Z
 CVE-2022-26771,49,MEDIUM,8.4,2.80,true,0,0,false,false,false,apple|multiple-products|watchos,2026-12-21T16:54:28Z
-CVE-2026-43499,48,MEDIUM,7.8,1.75,false,10,0,false,false,false,linux,2026-12-28T04:58:33Z
+CVE-2026-43499,48,MEDIUM,7.8,1.75,false,10,0,false,false,false,linux,2026-12-28T07:19:47Z
 CVE-2024-38474,48,MEDIUM,8.1,5.02,true,0,0,false,false,false,apache|apache-http-server|apache-software-foundation|http-server,2026-12-21T16:56:25Z
 CVE-2024-3157,48,MEDIUM,8.3,1.89,true,0,0,false,false,false,chrome|chromium|google,2026-12-21T16:56:12Z
 CVE-2026-144980,47,MEDIUM,7.5,1.30,true,0,0,false,false,false,movable-type|movable-type-advanced|movable-type-premium|six-apart|six-apart-ltd.,2026-12-24T04:55:49Z

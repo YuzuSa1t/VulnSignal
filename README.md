@@ -50,7 +50,7 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 ---
 
-## 📊 Live Snapshot (`2026-12-28T07:08:39Z`)
+## 📊 Live Snapshot (`2026-12-28T07:29:07Z`)
 
 | 24h Hot Signals | Active CISA KEV | Verified PoC CVEs | Suspicious PoCs Filtered | Nuclei Ready |
 | :---: | :---: | :---: | :---: | :---: |
@@ -62,7 +62,7 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 | Score | CVE | CVSS | EPSS | Signals | GitHub PoC (Verified / Blocked) | Detection |
 | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
-| **94** | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | 🚨 KEV 💣 MSF 💬 Buzz | 🟢 4 / 🔴 4 blocked | ⚡ Nuclei |
+| **94** | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | 🚨 KEV 💣 MSF 💬 Buzz | 🟢 3 / 🔴 4 blocked | ⚡ Nuclei |
 | **88** | [**CVE-2025-55182**](cves/2025/CVE-2025-55182.md) | `10.0` | `99.7%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 1 | ⚡ Nuclei |
 | **87** | [**CVE-2026-39987**](cves/2026/CVE-2026-39987.md) | `9.3` | `99.8%` | 🚨 KEV 📦 EDB  | 🟢 1 | ⚡ Nuclei |
 | **81** | [**CVE-2025-32463**](cves/2025/CVE-2025-32463.md) | `9.3` | `53.8%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 2 | — |
