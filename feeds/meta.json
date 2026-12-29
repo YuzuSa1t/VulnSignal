@@ -1,18 +1,34 @@
 {
-  "generated_at": "2026-12-29T01:48:03Z",
+  "generated_at": "2026-12-29T03:00:29Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
-    "total_active_30d": 165,
-    "hot_signals_24h": 100,
-    "must_read_count": 19,
-    "active_kev_count": 79,
-    "verified_poc_cves": 99,
+    "total_active_30d": 164,
+    "hot_signals_24h": 99,
+    "must_read_count": 17,
+    "active_kev_count": 78,
+    "verified_poc_cves": 91,
     "suspicious_pocs_filtered": 2,
-    "nuclei_ready_count": 33
+    "nuclei_ready_count": 32
   },
   "recently_dropped": [
+    {
+      "cve_id": "CVE-2026-139968",
+      "title": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated...",
+      "prev_rank": 15,
+      "current_rank": 28,
+      "prev_heat": 46,
+      "dropped_at": "2026-12-29T03:00:11Z"
+    },
+    {
+      "cve_id": "CVE-2026-19490",
+      "title": "NetScaler ADC and NetScaler Gateway Security Bulletin for CVE-2026-19490",
+      "prev_rank": 9,
+      "current_rank": null,
+      "prev_heat": 38,
+      "dropped_at": "2026-12-29T03:00:11Z"
+    },
     {
       "cve_id": "CVE-2026-146868",
       "title": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab...",
@@ -27,14 +43,6 @@
       "prev_rank": 19,
       "current_rank": 61,
       "prev_heat": 22,
-      "dropped_at": "2026-12-29T01:47:59Z"
-    },
-    {
-      "cve_id": "CVE-2026-53362",
-      "title": "ipv6: account for fraggap on the paged allocation path",
-      "prev_rank": 18,
-      "current_rank": 21,
-      "prev_heat": 31,
       "dropped_at": "2026-12-29T01:47:59Z"
     },
     {
@@ -68,14 +76,6 @@
       "current_rank": 27,
       "prev_heat": 53,
       "dropped_at": "2026-12-29T01:47:59Z"
-    },
-    {
-      "cve_id": "CVE-2026-125615",
-      "title": "Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be...",
-      "prev_rank": 6,
-      "current_rank": 31,
-      "prev_heat": 39,
-      "dropped_at": "2026-12-29T01:47:59Z"
     }
   ],
   "sources_health": {
@@ -83,61 +83,61 @@
       "status": "ok",
       "items": 1870,
       "recent_30d": 62,
-      "updated_at": "2026-12-29T01:46:12Z"
+      "updated_at": "2026-12-29T02:59:01Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-29T01:46:12Z"
+      "updated_at": "2026-12-29T02:59:02Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-29T01:46:12Z"
+      "updated_at": "2026-12-29T02:59:03Z"
     },
     "github_poc": {
       "status": "ok",
-      "repos": 128,
-      "cves": 102,
-      "updated_at": "2026-12-29T01:46:20Z"
+      "repos": 129,
+      "cves": 101,
+      "updated_at": "2026-12-29T02:59:10Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5058,
       "mode": "cves.json",
-      "updated_at": "2026-12-29T01:47:02Z"
+      "updated_at": "2026-12-29T02:59:10Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-29T01:47:03Z"
+      "updated_at": "2026-12-29T02:59:11Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3247,
-      "updated_at": "2026-12-29T01:47:03Z"
+      "updated_at": "2026-12-29T02:59:11Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 60,
-      "cached": 60,
+      "fetched": 58,
+      "cached": 119,
       "nvd_fallbacks": 2,
-      "updated_at": "2026-12-29T01:47:28Z"
+      "updated_at": "2026-12-29T02:59:37Z"
     },
     "first_epss": {
       "status": "ok",
       "items": 172,
       "errors": 0,
-      "updated_at": "2026-12-29T01:47:28Z"
+      "updated_at": "2026-12-29T02:59:38Z"
     },
     "llm_enricher": {
       "status": "degraded",
-      "enriched_this_run": 2,
-      "daily_used": 2,
+      "enriched_this_run": 7,
+      "daily_used": 9,
       "daily_limit": 25,
-      "updated_at": "2026-12-29T01:48:03Z"
+      "updated_at": "2026-12-29T03:00:29Z"
     }
   }
 }

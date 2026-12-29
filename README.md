@@ -50,11 +50,11 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 ---
 
-## 📊 Live Snapshot (`2026-12-29T01:48:03Z`)
+## 📊 Live Snapshot (`2026-12-29T03:00:29Z`)
 
 | 24h Hot Signals | Active CISA KEV | Verified PoC CVEs | Suspicious PoCs Filtered | Nuclei Ready |
 | :---: | :---: | :---: | :---: | :---: |
-| **100** | **79** | **99** | 🛡️ **2** | ⚡ **33** |
+| **99** | **78** | **91** | 🛡️ **2** | ⚡ **32** |
 
 ---
 
@@ -70,8 +70,8 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 | **88** | [**CVE-2026-21589**](cves/2026/CVE-2026-21589.md) | `9.3` | `91.0%` | 🚨 KEV 💣 MSF  | 🟢 1 | ⚡ Nuclei |
 | **88** | [**CVE-2026-102764**](cves/2026/CVE-2026-102764.md) | `9.3` | `59.4%` | 🚨 KEV 💣 MSF  | 🟢 1 | ⚡ Nuclei |
 | **87** | [**CVE-2026-104286**](cves/2026/CVE-2026-104286.md) | `9.8` | `48.4%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
-| **86** | [**CVE-2026-19490**](cves/2026/CVE-2026-19490.md) | `9.3` | `74.2%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
 | **86** | [**CVE-2025-20281**](cves/2025/CVE-2025-20281.md) | `10.0` | `97.8%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
+| **84** | [**CVE-2026-104935**](cves/2026/CVE-2026-104935.md) | `8.6` | `93.1%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
 
 
 👉 **[Explore All Signals on the Interactive Dashboard →](https://yuzusa1t.github.io/VulnSignal/)**
