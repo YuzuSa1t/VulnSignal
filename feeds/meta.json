@@ -1,143 +1,143 @@
 {
-  "generated_at": "2026-12-29T12:39:32Z",
+  "generated_at": "2026-12-29T21:19:42Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
-    "total_active_30d": 148,
-    "hot_signals_24h": 81,
-    "must_read_count": 18,
-    "active_kev_count": 73,
-    "verified_poc_cves": 69,
-    "suspicious_pocs_filtered": 8,
-    "nuclei_ready_count": 29
+    "total_active_30d": 144,
+    "hot_signals_24h": 75,
+    "must_read_count": 11,
+    "active_kev_count": 76,
+    "verified_poc_cves": 64,
+    "suspicious_pocs_filtered": 2,
+    "nuclei_ready_count": 30
   },
   "recently_dropped": [
     {
-      "cve_id": "CVE-2026-43284",
-      "title": "xfrm: esp: avoid in-place decrypt on shared skb frags",
+      "cve_id": "CVE-2025-39964",
+      "title": "crypto: af_alg - Disallow concurrent writes in af_alg_sendmsg",
       "prev_rank": 20,
-      "current_rank": 21,
-      "prev_heat": 17,
-      "dropped_at": "2026-12-29T12:39:31Z"
+      "current_rank": 82,
+      "prev_heat": 22,
+      "dropped_at": "2026-12-29T21:19:35Z"
     },
     {
-      "cve_id": "CVE-2026-45321",
-      "title": "Malware in 42 @tanstack/* packages exfiltrates cloud credentials, GitHub tokens, and SSH keys",
+      "cve_id": "CVE-2025-29927",
+      "title": "Authorization Bypass in Next.js Middleware",
       "prev_rank": 17,
-      "current_rank": null,
-      "prev_heat": 30,
-      "dropped_at": "2026-12-29T12:39:31Z"
+      "current_rank": 23,
+      "prev_heat": 35,
+      "dropped_at": "2026-12-29T21:19:35Z"
     },
     {
-      "cve_id": "CVE-2026-111497",
-      "title": "Out-of-Bounds Write in Google Brotli Decoder",
+      "cve_id": "CVE-2026-145705",
+      "title": "Windows HTTP.sys Information Disclosure Vulnerability",
+      "prev_rank": 16,
+      "current_rank": 34,
+      "prev_heat": 60,
+      "dropped_at": "2026-12-29T21:19:35Z"
+    },
+    {
+      "cve_id": "CVE-2026-145693",
+      "title": "Microsoft Exchange Server Spoofing Vulnerability",
       "prev_rank": 15,
-      "current_rank": 114,
-      "prev_heat": 42,
-      "dropped_at": "2026-12-29T12:39:31Z"
+      "current_rank": 104,
+      "prev_heat": 43,
+      "dropped_at": "2026-12-29T21:19:35Z"
     },
     {
-      "cve_id": "CVE-2026-123158",
-      "title": "sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround...",
+      "cve_id": "CVE-2026-136858",
+      "title": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent...",
       "prev_rank": 14,
-      "current_rank": null,
-      "prev_heat": 32,
-      "dropped_at": "2026-12-29T12:39:31Z"
+      "current_rank": 73,
+      "prev_heat": 45,
+      "dropped_at": "2026-12-29T21:19:35Z"
     },
     {
-      "cve_id": "CVE-2026-88772",
-      "title": "Memory overflow vulnerability leading to Remote Code Execution or Denial of Service",
+      "cve_id": "CVE-2026-145717",
+      "title": "BIG-IP APM vulnerability",
+      "prev_rank": 13,
+      "current_rank": 66,
+      "prev_heat": 49,
+      "dropped_at": "2026-12-29T21:19:35Z"
+    },
+    {
+      "cve_id": "CVE-2026-131524",
+      "title": "Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+      "prev_rank": 12,
+      "current_rank": 60,
+      "prev_heat": 47,
+      "dropped_at": "2026-12-29T21:19:35Z"
+    },
+    {
+      "cve_id": "CVE-2025-4123",
+      "title": "Grafana Cross-Site-Scripting (XSS) via custom loaded frontend plugin",
       "prev_rank": 11,
-      "current_rank": null,
-      "prev_heat": 38,
-      "dropped_at": "2026-12-29T12:39:31Z"
-    },
-    {
-      "cve_id": "CVE-2026-104935",
-      "title": "Authentication bypass by spoofing in ICS before version 25.1.3.0 allows a remote unauthenticated...",
-      "prev_rank": 10,
-      "current_rank": 30,
-      "prev_heat": 38,
-      "dropped_at": "2026-12-29T12:39:31Z"
-    },
-    {
-      "cve_id": "CVE-2026-104286",
-      "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability...",
-      "prev_rank": 8,
-      "current_rank": null,
-      "prev_heat": 38,
-      "dropped_at": "2026-12-29T12:39:31Z"
-    },
-    {
-      "cve_id": "CVE-2026-102764",
-      "title": "Improper Origin Validation in Internal Messaging Components of BeyondTrust Remote Support",
-      "prev_rank": 7,
-      "current_rank": null,
-      "prev_heat": 48,
-      "dropped_at": "2026-12-29T12:39:31Z"
+      "current_rank": 26,
+      "prev_heat": 80,
+      "dropped_at": "2026-12-29T21:19:35Z"
     }
   ],
   "sources_health": {
     "cisa_kev": {
       "status": "ok",
-      "items": 1870,
-      "recent_30d": 62,
-      "updated_at": "2026-12-29T12:36:34Z"
+      "items": 1874,
+      "recent_30d": 66,
+      "updated_at": "2026-12-29T21:14:39Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-29T12:36:34Z"
+      "updated_at": "2026-12-29T21:14:39Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-29T12:36:36Z"
+      "updated_at": "2026-12-29T21:14:40Z"
     },
     "github_poc": {
       "status": "ok",
-      "repos": 94,
-      "cves": 84,
-      "updated_at": "2026-12-29T12:36:44Z"
+      "repos": 101,
+      "cves": 78,
+      "updated_at": "2026-12-29T21:14:48Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5064,
       "mode": "cves.json",
-      "updated_at": "2026-12-29T12:37:50Z"
+      "updated_at": "2026-12-29T21:15:45Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-29T12:37:50Z"
+      "updated_at": "2026-12-29T21:15:46Z"
     },
     "metasploit": {
       "status": "ok",
-      "cves": 3247,
-      "updated_at": "2026-12-29T12:37:51Z"
+      "cves": 3248,
+      "updated_at": "2026-12-29T21:15:47Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 47,
-      "cached": 118,
-      "nvd_fallbacks": 3,
-      "updated_at": "2026-12-29T12:38:29Z"
+      "fetched": 60,
+      "cached": 85,
+      "nvd_fallbacks": 2,
+      "updated_at": "2026-12-29T21:18:43Z"
     },
     "first_epss": {
       "status": "ok",
-      "items": 153,
+      "items": 158,
       "errors": 0,
-      "updated_at": "2026-12-29T12:38:30Z"
+      "updated_at": "2026-12-29T21:18:45Z"
     },
     "llm_enricher": {
-      "status": "ok",
-      "enriched_this_run": 1,
-      "daily_used": 10,
+      "status": "degraded",
+      "enriched_this_run": 3,
+      "daily_used": 13,
       "daily_limit": 25,
-      "updated_at": "2026-12-29T12:39:32Z"
+      "updated_at": "2026-12-29T21:19:42Z"
     }
   }
 }
