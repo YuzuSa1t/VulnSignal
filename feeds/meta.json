@@ -1,143 +1,143 @@
 {
-  "generated_at": "2026-12-28T19:06:31Z",
+  "generated_at": "2026-12-29T01:48:03Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
-    "total_active_30d": 125,
-    "hot_signals_24h": 59,
-    "must_read_count": 13,
-    "active_kev_count": 69,
-    "verified_poc_cves": 68,
+    "total_active_30d": 165,
+    "hot_signals_24h": 100,
+    "must_read_count": 19,
+    "active_kev_count": 79,
+    "verified_poc_cves": 99,
     "suspicious_pocs_filtered": 2,
-    "nuclei_ready_count": 28
+    "nuclei_ready_count": 33
   },
   "recently_dropped": [
     {
-      "cve_id": "CVE-2024-25608",
-      "title": "Liferay Portal and Liferay DXP's HtmlUtil.escapeRedirect Can Be Circumvented via Replacement Character",
+      "cve_id": "CVE-2026-146868",
+      "title": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab...",
       "prev_rank": 20,
-      "current_rank": 36,
-      "prev_heat": 25,
-      "dropped_at": "2026-12-28T19:06:24Z"
+      "current_rank": 74,
+      "prev_heat": 26,
+      "dropped_at": "2026-12-29T01:47:59Z"
     },
     {
-      "cve_id": "CVE-2025-54249",
-      "title": "Adobe Experience Manager | Server-Side Request Forgery (SSRF) (CWE-918)",
+      "cve_id": "CVE-2026-144980",
+      "title": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote...",
       "prev_rank": 19,
-      "current_rank": 34,
-      "prev_heat": 25,
-      "dropped_at": "2026-12-28T19:06:24Z"
-    },
-    {
-      "cve_id": "CVE-2025-4576",
-      "title": "Liferay Portal Reflected XSS in blogs-web",
-      "prev_rank": 18,
-      "current_rank": 33,
-      "prev_heat": 25,
-      "dropped_at": "2026-12-28T19:06:24Z"
-    },
-    {
-      "cve_id": "CVE-2025-4388",
-      "title": "Liferay Portal Reflected XSS in marketplace-app-manager-web",
-      "prev_rank": 17,
-      "current_rank": 32,
-      "prev_heat": 25,
-      "dropped_at": "2026-12-28T19:06:24Z"
-    },
-    {
-      "cve_id": "CVE-2026-86934",
-      "title": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed...",
-      "prev_rank": 16,
-      "current_rank": 29,
-      "prev_heat": 25,
-      "dropped_at": "2026-12-28T19:06:24Z"
-    },
-    {
-      "cve_id": "CVE-2026-114938",
-      "title": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition...",
-      "prev_rank": 15,
-      "current_rank": 27,
-      "prev_heat": 14,
-      "dropped_at": "2026-12-28T19:06:24Z"
-    },
-    {
-      "cve_id": "CVE-2026-123903",
-      "title": "vCenter authentication-bypass vulnerability",
-      "prev_rank": 13,
-      "current_rank": 25,
-      "prev_heat": 35,
-      "dropped_at": "2026-12-28T19:06:24Z"
-    },
-    {
-      "cve_id": "CVE-2025-46337",
-      "title": "SQL injection in ADOdb PostgreSQL driver pg_insert_id() method",
-      "prev_rank": 11,
-      "current_rank": 21,
+      "current_rank": 61,
       "prev_heat": 22,
-      "dropped_at": "2026-12-28T19:06:24Z"
+      "dropped_at": "2026-12-29T01:47:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-53362",
+      "title": "ipv6: account for fraggap on the paged allocation path",
+      "prev_rank": 18,
+      "current_rank": 21,
+      "prev_heat": 31,
+      "dropped_at": "2026-12-29T01:47:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-145705",
+      "title": "Windows HTTP.sys Information Disclosure Vulnerability",
+      "prev_rank": 17,
+      "current_rank": 43,
+      "prev_heat": 43,
+      "dropped_at": "2026-12-29T01:47:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-138442",
+      "title": "Unauthenticated Sandbox Escape in ServiceNow AI Platform",
+      "prev_rank": 15,
+      "current_rank": 51,
+      "prev_heat": 22,
+      "dropped_at": "2026-12-29T01:47:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-145459",
+      "title": "The issue was addressed by restricting folders where SQLite databases are processed during backup...",
+      "prev_rank": 14,
+      "current_rank": 66,
+      "prev_heat": 58,
+      "dropped_at": "2026-12-29T01:47:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-105519",
+      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "prev_rank": 7,
+      "current_rank": 27,
+      "prev_heat": 53,
+      "dropped_at": "2026-12-29T01:47:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-125615",
+      "title": "Movable Type contains an OS command injection vulnerability. Arbitrary OS commands may be...",
+      "prev_rank": 6,
+      "current_rank": 31,
+      "prev_heat": 39,
+      "dropped_at": "2026-12-29T01:47:59Z"
     }
   ],
   "sources_health": {
     "cisa_kev": {
       "status": "ok",
-      "items": 1867,
-      "recent_30d": 59,
-      "updated_at": "2026-12-28T19:04:42Z"
+      "items": 1870,
+      "recent_30d": 62,
+      "updated_at": "2026-12-29T01:46:12Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-28T19:04:42Z"
+      "updated_at": "2026-12-29T01:46:12Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-28T19:04:43Z"
+      "updated_at": "2026-12-29T01:46:12Z"
     },
     "github_poc": {
       "status": "ok",
-      "repos": 106,
-      "cves": 69,
-      "updated_at": "2026-12-28T19:04:51Z"
+      "repos": 128,
+      "cves": 102,
+      "updated_at": "2026-12-29T01:46:20Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5058,
       "mode": "cves.json",
-      "updated_at": "2026-12-28T19:05:27Z"
+      "updated_at": "2026-12-29T01:47:02Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-28T19:05:27Z"
+      "updated_at": "2026-12-29T01:47:03Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3247,
-      "updated_at": "2026-12-28T19:05:28Z"
+      "updated_at": "2026-12-29T01:47:03Z"
     },
     "advisories": {
       "status": "ok",
       "fetched": 60,
-      "cached": 50,
-      "nvd_fallbacks": 1,
-      "updated_at": "2026-12-28T19:05:52Z"
+      "cached": 60,
+      "nvd_fallbacks": 2,
+      "updated_at": "2026-12-29T01:47:28Z"
     },
     "first_epss": {
       "status": "ok",
-      "items": 135,
+      "items": 172,
       "errors": 0,
-      "updated_at": "2026-12-28T19:05:53Z"
+      "updated_at": "2026-12-29T01:47:28Z"
     },
     "llm_enricher": {
-      "status": "ok",
+      "status": "degraded",
       "enriched_this_run": 2,
-      "daily_used": 3,
+      "daily_used": 2,
       "daily_limit": 25,
-      "updated_at": "2026-12-28T19:06:31Z"
+      "updated_at": "2026-12-29T01:48:03Z"
     }
   }
 }
