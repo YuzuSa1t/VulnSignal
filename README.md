@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  🌐 <strong>Live Dashboard:</strong> <a href="https://yuzusa1t.github.io/VulnSignal/">https://yuzusa1t.github.io/VulnSignal/</a>
+</p>
+
+<p align="center">
   <strong>English</strong> · <a href="README_ZH.md">简体中文</a>
 </p>
 
@@ -24,14 +28,16 @@
 
 Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noise, and many public "CVE PoC" repositories are fake malware lures.
 
-**VulnSignal** cuts through the noise. Updated automatically every **2 hours**, it correlates **CISA KEV**, **FIRST EPSS**, **CVEProject / GHSA**, **GitHub PoCs**, **Nuclei Templates**, **Exploit-DB**, **Metasploit**, and **security researcher telemetry** into a single prioritized intelligence hub — so defenders, SecOps teams, and researchers immediately see **what actually matters today**.
+**VulnSignal** cuts through the noise. Updated automatically every **2 hours**, it correlates **CISA KEV**, **FIRST EPSS**, **CVEProject / GHSA**, **GitHub PoCs**, **Nuclei Templates**, **Exploit-DB**, **Metasploit**, and **AI-enriched 7-field advisories** into a single prioritized intelligence radar — so defenders, SecOps teams, and researchers immediately see **what actually matters today**.
 
-> ⭐ **If VulnSignal saves you time triaging CVEs or helps you avoid fake PoCs, please give this repository a Star to follow daily automated updates!**
+- 🌐 **Live Interactive Radar**: https://yuzusa1t.github.io/VulnSignal/
+- ⭐ **If VulnSignal saves you time triaging CVEs or helps you avoid fake PoCs, please give this repository a Star to follow daily automated updates!**
 
 ### ✨ Why Star & Bookmark This Repo?
-- **🎯 Actionable Priority Score (`0–100`)**: Ranks vulnerabilities by real-world urgency (in-the-wild KEV + EPSS + weaponization + community buzz + freshness decay), not just raw CVSS.
-- **🛡️ Malware-Filtered GitHub PoCs**: Automatically evaluates public PoC repos (`Verified` / `Unverified` / `Suspicious`) and hides suspected phishing/infostealer lures.
-- **📋 Structured 7-Field Advisories**: Concise, ready-to-use vulnerability cards (`Name · Type · Severity · Impact · Affected Scope · Remediation · References`) with bilingual **EN / 中文** support.
+- **🔥 Daily Hot Briefing & Multi-Board Overview**: Zero-click homepage featuring **Last 24h Top 5** plus side-by-side **In-the-Wild KEV**, **Verified PoC**, and **7-Day Trending** leaderboards.
+- **🛰️ 6D Threat Radar & Heat Index (`0–100`)**: Visualizes Severity, Exploitation, Weaponization, Heat, Freshness, and Trust — paired with **Heat Trend Sparklines**, **On-Board Streak**, and **Rank Delta (`NEW` / `▲` / `▼`)**.
+- **🛡️ Malware-Filtered GitHub PoCs**: Automatically evaluates public PoC repos (`Verified` / `Unverified` / `Suspicious`), ranks high-trust & high-star repos first, and hides suspected phishing/infostealer lures.
+- **📋 AI-Enriched 7-Field Advisories**: Concise, ready-to-use vulnerability cards (`Name · Type · Severity · Impact · Affected Scope · Remediation · References`) with **EN / 中文** toggle and 1-click copy.
 - **⚡ Multi-Source Weaponization**: One-stop visibility across **GitHub PoCs**, **Nuclei Templates** (1-click scan command), **Exploit-DB**, and **Metasploit**.
 - **📡 Ready for Automation**: Free static **JSON**, **CSV**, and **tiered RSS** feeds ready for SIEMs, scripts, and RSS readers.
 
@@ -41,7 +47,7 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 | Path | Description |
 | :--- | :--- |
-| **[Live Web Dashboard](https://yuzusa1t.github.io/VulnSignal/)** | Interactive dark-mode radar (EN / 中文 toggle, fullscreen 7-field advisories, 1-click copy) |
+| **[Live Web Dashboard](https://yuzusa1t.github.io/VulnSignal/)** (`https://yuzusa1t.github.io/VulnSignal/`) | Interactive dark-mode radar (EN / 中文, 6D radar chart, heat sparklines, fullscreen 7-field advisories) |
 | [`feeds/latest.json`](feeds/latest.json) | 30-day active vulnerability intelligence feed (full structured JSON) |
 | [`feeds/kev_poc.json`](feeds/kev_poc.json) | High-priority subset (CISA KEV, Verified PoCs, or Nuclei-ready CVEs) |
 | [`feeds/hot_cves.csv`](feeds/hot_cves.csv) | Flat CSV summary table for spreadsheets & scripts |
@@ -60,21 +66,21 @@ Every day, hundreds of raw CVEs flood NVD and GitHub — most are low-impact noi
 
 ## 🔥 Top Hot Signals (Auto-Updated Every 2h)
 
-| Score | CVE | CVSS | EPSS | Signals | GitHub PoC (Verified / Blocked) | Detection |
-| :---: | :--- | :---: | :---: | :--- | :---: | :---: |
-| **92** | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | 🚨 KEV 💣 MSF 💬 Buzz | 🟢 1 | ⚡ Nuclei |
-| **91** | [**CVE-2025-55182**](cves/2025/CVE-2025-55182.md) | `10.0` | `99.7%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 2 | ⚡ Nuclei |
-| **90** | [**CVE-2026-125615**](cves/2026/CVE-2026-125615.md) | `9.8` | `82.5%` | 🚨 KEV  | 🟢 3 | ⚡ Nuclei |
-| **89** | [**CVE-2026-109618**](cves/2026/CVE-2026-109618.md) | `9.2` | `100.0%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 2 | ⚡ Nuclei |
-| **89** | [**CVE-2026-142383**](cves/2026/CVE-2026-142383.md) | `9.8` | `78.2%` | 🚨 KEV 💣 MSF  | 🟢 1 | ⚡ Nuclei |
-| **88** | [**CVE-2026-109619**](cves/2026/CVE-2026-109619.md) | `9.2` | `100.0%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 1 | ⚡ Nuclei |
-| **88** | [**CVE-2026-75650**](cves/2026/CVE-2026-75650.md) | `10.0` | `99.6%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
-| **86** | [**CVE-2025-20281**](cves/2025/CVE-2025-20281.md) | `10.0` | `97.8%` | 🚨 KEV  | 🟢 1 | ⚡ Nuclei |
-| **81** | [**CVE-2025-32463**](cves/2025/CVE-2025-32463.md) | `9.3` | `53.8%` | 🚨 KEV 💣 MSF 📦 EDB  | 🟢 2 | — |
-| **75** | [**CVE-2026-146868**](cves/2026/CVE-2026-146868.md) | `9.9` | `2.5%` | 🚨 KEV  | 🟢 1 | — |
+| Score | Heat | CVE | CVSS | EPSS | Signals | GitHub PoC (Verified / Blocked) | Detection |
+| :---: | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
+| **92** | 🔥 `64` | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | 🚨 KEV 💣 MSF ✨ AI | 🟢 1 | ⚡ Nuclei |
+| **91** | 🔥 `55` | [**CVE-2025-55182**](cves/2025/CVE-2025-55182.md) | `10.0` | `99.7%` | 🚨 KEV 💣 MSF 📦 EDB ✨ AI | 🟢 2 | ⚡ Nuclei |
+| **90** | 🔥 `51` | [**CVE-2026-125615**](cves/2026/CVE-2026-125615.md) | `9.8` | `82.5%` | 🚨 KEV ✨ AI | 🟢 3 | ⚡ Nuclei |
+| **89** | 🔥 `56` | [**CVE-2026-109618**](cves/2026/CVE-2026-109618.md) | `9.2` | `100.0%` | 🚨 KEV 💣 MSF 📦 EDB ✨ AI | 🟢 2 | ⚡ Nuclei |
+| **89** | 🔥 `46` | [**CVE-2026-142383**](cves/2026/CVE-2026-142383.md) | `9.8` | `78.2%` | 🚨 KEV 💣 MSF ✨ AI | 🟢 1 | ⚡ Nuclei |
+| **88** | 🔥 `49` | [**CVE-2026-109619**](cves/2026/CVE-2026-109619.md) | `9.2` | `100.0%` | 🚨 KEV 💣 MSF 📦 EDB ✨ AI | 🟢 1 | ⚡ Nuclei |
+| **88** | 🔥 `38` | [**CVE-2026-75650**](cves/2026/CVE-2026-75650.md) | `10.0` | `99.6%` | 🚨 KEV ✨ AI | 🟢 1 | ⚡ Nuclei |
+| **86** | 🔥 `32` | [**CVE-2025-20281**](cves/2025/CVE-2025-20281.md) | `10.0` | `97.8%` | 🚨 KEV ✨ AI | 🟢 1 | ⚡ Nuclei |
+| **81** | 🔥 `39` | [**CVE-2025-32463**](cves/2025/CVE-2025-32463.md) | `9.3` | `53.8%` | 🚨 KEV 💣 MSF 📦 EDB ✨ AI | 🟢 2 | — |
+| **75** | 🔥 `26` | [**CVE-2026-146868**](cves/2026/CVE-2026-146868.md) | `9.9` | `2.5%` | 🚨 KEV ✨ AI | 🟢 1 | — |
 
 
-👉 **[Explore All Signals on the Interactive Dashboard →](https://yuzusa1t.github.io/VulnSignal/)**
+👉 **[Explore All Signals on the Live Dashboard: https://yuzusa1t.github.io/VulnSignal/ →](https://yuzusa1t.github.io/VulnSignal/)**
 
 ---
 
