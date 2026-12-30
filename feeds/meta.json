@@ -1,80 +1,80 @@
 {
-  "generated_at": "2026-12-30T02:46:01Z",
+  "generated_at": "2026-12-30T11:56:00Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
-    "total_active_30d": 138,
-    "hot_signals_24h": 73,
-    "must_read_count": 11,
-    "active_kev_count": 73,
-    "verified_poc_cves": 62,
-    "suspicious_pocs_filtered": 1,
-    "nuclei_ready_count": 28
+    "total_active_30d": 134,
+    "hot_signals_24h": 63,
+    "must_read_count": 8,
+    "active_kev_count": 77,
+    "verified_poc_cves": 60,
+    "suspicious_pocs_filtered": 2,
+    "nuclei_ready_count": 29
   },
   "recently_dropped": [
+    {
+      "cve_id": "CVE-2026-154269",
+      "title": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue...",
+      "prev_rank": 20,
+      "current_rank": 59,
+      "prev_heat": 54,
+      "dropped_at": "2026-12-30T11:55:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-80325",
+      "title": "Incorrect Permission Assignment for Policy Objects",
+      "prev_rank": 17,
+      "current_rank": null,
+      "prev_heat": 17,
+      "dropped_at": "2026-12-30T11:55:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-133146",
+      "title": "Privilege Escalation through Self-Service Registration in PingAM and ForgeOps Platform deployments",
+      "prev_rank": 14,
+      "current_rank": 30,
+      "prev_heat": 22,
+      "dropped_at": "2026-12-30T11:55:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-53362",
+      "title": "ipv6: account for fraggap on the paged allocation path",
+      "prev_rank": 12,
+      "current_rank": 124,
+      "prev_heat": 34,
+      "dropped_at": "2026-12-30T11:55:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-31431",
+      "title": "crypto: algif_aead - Revert to operating out-of-place",
+      "prev_rank": 10,
+      "current_rank": 50,
+      "prev_heat": 39,
+      "dropped_at": "2026-12-30T11:55:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-109618",
+      "title": "RCE via OOM corruption",
+      "prev_rank": 5,
+      "current_rank": 34,
+      "prev_heat": 48,
+      "dropped_at": "2026-12-30T11:55:59Z"
+    },
+    {
+      "cve_id": "CVE-2026-109619",
+      "title": "RCE via stale global state",
+      "prev_rank": 4,
+      "current_rank": 33,
+      "prev_heat": 48,
+      "dropped_at": "2026-12-30T11:55:59Z"
+    },
     {
       "cve_id": "CVE-2026-156441",
       "title": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote...",
       "prev_rank": 20,
       "current_rank": 39,
       "prev_heat": 22,
-      "dropped_at": "2026-12-30T02:45:55Z"
-    },
-    {
-      "cve_id": "CVE-2026-138442",
-      "title": "Unauthenticated Sandbox Escape in ServiceNow AI Platform",
-      "prev_rank": 19,
-      "current_rank": 37,
-      "prev_heat": 22,
-      "dropped_at": "2026-12-30T02:45:55Z"
-    },
-    {
-      "cve_id": "CVE-2026-144980",
-      "title": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote...",
-      "prev_rank": 17,
-      "current_rank": 46,
-      "prev_heat": 22,
-      "dropped_at": "2026-12-30T02:45:55Z"
-    },
-    {
-      "cve_id": "CVE-2020-15175",
-      "title": "Unauthenticated File Deletion in GLPI",
-      "prev_rank": 16,
-      "current_rank": 31,
-      "prev_heat": 34,
-      "dropped_at": "2026-12-30T02:45:55Z"
-    },
-    {
-      "cve_id": "CVE-2026-145459",
-      "title": "The issue was addressed by restricting folders where SQLite databases are processed during backup...",
-      "prev_rank": 14,
-      "current_rank": 53,
-      "prev_heat": 59,
-      "dropped_at": "2026-12-30T02:45:55Z"
-    },
-    {
-      "cve_id": "CVE-2026-161211",
-      "title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
-      "prev_rank": 13,
-      "current_rank": 23,
-      "prev_heat": 22,
-      "dropped_at": "2026-12-30T02:45:55Z"
-    },
-    {
-      "cve_id": "CVE-2026-146888",
-      "title": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of...",
-      "prev_rank": 12,
-      "current_rank": 25,
-      "prev_heat": 31,
-      "dropped_at": "2026-12-30T02:45:55Z"
-    },
-    {
-      "cve_id": "CVE-2026-146868",
-      "title": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab...",
-      "prev_rank": 10,
-      "current_rank": 21,
-      "prev_heat": 26,
       "dropped_at": "2026-12-30T02:45:55Z"
     }
   ],
@@ -83,61 +83,61 @@
       "status": "ok",
       "items": 1874,
       "recent_30d": 64,
-      "updated_at": "2026-12-30T02:43:11Z"
+      "updated_at": "2026-12-30T11:55:00Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-30T02:43:11Z"
+      "updated_at": "2026-12-30T11:55:00Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-30T02:43:12Z"
+      "updated_at": "2026-12-30T11:55:01Z"
     },
     "github_poc": {
       "status": "ok",
-      "repos": 103,
-      "cves": 76,
-      "updated_at": "2026-12-30T02:43:20Z"
+      "repos": 93,
+      "cves": 66,
+      "updated_at": "2026-12-30T11:55:09Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5064,
       "mode": "cves.json",
-      "updated_at": "2026-12-30T02:44:06Z"
+      "updated_at": "2026-12-30T11:55:09Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-30T02:44:06Z"
+      "updated_at": "2026-12-30T11:55:10Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3248,
-      "updated_at": "2026-12-30T02:44:08Z"
+      "updated_at": "2026-12-30T11:55:10Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 58,
-      "cached": 96,
-      "nvd_fallbacks": 7,
-      "updated_at": "2026-12-30T02:45:02Z"
+      "fetched": 40,
+      "cached": 108,
+      "nvd_fallbacks": 2,
+      "updated_at": "2026-12-30T11:55:28Z"
     },
     "first_epss": {
       "status": "ok",
-      "items": 149,
+      "items": 143,
       "errors": 0,
-      "updated_at": "2026-12-30T02:45:03Z"
+      "updated_at": "2026-12-30T11:55:29Z"
     },
     "llm_enricher": {
       "status": "ok",
-      "enriched_this_run": 2,
-      "daily_used": 2,
+      "enriched_this_run": 1,
+      "daily_used": 3,
       "daily_limit": 25,
-      "updated_at": "2026-12-30T02:46:01Z"
+      "updated_at": "2026-12-30T11:56:00Z"
     }
   }
 }
