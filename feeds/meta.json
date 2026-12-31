@@ -1,80 +1,80 @@
 {
-  "generated_at": "2026-12-31T01:06:58Z",
+  "generated_at": "2026-12-31T09:31:10Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
-    "total_active_30d": 155,
-    "hot_signals_24h": 87,
-    "must_read_count": 15,
-    "active_kev_count": 86,
-    "verified_poc_cves": 75,
+    "total_active_30d": 141,
+    "hot_signals_24h": 73,
+    "must_read_count": 17,
+    "active_kev_count": 88,
+    "verified_poc_cves": 55,
     "suspicious_pocs_filtered": 2,
-    "nuclei_ready_count": 31
+    "nuclei_ready_count": 33
   },
   "recently_dropped": [
+    {
+      "cve_id": "CVE-2026-43284",
+      "title": "xfrm: esp: avoid in-place decrypt on shared skb frags",
+      "prev_rank": 20,
+      "current_rank": 23,
+      "prev_heat": 17,
+      "dropped_at": "2026-12-31T09:31:04Z"
+    },
+    {
+      "cve_id": "CVE-2020-15175",
+      "title": "Unauthenticated File Deletion in GLPI",
+      "prev_rank": 19,
+      "current_rank": 49,
+      "prev_heat": 34,
+      "dropped_at": "2026-12-31T09:31:04Z"
+    },
+    {
+      "cve_id": "CVE-2026-146888",
+      "title": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of...",
+      "prev_rank": 17,
+      "current_rank": 41,
+      "prev_heat": 31,
+      "dropped_at": "2026-12-31T09:31:04Z"
+    },
+    {
+      "cve_id": "CVE-2026-161211",
+      "title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
+      "prev_rank": 16,
+      "current_rank": 36,
+      "prev_heat": 22,
+      "dropped_at": "2026-12-31T09:31:04Z"
+    },
+    {
+      "cve_id": "CVE-2026-146868",
+      "title": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab...",
+      "prev_rank": 15,
+      "current_rank": 37,
+      "prev_heat": 26,
+      "dropped_at": "2026-12-31T09:31:04Z"
+    },
+    {
+      "cve_id": "CVE-2026-145717",
+      "title": "BIG-IP APM vulnerability",
+      "prev_rank": 12,
+      "current_rank": 115,
+      "prev_heat": 49,
+      "dropped_at": "2026-12-31T09:31:04Z"
+    },
+    {
+      "cve_id": "CVE-2026-105519",
+      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
+      "prev_rank": 4,
+      "current_rank": 25,
+      "prev_heat": 70,
+      "dropped_at": "2026-12-31T09:31:04Z"
+    },
     {
       "cve_id": "CVE-2025-4123",
       "title": "Grafana Cross-Site-Scripting (XSS) via custom loaded frontend plugin",
       "prev_rank": 20,
       "current_rank": 34,
       "prev_heat": 80,
-      "dropped_at": "2026-12-31T01:06:46Z"
-    },
-    {
-      "cve_id": "CVE-2026-123903",
-      "title": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service....",
-      "prev_rank": 18,
-      "current_rank": 30,
-      "prev_heat": 77,
-      "dropped_at": "2026-12-31T01:06:46Z"
-    },
-    {
-      "cve_id": "CVE-2026-160619",
-      "title": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis...",
-      "prev_rank": 17,
-      "current_rank": 40,
-      "prev_heat": 22,
-      "dropped_at": "2026-12-31T01:06:46Z"
-    },
-    {
-      "cve_id": "CVE-2026-22557",
-      "title": "A malicious actor with access to the network could exploit a Path Traversal vulnerability found...",
-      "prev_rank": 16,
-      "current_rank": null,
-      "prev_heat": 24,
-      "dropped_at": "2026-12-31T01:06:46Z"
-    },
-    {
-      "cve_id": "CVE-2026-152654",
-      "title": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version...",
-      "prev_rank": 15,
-      "current_rank": 38,
-      "prev_heat": 22,
-      "dropped_at": "2026-12-31T01:06:46Z"
-    },
-    {
-      "cve_id": "CVE-2026-111497",
-      "title": "Out-of-Bounds Write in Google Brotli Decoder",
-      "prev_rank": 14,
-      "current_rank": 128,
-      "prev_heat": 30,
-      "dropped_at": "2026-12-31T01:06:46Z"
-    },
-    {
-      "cve_id": "CVE-2026-94182",
-      "title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
-      "prev_rank": 13,
-      "current_rank": 41,
-      "prev_heat": 35,
-      "dropped_at": "2026-12-31T01:06:46Z"
-    },
-    {
-      "cve_id": "CVE-2026-145705",
-      "title": "Windows HTTP.sys Information Disclosure Vulnerability",
-      "prev_rank": 12,
-      "current_rank": 48,
-      "prev_heat": 60,
       "dropped_at": "2026-12-31T01:06:46Z"
     }
   ],
@@ -83,61 +83,61 @@
       "status": "ok",
       "items": 1882,
       "recent_30d": 72,
-      "updated_at": "2026-12-31T01:04:40Z"
+      "updated_at": "2026-12-31T09:28:57Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-31T01:04:41Z"
+      "updated_at": "2026-12-31T09:28:57Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-31T01:04:42Z"
+      "updated_at": "2026-12-31T09:28:58Z"
     },
     "github_poc": {
       "status": "ok",
       "repos": 96,
-      "cves": 77,
-      "updated_at": "2026-12-31T01:04:49Z"
+      "cves": 72,
+      "updated_at": "2026-12-31T09:29:06Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5064,
       "mode": "cves.json",
-      "updated_at": "2026-12-31T01:05:49Z"
+      "updated_at": "2026-12-31T09:29:59Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-31T01:05:49Z"
+      "updated_at": "2026-12-31T09:30:00Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3248,
-      "updated_at": "2026-12-31T01:05:50Z"
+      "updated_at": "2026-12-31T09:30:00Z"
     },
     "advisories": {
       "status": "ok",
       "fetched": 60,
-      "cached": 91,
-      "nvd_fallbacks": 1,
-      "updated_at": "2026-12-31T01:06:14Z"
+      "cached": 92,
+      "nvd_fallbacks": 2,
+      "updated_at": "2026-12-31T09:30:29Z"
     },
     "first_epss": {
       "status": "ok",
-      "items": 167,
+      "items": 153,
       "errors": 0,
-      "updated_at": "2026-12-31T01:06:15Z"
+      "updated_at": "2026-12-31T09:30:30Z"
     },
     "llm_enricher": {
       "status": "degraded",
-      "enriched_this_run": 3,
-      "daily_used": 3,
+      "enriched_this_run": 4,
+      "daily_used": 7,
       "daily_limit": 25,
-      "updated_at": "2026-12-31T01:06:58Z"
+      "updated_at": "2026-12-31T09:31:10Z"
     }
   }
 }

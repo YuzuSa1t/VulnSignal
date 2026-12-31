@@ -35,22 +35,22 @@ Data sources include **CISA KEV**, **FIRST EPSS**, **CVEProject (`cvelistV5`)**,
 
 ## Live Snapshot
 
-> Last updated: `2026-12-31T01:06:58Z` · Interactive dashboard: https://yuzusa1t.github.io/VulnSignal/
+> Last updated: `2026-12-31T09:31:10Z` · Interactive dashboard: https://yuzusa1t.github.io/VulnSignal/
 
 | 24h Active | CISA KEV | Verified PoC CVEs | Suspicious PoCs Filtered | Nuclei Templates |
 | :---: | :---: | :---: | :---: | :---: |
-| **87** | **86** | **75** | **2** | **31** |
+| **73** | **88** | **55** | **2** | **33** |
 
 ### Top Prioritized Signals
 
 | Score | Heat | CVE | CVSS | EPSS | Context | GitHub PoCs | Detection |
 | :---: | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
-| **96** | `80` | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | `KEV` `MSF` `Brief` | 10 verified | Nuclei |
+| **94** | `71` | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | `KEV` `MSF` `Brief` | 2 verified | Nuclei |
 | **91** | `55` | [**CVE-2025-55182**](cves/2025/CVE-2025-55182.md) | `10.0` | `99.7%` | `KEV` `MSF` `EDB` `Brief` | 2 verified | Nuclei |
-| **90** | `51` | [**CVE-2026-125615**](cves/2026/CVE-2026-125615.md) | `9.8` | `82.5%` | `KEV` `Brief` | 3 verified | Nuclei |
-| **89** | `70` | [**CVE-2026-105519**](cves/2026/CVE-2026-105519.md) | `8.1` | `98.6%` | `KEV` `Brief` | 10 verified | Nuclei |
+| **88** | `42` | [**CVE-2026-90436**](cves/2026/CVE-2026-90436.md) | `9.8` | `99.7%` | `KEV` `MSF` `Brief` | 0 verified | Nuclei |
 | **88** | `42` | [**CVE-2025-24893**](cves/2025/CVE-2025-24893.md) | `9.8` | `99.9%` | `KEV` `MSF` `EDB` `Brief` | 1 verified | Nuclei |
 | **88** | `42` | [**CVE-2025-49113**](cves/2025/CVE-2025-49113.md) | `9.9` | `99.6%` | `KEV` `MSF` `EDB` `Brief` | 1 verified | Nuclei |
+| **86** | `32` | [**CVE-2026-20253**](cves/2026/CVE-2026-20253.md) | `9.8` | `96.9%` | `KEV` `Brief` | 1 verified | Nuclei |
 | **86** | `32` | [**CVE-2025-20281**](cves/2025/CVE-2025-20281.md) | `10.0` | `97.8%` | `KEV` `Brief` | 1 verified | Nuclei |
 | **85** | `35` | [**CVE-2026-109619**](cves/2026/CVE-2026-109619.md) | `9.2` | `100.0%` | `KEV` `MSF` `EDB` `Brief` | 0 verified | Nuclei |
 | **85** | `35` | [**CVE-2026-109618**](cves/2026/CVE-2026-109618.md) | `9.2` | `100.0%` | `KEV` `MSF` `EDB` `Brief` | 0 verified | Nuclei |
