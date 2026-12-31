@@ -1,18 +1,50 @@
 {
-  "generated_at": "2026-12-31T17:56:56Z",
+  "generated_at": "2026-12-31T23:40:43Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
-    "total_active_30d": 145,
-    "hot_signals_24h": 71,
-    "must_read_count": 17,
-    "active_kev_count": 90,
-    "verified_poc_cves": 64,
-    "suspicious_pocs_filtered": 3,
+    "total_active_30d": 147,
+    "hot_signals_24h": 75,
+    "must_read_count": 20,
+    "active_kev_count": 89,
+    "verified_poc_cves": 81,
+    "suspicious_pocs_filtered": 4,
     "nuclei_ready_count": 33
   },
   "recently_dropped": [
+    {
+      "cve_id": "CVE-2025-5419",
+      "title": "Out of bounds read and write in V8 in Google Chrome prior to 137.0.7151.68 allowed a remote...",
+      "prev_rank": 20,
+      "current_rank": 23,
+      "prev_heat": 22,
+      "dropped_at": "2026-12-31T23:40:43Z"
+    },
+    {
+      "cve_id": "CVE-2026-160619",
+      "title": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis...",
+      "prev_rank": 18,
+      "current_rank": 21,
+      "prev_heat": 29,
+      "dropped_at": "2026-12-31T23:40:43Z"
+    },
+    {
+      "cve_id": "CVE-2026-152654",
+      "title": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version...",
+      "prev_rank": 17,
+      "current_rank": 22,
+      "prev_heat": 29,
+      "dropped_at": "2026-12-31T23:40:43Z"
+    },
+    {
+      "cve_id": "CVE-2026-160777",
+      "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets",
+      "prev_rank": 16,
+      "current_rank": 32,
+      "prev_heat": 33,
+      "dropped_at": "2026-12-31T23:40:43Z"
+    },
     {
       "cve_id": "CVE-2026-23760",
       "title": "SmarterTools SmarterMail < Build 9511 Authentication Bypass via Password Reset API",
@@ -44,38 +76,6 @@
       "current_rank": 24,
       "prev_heat": 53,
       "dropped_at": "2026-12-31T17:56:47Z"
-    },
-    {
-      "cve_id": "CVE-2026-43284",
-      "title": "xfrm: esp: avoid in-place decrypt on shared skb frags",
-      "prev_rank": 20,
-      "current_rank": 23,
-      "prev_heat": 17,
-      "dropped_at": "2026-12-31T09:31:04Z"
-    },
-    {
-      "cve_id": "CVE-2020-15175",
-      "title": "Unauthenticated File Deletion in GLPI",
-      "prev_rank": 19,
-      "current_rank": 49,
-      "prev_heat": 34,
-      "dropped_at": "2026-12-31T09:31:04Z"
-    },
-    {
-      "cve_id": "CVE-2026-146888",
-      "title": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of...",
-      "prev_rank": 17,
-      "current_rank": 41,
-      "prev_heat": 31,
-      "dropped_at": "2026-12-31T09:31:04Z"
-    },
-    {
-      "cve_id": "CVE-2026-161211",
-      "title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
-      "prev_rank": 16,
-      "current_rank": 36,
-      "prev_heat": 22,
-      "dropped_at": "2026-12-31T09:31:04Z"
     }
   ],
   "sources_health": {
@@ -83,61 +83,61 @@
       "status": "ok",
       "items": 1883,
       "recent_30d": 73,
-      "updated_at": "2026-12-31T17:55:30Z"
+      "updated_at": "2026-12-31T23:38:48Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-31T17:55:30Z"
+      "updated_at": "2026-12-31T23:38:48Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-31T17:55:31Z"
+      "updated_at": "2026-12-31T23:38:49Z"
     },
     "github_poc": {
       "status": "ok",
-      "repos": 109,
-      "cves": 81,
-      "updated_at": "2026-12-31T17:55:39Z"
+      "repos": 107,
+      "cves": 83,
+      "updated_at": "2026-12-31T23:38:56Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5064,
       "mode": "cves.json",
-      "updated_at": "2026-12-31T17:55:42Z"
+      "updated_at": "2026-12-31T23:39:56Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-31T17:55:42Z"
+      "updated_at": "2026-12-31T23:39:56Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3248,
-      "updated_at": "2026-12-31T17:55:42Z"
+      "updated_at": "2026-12-31T23:39:56Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 43,
-      "cached": 121,
+      "fetched": 29,
+      "cached": 137,
       "nvd_fallbacks": 3,
-      "updated_at": "2026-12-31T17:56:10Z"
+      "updated_at": "2026-12-31T23:40:14Z"
     },
     "first_epss": {
       "status": "ok",
-      "items": 161,
+      "items": 163,
       "errors": 0,
-      "updated_at": "2026-12-31T17:56:11Z"
+      "updated_at": "2026-12-31T23:40:14Z"
     },
     "llm_enricher": {
       "status": "ok",
-      "enriched_this_run": 6,
+      "enriched_this_run": 0,
       "daily_used": 13,
       "daily_limit": 25,
-      "updated_at": "2026-12-31T17:56:56Z"
+      "updated_at": "2026-12-31T23:40:43Z"
     }
   }
 }
