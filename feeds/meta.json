@@ -1,18 +1,50 @@
 {
-  "generated_at": "2026-12-31T09:31:10Z",
+  "generated_at": "2026-12-31T17:56:56Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
-    "total_active_30d": 141,
-    "hot_signals_24h": 73,
+    "total_active_30d": 145,
+    "hot_signals_24h": 71,
     "must_read_count": 17,
-    "active_kev_count": 88,
-    "verified_poc_cves": 55,
-    "suspicious_pocs_filtered": 2,
+    "active_kev_count": 90,
+    "verified_poc_cves": 64,
+    "suspicious_pocs_filtered": 3,
     "nuclei_ready_count": 33
   },
   "recently_dropped": [
+    {
+      "cve_id": "CVE-2026-23760",
+      "title": "SmarterTools SmarterMail < Build 9511 Authentication Bypass via Password Reset API",
+      "prev_rank": 17,
+      "current_rank": null,
+      "prev_heat": 32,
+      "dropped_at": "2026-12-31T17:56:47Z"
+    },
+    {
+      "cve_id": "CVE-2026-31431",
+      "title": "crypto: algif_aead - Revert to operating out-of-place",
+      "prev_rank": 16,
+      "current_rank": 71,
+      "prev_heat": 32,
+      "dropped_at": "2026-12-31T17:56:47Z"
+    },
+    {
+      "cve_id": "CVE-2026-145693",
+      "title": "Microsoft Exchange Server Spoofing Vulnerability",
+      "prev_rank": 14,
+      "current_rank": 38,
+      "prev_heat": 43,
+      "dropped_at": "2026-12-31T17:56:47Z"
+    },
+    {
+      "cve_id": "CVE-2026-139968",
+      "title": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated...",
+      "prev_rank": 11,
+      "current_rank": 24,
+      "prev_heat": 53,
+      "dropped_at": "2026-12-31T17:56:47Z"
+    },
     {
       "cve_id": "CVE-2026-43284",
       "title": "xfrm: esp: avoid in-place decrypt on shared skb frags",
@@ -44,100 +76,68 @@
       "current_rank": 36,
       "prev_heat": 22,
       "dropped_at": "2026-12-31T09:31:04Z"
-    },
-    {
-      "cve_id": "CVE-2026-146868",
-      "title": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab...",
-      "prev_rank": 15,
-      "current_rank": 37,
-      "prev_heat": 26,
-      "dropped_at": "2026-12-31T09:31:04Z"
-    },
-    {
-      "cve_id": "CVE-2026-145717",
-      "title": "BIG-IP APM vulnerability",
-      "prev_rank": 12,
-      "current_rank": 115,
-      "prev_heat": 49,
-      "dropped_at": "2026-12-31T09:31:04Z"
-    },
-    {
-      "cve_id": "CVE-2026-105519",
-      "title": "Microsoft Internet Information Services Remote Code Execution Vulnerability",
-      "prev_rank": 4,
-      "current_rank": 25,
-      "prev_heat": 70,
-      "dropped_at": "2026-12-31T09:31:04Z"
-    },
-    {
-      "cve_id": "CVE-2025-4123",
-      "title": "Grafana Cross-Site-Scripting (XSS) via custom loaded frontend plugin",
-      "prev_rank": 20,
-      "current_rank": 34,
-      "prev_heat": 80,
-      "dropped_at": "2026-12-31T01:06:46Z"
     }
   ],
   "sources_health": {
     "cisa_kev": {
       "status": "ok",
-      "items": 1882,
-      "recent_30d": 72,
-      "updated_at": "2026-12-31T09:28:57Z"
+      "items": 1883,
+      "recent_30d": 73,
+      "updated_at": "2026-12-31T17:55:30Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-31T09:28:57Z"
+      "updated_at": "2026-12-31T17:55:30Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2026-12-31T09:28:58Z"
+      "updated_at": "2026-12-31T17:55:31Z"
     },
     "github_poc": {
       "status": "ok",
-      "repos": 96,
-      "cves": 72,
-      "updated_at": "2026-12-31T09:29:06Z"
+      "repos": 109,
+      "cves": 81,
+      "updated_at": "2026-12-31T17:55:39Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5064,
       "mode": "cves.json",
-      "updated_at": "2026-12-31T09:29:59Z"
+      "updated_at": "2026-12-31T17:55:42Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2026-12-31T09:30:00Z"
+      "updated_at": "2026-12-31T17:55:42Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3248,
-      "updated_at": "2026-12-31T09:30:00Z"
+      "updated_at": "2026-12-31T17:55:42Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 60,
-      "cached": 92,
-      "nvd_fallbacks": 2,
-      "updated_at": "2026-12-31T09:30:29Z"
+      "fetched": 43,
+      "cached": 121,
+      "nvd_fallbacks": 3,
+      "updated_at": "2026-12-31T17:56:10Z"
     },
     "first_epss": {
       "status": "ok",
-      "items": 153,
+      "items": 161,
       "errors": 0,
-      "updated_at": "2026-12-31T09:30:30Z"
+      "updated_at": "2026-12-31T17:56:11Z"
     },
     "llm_enricher": {
-      "status": "degraded",
-      "enriched_this_run": 4,
-      "daily_used": 7,
+      "status": "ok",
+      "enriched_this_run": 6,
+      "daily_used": 13,
       "daily_limit": 25,
-      "updated_at": "2026-12-31T09:31:10Z"
+      "updated_at": "2026-12-31T17:56:56Z"
     }
   }
 }
