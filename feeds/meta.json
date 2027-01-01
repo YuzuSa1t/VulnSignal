@@ -1,81 +1,81 @@
 {
-  "generated_at": "2027-01-01T16:46:11Z",
+  "generated_at": "2027-01-01T23:44:09Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
     "total_active_30d": 134,
-    "hot_signals_24h": 60,
-    "must_read_count": 8,
+    "hot_signals_24h": 62,
+    "must_read_count": 12,
     "active_kev_count": 80,
-    "verified_poc_cves": 28,
+    "verified_poc_cves": 39,
     "suspicious_pocs_filtered": 1,
     "nuclei_ready_count": 26
   },
   "recently_dropped": [
     {
-      "cve_id": "CVE-2026-145459",
-      "title": "The issue was addressed by restricting folders where SQLite databases are processed during backup...",
+      "cve_id": "CVE-2026-146868",
+      "title": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab...",
+      "prev_rank": 20,
+      "current_rank": 25,
+      "prev_heat": 15,
+      "dropped_at": "2027-01-01T23:44:09Z"
+    },
+    {
+      "cve_id": "CVE-2026-161211",
+      "title": "Nu Html Checker: Remote code execution in the checker service through request-supplied schemas",
       "prev_rank": 19,
-      "current_rank": 83,
-      "prev_heat": 59,
-      "dropped_at": "2027-01-01T16:46:08Z"
+      "current_rank": 24,
+      "prev_heat": 15,
+      "dropped_at": "2027-01-01T23:44:09Z"
     },
     {
-      "cve_id": "CVE-2026-156442",
-      "title": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and...",
-      "prev_rank": 17,
-      "current_rank": 79,
-      "prev_heat": 22,
-      "dropped_at": "2027-01-01T16:46:08Z"
-    },
-    {
-      "cve_id": "CVE-2026-144980",
-      "title": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote...",
-      "prev_rank": 16,
-      "current_rank": 78,
-      "prev_heat": 29,
-      "dropped_at": "2027-01-01T16:46:08Z"
-    },
-    {
-      "cve_id": "CVE-2026-145717",
-      "title": "BIG-IP APM vulnerability",
-      "prev_rank": 15,
-      "current_rank": 92,
-      "prev_heat": 49,
-      "dropped_at": "2027-01-01T16:46:08Z"
-    },
-    {
-      "cve_id": "CVE-2026-156441",
-      "title": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote...",
-      "prev_rank": 14,
-      "current_rank": 61,
-      "prev_heat": 22,
-      "dropped_at": "2027-01-01T16:46:08Z"
-    },
-    {
-      "cve_id": "CVE-2026-52728",
-      "title": "GenericObject: Authenticated RCE via type-name substitution into generated locale PHP file",
-      "prev_rank": 13,
-      "current_rank": 30,
-      "prev_heat": 22,
-      "dropped_at": "2027-01-01T16:46:08Z"
-    },
-    {
-      "cve_id": "CVE-2020-15175",
-      "title": "Unauthenticated File Deletion in GLPI",
-      "prev_rank": 12,
-      "current_rank": 36,
-      "prev_heat": 41,
-      "dropped_at": "2027-01-01T16:46:08Z"
-    },
-    {
-      "cve_id": "CVE-2026-160777",
-      "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets",
-      "prev_rank": 11,
+      "cve_id": "CVE-2026-13403",
+      "title": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes...",
+      "prev_rank": 18,
       "current_rank": 23,
-      "prev_heat": 26,
-      "dropped_at": "2027-01-01T16:46:08Z"
+      "prev_heat": 15,
+      "dropped_at": "2027-01-01T23:44:09Z"
+    },
+    {
+      "cve_id": "CVE-2026-139934",
+      "title": "Azure API Management Elevation of Privilege Vulnerability",
+      "prev_rank": 17,
+      "current_rank": 22,
+      "prev_heat": 15,
+      "dropped_at": "2027-01-01T23:44:09Z"
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "title": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020",
+      "prev_rank": 16,
+      "current_rank": 62,
+      "prev_heat": 54,
+      "dropped_at": "2027-01-01T23:44:09Z"
+    },
+    {
+      "cve_id": "CVE-2025-29927",
+      "title": "Authorization Bypass in Next.js Middleware",
+      "prev_rank": 10,
+      "current_rank": 21,
+      "prev_heat": 80,
+      "dropped_at": "2027-01-01T23:44:09Z"
+    },
+    {
+      "cve_id": "CVE-2026-152654",
+      "title": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version...",
+      "prev_rank": 8,
+      "current_rank": 27,
+      "prev_heat": 35,
+      "dropped_at": "2027-01-01T23:44:09Z"
+    },
+    {
+      "cve_id": "CVE-2026-145693",
+      "title": "Microsoft Exchange Server Spoofing Vulnerability",
+      "prev_rank": 7,
+      "current_rank": 30,
+      "prev_heat": 43,
+      "dropped_at": "2027-01-01T23:44:09Z"
     }
   ],
   "sources_health": {
@@ -83,61 +83,61 @@
       "status": "ok",
       "items": 1883,
       "recent_30d": 73,
-      "updated_at": "2027-01-01T16:43:31Z"
+      "updated_at": "2027-01-01T23:41:56Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2027-01-01T16:43:31Z"
+      "updated_at": "2027-01-01T23:41:56Z"
     },
     "mastodon": {
       "status": "degraded",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2027-01-01T16:43:33Z"
+      "updated_at": "2027-01-01T23:41:57Z"
     },
     "github_poc": {
       "status": "ok",
-      "repos": 63,
-      "cves": 57,
-      "updated_at": "2027-01-01T16:43:40Z"
+      "repos": 64,
+      "cves": 58,
+      "updated_at": "2027-01-01T23:42:04Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5064,
       "mode": "cves.json",
-      "updated_at": "2027-01-01T16:44:35Z"
+      "updated_at": "2027-01-01T23:43:05Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2027-01-01T16:44:35Z"
+      "updated_at": "2027-01-01T23:43:05Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3248,
-      "updated_at": "2027-01-01T16:44:36Z"
+      "updated_at": "2027-01-01T23:43:05Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 60,
-      "cached": 82,
+      "fetched": 54,
+      "cached": 111,
       "nvd_fallbacks": 1,
-      "updated_at": "2027-01-01T16:45:17Z"
+      "updated_at": "2027-01-01T23:43:46Z"
     },
     "first_epss": {
       "status": "ok",
-      "items": 164,
+      "items": 161,
       "errors": 0,
-      "updated_at": "2027-01-01T16:45:18Z"
+      "updated_at": "2027-01-01T23:43:46Z"
     },
     "llm_enricher": {
       "status": "ok",
-      "enriched_this_run": 1,
+      "enriched_this_run": 0,
       "daily_used": 1,
       "daily_limit": 25,
-      "updated_at": "2027-01-01T16:46:11Z"
+      "updated_at": "2027-01-01T23:44:09Z"
     }
   }
 }
