@@ -35,26 +35,26 @@ Data sources include **CISA KEV**, **FIRST EPSS**, **CVEProject (`cvelistV5`)**,
 
 ## Live Snapshot
 
-> Last updated: `2027-01-01T23:44:09Z` · Interactive dashboard: https://yuzusa1t.github.io/VulnSignal/
+> Last updated: `2027-01-02T06:24:13Z` · Interactive dashboard: https://yuzusa1t.github.io/VulnSignal/
 
 | 24h Active | CISA KEV | Verified PoC CVEs | Suspicious PoCs Filtered | Nuclei Templates |
 | :---: | :---: | :---: | :---: | :---: |
-| **62** | **80** | **39** | **1** | **26** |
+| **56** | **79** | **34** | **1** | **26** |
 
 ### Top Prioritized Signals
 
 | Score | Heat | CVE | CVSS | EPSS | Context | GitHub PoCs | Detection |
 | :---: | :---: | :--- | :---: | :---: | :--- | :---: | :---: |
-| **95** | `77` | [**CVE-2026-123903**](cves/2026/CVE-2026-123903.md) | `9.8` | `83.1%` | `KEV` `MSF` `Brief` | 4 verified | Nuclei |
-| **95** | `76` | [**CVE-2026-142383**](cves/2026/CVE-2026-142383.md) | `9.8` | `78.2%` | `KEV` `MSF` `Brief` | 8 verified | Nuclei |
-| **91** | `66` | [**CVE-2026-140097**](cves/2026/CVE-2026-140097.md) | `9.1` | `59.5%` | `KEV` `Brief` | 8 verified | Nuclei |
 | **89** | `49` | [**CVE-2026-142748**](cves/2026/CVE-2026-142748.md) | `9.8` | `99.8%` | `KEV` `MSF` `Brief` | 2 verified | Nuclei |
 | **88** | `42` | [**CVE-2026-9198**](cves/2026/CVE-2026-9198.md) | `9.8` | `70.9%` | `KEV` `MSF` `EDB` `Brief` | 1 verified | Nuclei |
 | **86** | `42` | [**CVE-2026-109619**](cves/2026/CVE-2026-109619.md) | `9.2` | `100.0%` | `KEV` `MSF` `EDB` `Brief` | 0 verified | Nuclei |
 | **86** | `42` | [**CVE-2026-109618**](cves/2026/CVE-2026-109618.md) | `9.2` | `100.0%` | `KEV` `MSF` `EDB` `Brief` | 0 verified | Nuclei |
 | **85** | `35` | [**CVE-2026-41940**](cves/2026/CVE-2026-41940.md) | `9.3` | `98.9%` | `KEV` `MSF` `EDB` `Brief` | 0 verified | Nuclei |
-| **79** | `47` | [**CVE-2026-131524**](cves/2026/CVE-2026-131524.md) | `10.0` | `15.5%` | `KEV` `Brief` | 5 verified | — |
-| **76** | `60` | [**CVE-2026-145705**](cves/2026/CVE-2026-145705.md) | `7.5` | `80.8%` | `KEV` `Brief` | 10 verified | — |
+| **71** | `24` | [**CVE-2026-43284**](cves/2026/CVE-2026-43284.md) | `8.8` | `99.8%` | `MSF` `EDB`  | 2 verified | — |
+| **71** | `22` | [**CVE-2026-8452**](cves/2026/CVE-2026-8452.md) | `8.8` | `3.6%` | `KEV` `Brief` | 1 verified | — |
+| **68** | `22` | [**CVE-2026-145705**](cves/2026/CVE-2026-145705.md) | `7.5` | `80.8%` | `KEV` `Brief` | 1 verified | — |
+| **67** | `17` | **CVE-2026-43500** | `7.8` | `94.3%` | `MSF` `EDB`  | 1 verified | — |
+| **65** | `27` | **CVE-2026-93680** | `9.8` | `11.4%` | `MSF`  | 0 verified | Nuclei |
 
 
 Full interactive radar (24h/7d leaderboards, 6-dimension threat radar, heat trendlines, and bilingual advisories): **[https://yuzusa1t.github.io/VulnSignal/](https://yuzusa1t.github.io/VulnSignal/)**
