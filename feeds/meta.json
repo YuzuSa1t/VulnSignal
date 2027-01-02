@@ -1,81 +1,81 @@
 {
-  "generated_at": "2027-01-02T06:24:13Z",
+  "generated_at": "2027-01-02T15:24:08Z",
   "site_launch_date": "2026-12-25T09:20:00Z",
   "public_repo": "YuzuSa1t/VulnSignal",
   "public_site_url": "https://yuzusa1t.github.io/VulnSignal",
   "kpi": {
-    "total_active_30d": 129,
-    "hot_signals_24h": 56,
-    "must_read_count": 5,
-    "active_kev_count": 79,
-    "verified_poc_cves": 34,
-    "suspicious_pocs_filtered": 1,
+    "total_active_30d": 127,
+    "hot_signals_24h": 46,
+    "must_read_count": 9,
+    "active_kev_count": 81,
+    "verified_poc_cves": 54,
+    "suspicious_pocs_filtered": 3,
     "nuclei_ready_count": 26
   },
   "recently_dropped": [
     {
-      "cve_id": "CVE-2026-136858",
-      "title": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent...",
+      "cve_id": "CVE-2026-160777",
+      "title": "HaloPSA < 2.250.115 and Beta < 2.264.9 Unauthenticated Authentication Bypass via Slack Import in /api/Tickets",
       "prev_rank": 20,
-      "current_rank": 74,
-      "prev_heat": 45,
-      "dropped_at": "2027-01-02T06:24:13Z"
+      "current_rank": 32,
+      "prev_heat": 15,
+      "dropped_at": "2027-01-02T15:24:08Z"
     },
     {
-      "cve_id": "CVE-2026-142119",
-      "title": "Unauthenticated Remote Code Execution Through ASP.NET ViewState",
-      "prev_rank": 17,
-      "current_rank": 67,
-      "prev_heat": 49,
-      "dropped_at": "2027-01-02T06:24:13Z"
+      "cve_id": "CVE-2026-149358",
+      "title": "Predictable privileged account credentials in CAREL boss supervisors",
+      "prev_rank": 19,
+      "current_rank": 26,
+      "prev_heat": 15,
+      "dropped_at": "2027-01-02T15:24:08Z"
     },
     {
-      "cve_id": "CVE-2026-160619",
-      "title": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data.\nThis...",
+      "cve_id": "CVE-2026-13403",
+      "title": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes...",
+      "prev_rank": 16,
+      "current_rank": 30,
+      "prev_heat": 15,
+      "dropped_at": "2027-01-02T15:24:08Z"
+    },
+    {
+      "cve_id": "CVE-2026-139934",
+      "title": "Azure API Management Elevation of Privilege Vulnerability",
+      "prev_rank": 15,
+      "current_rank": 29,
+      "prev_heat": 15,
+      "dropped_at": "2027-01-02T15:24:08Z"
+    },
+    {
+      "cve_id": "CVE-2025-4123",
+      "title": "Grafana Cross-Site-Scripting (XSS) via custom loaded frontend plugin",
+      "prev_rank": 14,
+      "current_rank": 28,
+      "prev_heat": 35,
+      "dropped_at": "2027-01-02T15:24:08Z"
+    },
+    {
+      "cve_id": "CVE-2025-29927",
+      "title": "Authorization Bypass in Next.js Middleware",
       "prev_rank": 13,
-      "current_rank": 23,
-      "prev_heat": 29,
-      "dropped_at": "2027-01-02T06:24:13Z"
+      "current_rank": 27,
+      "prev_heat": 35,
+      "dropped_at": "2027-01-02T15:24:08Z"
     },
     {
-      "cve_id": "CVE-2026-94182",
-      "title": "PaperCut NG/MF: Improper authorization in XMLRPC endpoint",
+      "cve_id": "CVE-2026-142383",
+      "title": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability...",
       "prev_rank": 12,
       "current_rank": 25,
       "prev_heat": 35,
-      "dropped_at": "2027-01-02T06:24:13Z"
+      "dropped_at": "2027-01-02T15:24:08Z"
     },
     {
-      "cve_id": "CVE-2026-131524",
-      "title": "Cisco Secure Firewall Adaptive Security Appliance Software and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
-      "prev_rank": 9,
-      "current_rank": 100,
-      "prev_heat": 47,
-      "dropped_at": "2027-01-02T06:24:13Z"
-    },
-    {
-      "cve_id": "CVE-2026-140097",
-      "title": "Vite: Remote code execution using `__vite-browser-external` virtual module",
-      "prev_rank": 3,
-      "current_rank": 73,
-      "prev_heat": 66,
-      "dropped_at": "2027-01-02T06:24:13Z"
-    },
-    {
-      "cve_id": "CVE-2026-123903",
-      "title": "vCenter authentication-bypass vulnerability",
-      "prev_rank": 1,
-      "current_rank": 35,
-      "prev_heat": 77,
-      "dropped_at": "2027-01-02T06:24:13Z"
-    },
-    {
-      "cve_id": "CVE-2026-154269",
-      "title": "Drupal core - Critical - Information disclosure - SA-CORE-2026-020",
-      "prev_rank": 16,
-      "current_rank": 62,
-      "prev_heat": 54,
-      "dropped_at": "2027-01-01T23:44:09Z"
+      "cve_id": "CVE-2026-93680",
+      "title": "Langflow OSS is affected by multiple vulnerabilities",
+      "prev_rank": 10,
+      "current_rank": null,
+      "prev_heat": 27,
+      "dropped_at": "2027-01-02T15:24:08Z"
     }
   ],
   "sources_health": {
@@ -83,61 +83,61 @@
       "status": "ok",
       "items": 1883,
       "recent_30d": 72,
-      "updated_at": "2027-01-02T06:23:44Z"
+      "updated_at": "2027-01-02T15:22:21Z"
     },
     "bluesky": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2027-01-02T06:23:44Z"
+      "updated_at": "2027-01-02T15:22:21Z"
     },
     "mastodon": {
       "status": "skipped",
       "posts": 0,
       "cves": 0,
-      "updated_at": "2027-01-02T06:23:45Z"
+      "updated_at": "2027-01-02T15:22:23Z"
     },
     "github_poc": {
       "status": "ok",
       "repos": 68,
-      "cves": 55,
-      "updated_at": "2027-01-02T06:23:52Z"
+      "cves": 53,
+      "updated_at": "2027-01-02T15:22:29Z"
     },
     "nuclei_templates": {
       "status": "ok",
       "items": 5064,
       "mode": "cves.json",
-      "updated_at": "2027-01-02T06:23:54Z"
+      "updated_at": "2027-01-02T15:23:30Z"
     },
     "exploitdb": {
       "status": "ok",
       "cves": 27743,
-      "updated_at": "2027-01-02T06:23:55Z"
+      "updated_at": "2027-01-02T15:23:31Z"
     },
     "metasploit": {
       "status": "ok",
       "cves": 3248,
-      "updated_at": "2027-01-02T06:23:55Z"
+      "updated_at": "2027-01-02T15:23:31Z"
     },
     "advisories": {
       "status": "ok",
-      "fetched": 7,
-      "cached": 153,
-      "nvd_fallbacks": 1,
-      "updated_at": "2027-01-02T06:24:00Z"
+      "fetched": 13,
+      "cached": 142,
+      "nvd_fallbacks": 0,
+      "updated_at": "2027-01-02T15:23:37Z"
     },
     "first_epss": {
       "status": "ok",
       "items": 155,
       "errors": 0,
-      "updated_at": "2027-01-02T06:24:00Z"
+      "updated_at": "2027-01-02T15:23:38Z"
     },
     "llm_enricher": {
       "status": "ok",
       "enriched_this_run": 0,
       "daily_used": 0,
       "daily_limit": 25,
-      "updated_at": "2027-01-02T06:24:13Z"
+      "updated_at": "2027-01-02T15:24:08Z"
     }
   }
 }
