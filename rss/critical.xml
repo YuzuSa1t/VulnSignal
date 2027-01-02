@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>VulnSignal — Critical &amp; Exploited Signals</title>
+    <link>https://yuzusa1t.github.io/VulnSignal</link>
+    <description>High-priority vulnerabilities (Actionable Score &gt;= 70 or CISA KEV).</description>
+    <lastBuildDate>Sat, 02 Jan 2027 15:24:08 +0000</lastBuildDate>
+    <item>
+      <title>CVE-2026-142748 — .NET Framework Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-142748</link>
+      <guid isPermaLink="false">CVE-2026-142748</guid>
+      <pubDate>Thu, 31 Dec 2026 15:52:55 +0000</pubDate>
+      <description>[Score 96/100 | CVSS 9.8 | EPSS 99.8%] An unauthorized attacker can execute arbitrary code over a network via specially crafted HTTP requests, potentially taking full control of the affected system.</description>
+    </item>
+    <item>
+      <title>CVE-2026-125615 — Movable Type OS Command Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-125615</link>
+      <guid isPermaLink="false">CVE-2026-125615</guid>
+      <pubDate>Thu, 31 Dec 2026 07:36:52 +0000</pubDate>
+      <description>[Score 90/100 | CVSS 9.8 | EPSS 82.5%] An unauthenticated remote attacker can execute arbitrary operating system commands by sending a specially crafted request to mt-wizard.cgi, leading to full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-105519 — Microsoft Internet Information Services Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-105519</link>
+      <guid isPermaLink="false">CVE-2026-105519</guid>
+      <pubDate>Sat, 02 Jan 2027 05:31:16 +0000</pubDate>
+      <description>[Score 89/100 | CVSS 8.1 | EPSS 98.6%] An unauthorized attacker can execute arbitrary code over the network on vulnerable systems, potentially leading to a full compromise of the affected application.</description>
+    </item>
+    <item>
+      <title>CVE-2026-63030 — WordPress REST API Batch-Route Confusion and SQL Injection RCE Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-63030</link>
+      <guid isPermaLink="false">CVE-2026-63030</guid>
+      <pubDate>Sat, 02 Jan 2027 14:01:06 +0000</pubDate>
+      <description>[Score 88/100 | CVSS 9.8 | EPSS 97.5%] An attacker can exploit this vulnerability to perform SQL injection and achieve remote code execution on the underlying system.</description>
+    </item>
+    <item>
+      <title>CVE-2026-9198 — IBM Langflow Unauthenticated Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-9198</link>
+      <guid isPermaLink="false">CVE-2026-9198</guid>
+      <pubDate>Fri, 01 Jan 2027 12:13:04 +0000</pubDate>
+      <description>[Score 88/100 | CVSS 9.8 | EPSS 70.9%] An unauthenticated attacker can chain auto-login bypass and code validation to execute arbitrary code and achieve full remote code execution on default deployments.</description>
+    </item>
+    <item>
+      <title>CVE-2026-109619 — PHP Stale Internal Request-State Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-109619</link>
+      <guid isPermaLink="false">CVE-2026-109619</guid>
+      <pubDate>Fri, 01 Jan 2027 17:46:00 +0000</pubDate>
+      <description>[Score 86/100 | CVSS 9.2 | EPSS 100.0%] An unauthenticated attacker can exploit stale global state to achieve remote code execution, compromising the confidentiality, integrity, and availability of the system.</description>
+    </item>
+    <item>
+      <title>CVE-2026-109618 — PHP OOM Memory Corruption Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-109618</link>
+      <guid isPermaLink="false">CVE-2026-109618</guid>
+      <pubDate>Fri, 01 Jan 2027 17:46:00 +0000</pubDate>
+      <description>[Score 86/100 | CVSS 9.2 | EPSS 100.0%] An attacker can trigger out-of-memory errors to corrupt uninitialized request memory, potentially leading to remote code execution.</description>
+    </item>
+    <item>
+      <title>CVE-2026-41940 — WebPros cPanel and WHM Authentication Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-41940</link>
+      <guid isPermaLink="false">CVE-2026-41940</guid>
+      <pubDate>Wed, 30 Dec 2026 02:33:17 +0000</pubDate>
+      <description>[Score 85/100 | CVSS 9.3 | EPSS 98.9%] Unauthenticated remote attackers can exploit this vulnerability to gain unauthorized administrative access to the control panel, potentially compromising the underlying servers and data.</description>
+    </item>
+    <item>
+      <title>CVE-2026-146868 — Mitel MiCollab and MiVoice Arbitrary File Upload Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-146868</link>
+      <guid isPermaLink="false">CVE-2026-146868</guid>
+      <pubDate>Tue, 29 Dec 2026 21:11:00 +0000</pubDate>
+      <description>[Score 75/100 | CVSS 9.9 | EPSS 2.5%] An authenticated attacker can upload a crafted file to execute arbitrary code, leading to system compromise, data modification, and service disruption.</description>
+    </item>
+    <item>
+      <title>CVE-2026-138442 — Unauthenticated Sandbox Escape in ServiceNow AI Platform</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-138442</link>
+      <guid isPermaLink="false">CVE-2026-138442</guid>
+      <pubDate>Thu, 31 Dec 2026 07:31:00 +0000</pubDate>
+      <description>[Score 74/100 | CVSS 9.3 | EPSS 8.3%] An unauthenticated remote attacker can bypass script sandbox restrictions and execute arbitrary code on the affected instance, leading to full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-161211 — Nu Html Checker Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-161211</link>
+      <guid isPermaLink="false">CVE-2026-161211</guid>
+      <pubDate>Wed, 30 Dec 2026 04:56:04 +0000</pubDate>
+      <description>[Score 74/100 | CVSS 9.8 | EPSS 6.5%] An unauthenticated remote attacker can execute arbitrary commands with the checker service account&#x27;s privileges or disclose local readable files.</description>
+    </item>
+    <item>
+      <title>CVE-2026-146888 — Mitel MiCollab AWV Conferencing OS Command Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-146888</link>
+      <guid isPermaLink="false">CVE-2026-146888</guid>
+      <pubDate>Tue, 29 Dec 2026 21:10:37 +0000</pubDate>
+      <description>[Score 74/100 | CVSS 9.0 | EPSS 3.8%] An unauthenticated remote attacker can execute arbitrary commands on the affected system, leading to a complete compromise of confidentiality, integrity, and availability.</description>
+    </item>
+    <item>
+      <title>CVE-2026-43284 — xfrm: esp: avoid in-place decrypt on shared skb frags</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-43284</link>
+      <guid isPermaLink="false">CVE-2026-43284</guid>
+      <pubDate>Sat, 02 Jan 2027 06:01:34 +0000</pubDate>
+      <description>[Score 73/100 | CVSS 8.8 | EPSS 99.8%] In the Linux kernel, the following vulnerability has been resolved:
+
+xfrm: esp: avoid in-place decrypt on shared skb frags
+
+MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP
+marks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(),
+so later paths that may modify packet data can first make a private
+copy. The IPv4/IPv6 datagram append paths did not set this flag when
+splicing pages into UDP skbs.
+
+That leaves an ESP-in-UDP pack</description>
+    </item>
+    <item>
+      <title>CVE-2020-15175 — GLPI Unauthenticated File Deletion Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2020-15175</link>
+      <guid isPermaLink="false">CVE-2020-15175</guid>
+      <pubDate>Fri, 01 Jan 2027 04:16:28 +0000</pubDate>
+      <description>[Score 72/100 | CVSS 7.4 | EPSS 70.5%] An unauthenticated attacker can delete the .htaccess file protecting the files directory, leading to unauthorized access to sensitive files such as user sessions and logs, and potential administrator session hijacking.</description>
+    </item>
+    <item>
+      <title>CVE-2026-52728 — GenericObject Authenticated PHP Code Injection RCE Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-52728</link>
+      <guid isPermaLink="false">CVE-2026-52728</guid>
+      <pubDate>Fri, 01 Jan 2027 04:16:28 +0000</pubDate>
+      <description>[Score 72/100 | CVSS 8.9 | EPSS 2.4%] An authenticated attacker with object-type update permissions can inject malicious PHP code into generated locale files, leading to arbitrary code execution on the server.</description>
+    </item>
+    <item>
+      <title>CVE-2026-156441 — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-156441</link>
+      <guid isPermaLink="false">CVE-2026-156441</guid>
+      <pubDate>Thu, 31 Dec 2026 14:49:27 +0000</pubDate>
+      <description>[Score 72/100 | CVSS 9.1 | EPSS 3.0%] A remote unauthenticated attacker can create unauthorized user accounts, including administrator accounts, to gain authenticated access to the application.</description>
+    </item>
+    <item>
+      <title>CVE-2026-60137 — WordPress WP_Query author__not_in SQL Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-60137</link>
+      <guid isPermaLink="false">CVE-2026-60137</guid>
+      <pubDate>Sat, 02 Jan 2027 14:01:06 +0000</pubDate>
+      <description>[Score 71/100 | CVSS 5.9 | EPSS 89.6%] An attacker can exploit this vulnerability to execute arbitrary SQL commands when a plugin or theme passes untrusted input, potentially leading to unauthorized data access or chained with other flaws for remote code execution.</description>
+    </item>
+    <item>
+      <title>CVE-2026-8452 — NetScaler ADC and NetScaler Gateway Memory Overflow Denial of Service Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-8452</link>
+      <guid isPermaLink="false">CVE-2026-8452</guid>
+      <pubDate>Fri, 01 Jan 2027 12:16:04 +0000</pubDate>
+      <description>[Score 71/100 | CVSS 8.8 | EPSS 3.6%] An attacker can exploit this memory overflow vulnerability to cause unpredictable or erroneous behavior and a Denial of Service (DoS) condition on vulnerable appliances configured as a Gateway or AAA virtual server.</description>
+    </item>
+    <item>
+      <title>CVE-2026-145717 — F5 BIG-IP APM VDI Profile Remote Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-145717</link>
+      <guid isPermaLink="false">CVE-2026-145717</guid>
+      <pubDate>Sun, 27 Dec 2026 15:21:36 +0000</pubDate>
+      <description>[Score 71/100 | CVSS 9.8 | EPSS 21.5%] An unauthenticated remote attacker can exploit this vulnerability to execute arbitrary code via the data plane, leading to complete system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-144980 — Six Apart Movable Type Observable Discrepancy Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-144980</link>
+      <guid isPermaLink="false">CVE-2026-144980</guid>
+      <pubDate>Thu, 31 Dec 2026 07:36:52 +0000</pubDate>
+      <description>[Score 70/100 | CVSS 7.5 | EPSS 1.3%] An unauthenticated remote attacker can exploit this vulnerability to obtain sensitive information from list endpoints.</description>
+    </item>
+    <item>
+      <title>CVE-2026-156442 — Quantum CatDV Server SQL Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-156442</link>
+      <guid isPermaLink="false">CVE-2026-156442</guid>
+      <pubDate>Thu, 31 Dec 2026 14:49:27 +0000</pubDate>
+      <description>[Score 69/100 | CVSS 7.7 | EPSS 2.2%] Allows authenticated attackers to degrade confidentiality and integrity via network access.</description>
+    </item>
+    <item>
+      <title>CVE-2026-145705 — Windows HTTP.sys Information Disclosure Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-145705</link>
+      <guid isPermaLink="false">CVE-2026-145705</guid>
+      <pubDate>Fri, 01 Jan 2027 20:03:23 +0000</pubDate>
+      <description>[Score 68/100 | CVSS 7.5 | EPSS 80.8%] An unauthorized attacker can exploit this out-of-bounds read vulnerability over a network to disclose sensitive memory by sending crafted HTTP requests.</description>
+    </item>
+    <item>
+      <title>CVE-2026-145459 — Apple iOS and iPadOS SQLite Processing Arbitrary Code Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-145459</link>
+      <guid isPermaLink="false">CVE-2026-145459</guid>
+      <pubDate>Sat, 26 Dec 2026 02:00:39 +0000</pubDate>
+      <description>[Score 67/100 | CVSS 7.0 | EPSS 1.8%] An attacker can execute arbitrary code on targeted devices by processing a maliciously crafted SQLite database during backup.</description>
+    </item>
+    <item>
+      <title>CVE-2026-142383 — Fortinet FortiWeb Path Traversal Authentication Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-142383</link>
+      <guid isPermaLink="false">CVE-2026-142383</guid>
+      <pubDate>Mon, 21 Dec 2026 16:57:30 +0000</pubDate>
+      <description>[Score 65/100 | CVSS 9.8 | EPSS 78.2%] A remote unauthenticated attacker can exploit this vulnerability to bypass authentication and execute arbitrary requests with administrator privileges.</description>
+    </item>
+    <item>
+      <title>CVE-2026-149358 — CAREL boss Supervisors Use of Weak Credentials Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-149358</link>
+      <guid isPermaLink="false">CVE-2026-149358</guid>
+      <pubDate>Fri, 01 Jan 2027 11:31:05 +0000</pubDate>
+      <description>[Score 64/100 | CVSS 9.3 | EPSS 2.3%] An attacker can gain administrative access via predictable credentials, exposing supervision data and allowing modification of settings like schedules and alarms to disrupt refrigeration and HVAC systems.</description>
+    </item>
+    <item>
+      <title>CVE-2025-29927 — Next.js Middleware Authorization Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-29927</link>
+      <guid isPermaLink="false">CVE-2025-29927</guid>
+      <pubDate>Mon, 21 Dec 2026 16:55:46 +0000</pubDate>
+      <description>[Score 64/100 | CVSS 9.1 | EPSS 99.0%] An attacker can bypass authorization checks enforced by Next.js middleware, leading to unauthorized access to protected application resources.</description>
+    </item>
+    <item>
+      <title>CVE-2025-4123 — Grafana Cross-Site Scripting and Open Redirect Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2025-4123</link>
+      <guid isPermaLink="false">CVE-2025-4123</guid>
+      <pubDate>Mon, 21 Dec 2026 16:54:54 +0000</pubDate>
+      <description>[Score 61/100 | CVSS 7.6 | EPSS 98.8%] Attackers can redirect users to a malicious site to execute arbitrary JavaScript in their browser, and leverage the Grafana Image Renderer plugin for server-side request forgery (SSRF).</description>
+    </item>
+    <item>
+      <title>CVE-2026-139934 — Azure API Management Incorrect Authorization Elevation of Privilege Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-139934</link>
+      <guid isPermaLink="false">CVE-2026-139934</guid>
+      <pubDate>Thu, 31 Dec 2026 15:46:05 +0000</pubDate>
+      <description>[Score 58/100 | CVSS 9.8 | EPSS 11.7%] An unauthenticated remote attacker can send specially crafted requests to affected instances to perform unauthorized administrative operations, including secrets-management operations.</description>
+    </item>
+    <item>
+      <title>CVE-2026-13403 — Trellix HX Console Unauthenticated Server-Side Request Forgery Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-13403</link>
+      <guid isPermaLink="false">CVE-2026-13403</guid>
+      <pubDate>Thu, 31 Dec 2026 04:55:50 +0000</pubDate>
+      <description>[Score 58/100 | CVSS 10.0 | EPSS 3.2%] An unauthenticated remote attacker can exploit a PDF generation endpoint to execute arbitrary commands, leading to full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-52910</link>
+      <guid isPermaLink="false">CVE-2026-52910</guid>
+      <pubDate>Thu, 24 Dec 2026 05:40:43 +0000</pubDate>
+      <description>[Score 57/100 | CVSS 7.8 | EPSS 0.7%] An attacker with local access can exploit this vulnerability to trigger memory corruption, potentially escalating privileges and achieving root-level execution.</description>
+    </item>
+    <item>
+      <title>CVE-2026-160777 — HaloPSA Unauthenticated Authentication Bypass and SQL Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-160777</link>
+      <guid isPermaLink="false">CVE-2026-160777</guid>
+      <pubDate>Fri, 01 Jan 2027 04:55:37 +0000</pubDate>
+      <description>[Score 56/100 | CVSS 9.3 | EPSS 8.5%] Unauthenticated attackers can bypass authentication via the Slack import feature to execute arbitrary SQL commands, create administrator API applications, reset administrator passwords, and delete tickets.</description>
+    </item>
+    <item>
+      <title>CVE-2026-145693 — Microsoft Exchange Server Cross-Site Scripting Spoofing Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-145693</link>
+      <guid isPermaLink="false">CVE-2026-145693</guid>
+      <pubDate>Thu, 31 Dec 2026 15:46:18 +0000</pubDate>
+      <description>[Score 56/100 | CVSS 9.3 | EPSS 37.4%] An unauthenticated attacker can send a crafted email that executes scripts in a user&#x27;s OWA session, allowing them to read or send mail as the victim.</description>
+    </item>
+    <item>
+      <title>CVE-2026-107101 — Trellix HX Console Host Header Authentication Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-107101</link>
+      <guid isPermaLink="false">CVE-2026-107101</guid>
+      <pubDate>Thu, 31 Dec 2026 04:55:51 +0000</pubDate>
+      <description>[Score 56/100 | CVSS 9.2 | EPSS 1.3%] An unauthenticated remote attacker can exploit this vulnerability via crafted Host headers to bypass authentication controls and access protected system information.</description>
+    </item>
+    <item>
+      <title>CVE-2026-160619 — PaperCut MF and NG Deserialization of Untrusted Data Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-160619</link>
+      <guid isPermaLink="false">CVE-2026-160619</guid>
+      <pubDate>Thu, 31 Dec 2026 04:55:49 +0000</pubDate>
+      <description>[Score 56/100 | CVSS 9.2 | EPSS 3.9%] An unauthenticated attacker can execute arbitrary code with application server privileges by writing a crafted file to a sensitive location.</description>
+    </item>
+    <item>
+      <title>CVE-2026-107105 — Trellix HX Console Authentication Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-107105</link>
+      <guid isPermaLink="false">CVE-2026-107105</guid>
+      <pubDate>Thu, 31 Dec 2026 04:55:49 +0000</pubDate>
+      <description>[Score 56/100 | CVSS 9.2 | EPSS 1.4%] An unauthenticated remote attacker can bypass application authorization controls and upload arbitrary files to the security content update directory.</description>
+    </item>
+    <item>
+      <title>CVE-2026-94182 — PaperCut NG/MF XMLRPC Weak Authentication Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-94182</link>
+      <guid isPermaLink="false">CVE-2026-94182</guid>
+      <pubDate>Thu, 31 Dec 2026 04:55:47 +0000</pubDate>
+      <description>[Score 56/100 | CVSS 9.3 | EPSS 1.7%] An unauthenticated remote attacker can obtain a valid authentication token via the XML-RPC endpoint and access protected application functionality.</description>
+    </item>
+    <item>
+      <title>CVE-2026-155112 — Mitel MiCollab AWV Component OS Command Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-155112</link>
+      <guid isPermaLink="false">CVE-2026-155112</guid>
+      <pubDate>Tue, 29 Dec 2026 21:20:57 +0000</pubDate>
+      <description>[Score 55/100 | CVSS 8.8 | EPSS 3.1%] An authenticated attacker can execute arbitrary commands on the underlying system, leading to a compromise of confidentiality, integrity, and availability.</description>
+    </item>
+    <item>
+      <title>CVE-2026-152070 — Acronis Backup Plugin Improper Authorization Local Privilege Escalation Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-152070</link>
+      <guid isPermaLink="false">CVE-2026-152070</guid>
+      <pubDate>Wed, 23 Dec 2026 15:47:28 +0000</pubDate>
+      <description>[Score 54/100 | CVSS 8.8 | EPSS 0.9%] An attacker with local access can exploit improper authorization in system log collection to elevate privileges on the affected system.</description>
+    </item>
+    <item>
+      <title>CVE-2026-152079 — Acronis Backup cPanel &amp; WHM Plugin OS Command Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-152079</link>
+      <guid isPermaLink="false">CVE-2026-152079</guid>
+      <pubDate>Wed, 23 Dec 2026 15:47:16 +0000</pubDate>
+      <description>[Score 54/100 | CVSS 8.8 | EPSS 3.2%] An attacker with local access can exploit this vulnerability to inject malicious OS commands, leading to local privilege escalation and full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-155111 — Mitel MiCollab AWV Insecure Default Configuration RCE Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-155111</link>
+      <guid isPermaLink="false">CVE-2026-155111</guid>
+      <pubDate>Tue, 29 Dec 2026 21:20:57 +0000</pubDate>
+      <description>[Score 53/100 | CVSS 8.1 | EPSS 1.7%] An unauthenticated attacker can exploit this vulnerability to execute arbitrary code, access sensitive information, modify system configurations, and disrupt services.</description>
+    </item>
+    <item>
+      <title>CVE-2026-155117 — Mitel MiCollab NuPoint Unified Messaging Local Command Execution Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-155117</link>
+      <guid isPermaLink="false">CVE-2026-155117</guid>
+      <pubDate>Tue, 29 Dec 2026 21:20:56 +0000</pubDate>
+      <description>[Score 52/100 | CVSS 7.8 | EPSS 0.6%] An authenticated local attacker can execute arbitrary commands with elevated privileges, leading to sensitive information disclosure, system configuration modification, and service disruption.</description>
+    </item>
+    <item>
+      <title>CVE-2026-139968 — Movable Type Code Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-139968</link>
+      <guid isPermaLink="false">CVE-2026-139968</guid>
+      <pubDate>Tue, 29 Dec 2026 04:55:37 +0000</pubDate>
+      <description>[Score 52/100 | CVSS 9.8 | EPSS 10.9%] A remote unauthenticated attacker can exploit this vulnerability to execute arbitrary Perl code on the affected system.</description>
+    </item>
+    <item>
+      <title>CVE-2026-152654 — SonicWall SMA 1000 Series Authentication Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-152654</link>
+      <guid isPermaLink="false">CVE-2026-152654</guid>
+      <pubDate>Tue, 29 Dec 2026 04:55:35 +0000</pubDate>
+      <description>[Score 52/100 | CVSS 9.8 | EPSS 7.4%] A remote unauthenticated attacker can read appliance configuration, modify security settings, and potentially take over the underlying operating system if SSH is accessible.</description>
+    </item>
+    <item>
+      <title>CVE-2026-123903 — vCenter Directory Service Authentication Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-123903</link>
+      <guid isPermaLink="false">CVE-2026-123903</guid>
+      <pubDate>Wed, 16 Dec 2026 04:55:20 +0000</pubDate>
+      <description>[Score 52/100 | CVSS 9.8 | EPSS 83.1%] An unauthenticated remote attacker can bypass authentication to perform unauthorized privileged directory operations, potentially creating administrator accounts and accessing sensitive SSO information.</description>
+    </item>
+    <item>
+      <title>CVE-2026-160616 — PaperCut NG/MF Insufficient Access Control Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-160616</link>
+      <guid isPermaLink="false">CVE-2026-160616</guid>
+      <pubDate>Thu, 31 Dec 2026 04:55:51 +0000</pubDate>
+      <description>[Score 51/100 | CVSS 7.1 | EPSS 1.0%] An authenticated, non-privileged attacker can modify restricted configuration and integration settings and remove security controls.</description>
+    </item>
+    <item>
+      <title>CVE-2026-149566 — VMware vCenter Authenticated OS Command Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-149566</link>
+      <guid isPermaLink="false">CVE-2026-149566</guid>
+      <pubDate>Thu, 31 Dec 2026 04:55:48 +0000</pubDate>
+      <description>[Score 51/100 | CVSS 7.2 | EPSS 4.5%] An authenticated attacker with administrative privileges can execute arbitrary commands on the affected vCenter system, potentially leading to full system compromise.</description>
+    </item>
+    <item>
+      <title>CVE-2026-155261 — Rocket Terminal Emulator Web Edition Unauthenticated WebSocket Proxy Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-155261</link>
+      <guid isPermaLink="false">CVE-2026-155261</guid>
+      <pubDate>Wed, 30 Dec 2026 04:56:05 +0000</pubDate>
+      <description>[Score 51/100 | CVSS 7.2 | EPSS 1.6%] A remote, unauthenticated attacker can exploit this vulnerability to use the application as a proxy, establishing TCP connections to otherwise unreachable networks and hosts.</description>
+    </item>
+    <item>
+      <title>CVE-2026-146859 — Mitel MiCollab AWV Component OS Command Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-146859</link>
+      <guid isPermaLink="false">CVE-2026-146859</guid>
+      <pubDate>Tue, 29 Dec 2026 21:20:56 +0000</pubDate>
+      <description>[Score 51/100 | CVSS 7.2 | EPSS 5.6%] An authenticated attacker with administrative privileges can execute arbitrary commands, leading to remote code execution and compromising system confidentiality, integrity, and availability.</description>
+    </item>
+    <item>
+      <title>CVE-2026-146857 — Mitel MiCollab AWV Component SQL Injection Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-146857</link>
+      <guid isPermaLink="false">CVE-2026-146857</guid>
+      <pubDate>Tue, 29 Dec 2026 21:20:56 +0000</pubDate>
+      <description>[Score 51/100 | CVSS 7.2 | EPSS 1.6%] An authenticated attacker with administrative privileges can execute arbitrary operating system commands, severely compromising system confidentiality, integrity, and availability.</description>
+    </item>
+    <item>
+      <title>CVE-2026-86934 — Claris FileMaker Server Web Publishing Engine Authorization Bypass Vulnerability</title>
+      <link>https://yuzusa1t.github.io/VulnSignal/#/cve/CVE-2026-86934</link>
+      <guid isPermaLink="false">CVE-2026-86934</guid>
+      <pubDate>Mon, 21 Dec 2026 16:57:43 +0000</pubDate>
+      <description>[Score 51/100 | CVSS 9.1 | EPSS 10.5%] An attacker can bypass disabled Custom Web Publishing settings to access the XML Web Publishing interface, potentially leading to unauthorized data access or system manipulation.</description>
+    </item>
+  </channel>
+</rss>
